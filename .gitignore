@@ -6,7 +6,3 @@
 *.sw?
 node_modules/
 tmp-screenshot.js
-
-.opencode/
-opencode.json
-opencode
