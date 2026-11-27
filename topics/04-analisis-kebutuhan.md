@@ -22,9 +22,7 @@ Topik ini dipakai saat kamu perlu memahami situasi secara lebih dalam - bukan cu
 
 IFRC menggunakan kerangka **Tiga Pilar** untuk manajemen informasi darurat:
 
-1. **Situasi** - apa yang terjadi? (dampak, korban, kerusakan)
-2. **Kapasitas Respons** - apa yang sudah dilakukan? (4W, coverage)
-3. **Kesenjangan** - apa yang kurang? (gap, prioritas)
+<figure class="chart"><img class="chart-light" src="../assets/img/grafik-03-tiga-pilar-analisis.svg" alt="Tiga pilar analisis: situasi, kapasitas respons, kesenjangan" loading="lazy"><img class="chart-dark" src="../assets/img/grafik-03-tiga-pilar-analisis-dark.svg" alt="" aria-hidden="true" loading="lazy"></figure>
 
 Selain data kuantitatif, kita juga butuh data kualitatif dari wawancara dengan informan kunci - kepala desa, puskesmas, tokoh masyarakat. Data ini melengkapi angka-angka yang ada.
 
@@ -57,6 +55,8 @@ Selain data kuantitatif, kita juga butuh data kualitatif dari wawancara dengan i
 4. Klasifikasikan gap: kritis, sedang, rendah
 
 Setiap gap harus punya rencana aksi. Gap kritis harus segera ditutup.
+
+<figure class="chart"><img class="chart-light" src="../assets/img/grafik-11-matriks-identifikasi-gap.svg" alt="Contoh matriks identifikasi gap informasi per sektor" loading="lazy"><img class="chart-dark" src="../assets/img/grafik-11-matriks-identifikasi-gap-dark.svg" alt="" aria-hidden="true" loading="lazy"></figure>
 
 ### Key Informant Interview
 
@@ -117,13 +117,6 @@ Eskalasi ke pendamping jika:
 - Informan kunci tidak kooperatif atau memberikan data bertentangan
 - Analisis menunjukkan situasi memburuk cepat tapi tidak ada data cukup
 - Kamu diminta menyimpulkan tanpa data yang memadai
-
----
-
-## Grafik atau Visual Terkait
-
-<div class="img-placeholder"><img src="../assets/img/grafik-03-tiga-pilar-analisis.svg" alt="Tiga Pilar Analisis" style="max-width:100%;height:auto;border-radius:4px"></div>
-<div class="img-placeholder"><img src="../assets/img/grafik-11-matriks-identifikasi-gap.svg" alt="Matriks Identifikasi Gap" style="max-width:100%;height:auto;border-radius:4px"></div>
 
 ---
 

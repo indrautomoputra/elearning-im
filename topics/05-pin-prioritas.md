@@ -23,12 +23,9 @@ Topik ini dipakai saat menyusun analisis kebutuhan untuk perencanaan operasi. Bi
 
 PIN (People in Need) adalah perkiraan jumlah orang yang butuh bantuan. Bukan angka pasti, tapi perkiraan terbaik berdasarkan data yang ada.
 
-Data kemanusiaan berlapis:
-1. Total penduduk - semua orang di area operasi
-2. Populasi terdampak - kena dampak bencana
-3. Populasi terdampak parah - kehilangan rumah/mata pencaharian
-4. Populasi rentan - anak, lansia, difabel, ibu hamil
-5. Populasi target - yang akan dijangkau program
+Data kemanusiaan berlapis, dari yang paling luas sampai paling sempit:
+
+<figure class="chart"><img class="chart-light" src="../assets/img/grafik-04-piramida-populasi.svg" alt="Piramida lapisan populasi: total penduduk, terdampak, terdampak parah, rentan, target" loading="lazy"><img class="chart-dark" src="../assets/img/grafik-04-piramida-populasi-dark.svg" alt="" aria-hidden="true" loading="lazy"></figure>
 
 ---
 
@@ -48,11 +45,7 @@ Contoh: 50.000 jiwa x 33,75% = 16.875 jiwa
 Total Kebutuhan = Jumlah Populasi Target x Standar Sektoral
 ```
 
-Standar umum (Sphere):
-- Air bersih: 15 liter/orang/hari
-- Makanan: 2.100 kkal/orang/hari
-- Shelter: 1 unit/5 orang
-- MCK: 1 toilet/20 orang
+<figure class="chart"><img class="chart-light" src="../assets/img/grafik-12-standar-kebutuhan.svg" alt="Standar kebutuhan: air 15 liter, makanan 2.100 kkal per orang per hari, MCK 1 per 20 orang, shelter 1 unit per 5 orang" loading="lazy"><img class="chart-dark" src="../assets/img/grafik-12-standar-kebutuhan-dark.svg" alt="" aria-hidden="true" loading="lazy"></figure>
 
 ### Analisis Gap
 
@@ -69,6 +62,10 @@ Prioritaskan sektor dengan gap terbesar dan dampak paling kritis.
 | Air bersih | 16.875 | 5.000 | 11.875 | Tinggi |
 | Makanan | 20.000 | 12.000 | 8.000 | Sedang |
 | Shelter | 10.000 | 8.000 | 2.000 | Rendah |
+
+Selain besar gap, pertimbangkan **dampak** (seberapa parah kalau tidak ditangani) dan **urgensi** (seberapa cepat harus ditangani):
+
+<figure class="chart"><img class="chart-light" src="../assets/img/grafik-06-matriks-prioritas.svg" alt="Matriks dampak dan urgensi dengan empat kuadran prioritas" loading="lazy"><img class="chart-dark" src="../assets/img/grafik-06-matriks-prioritas-dark.svg" alt="" aria-hidden="true" loading="lazy"></figure>
 
 ---
 
@@ -153,14 +150,6 @@ Eskalasi ke pendamping jika:
 - PIN dari dua sumber berbeda menghasilkan selisih >50%
 - Standar sektoral yang dipakai tidak sesuai konteks lokal
 - Manajer Operasi/Kepala Operasi minta prioritas tapi data gap belum selesai
-
----
-
-## Grafik atau Visual Terkait
-
-<div class="img-placeholder"><img src="../assets/img/grafik-04-piramida-populasi.svg" alt="Piramida Populasi" style="max-width:100%;height:auto;border-radius:4px"></div>
-<div class="img-placeholder"><img src="../assets/img/grafik-12-rasio-kebutuhan-sektor.svg" alt="Rasio Kebutuhan Sektoral" style="max-width:100%;height:auto;border-radius:4px"></div>
-<div class="img-placeholder"><img src="../assets/img/grafik-06-matriks-prioritas.svg" alt="Matriks Prioritas" style="max-width:100%;height:auto;border-radius:4px"></div>
 
 ---
 

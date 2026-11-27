@@ -23,11 +23,8 @@ Topik ini dipakai saat perencanaan operasi - biasanya setelah PIN dan analisis g
 RenOps adalah dokumen perencanaan yang menjabarkan strategi, sumber daya, dan kegiatan operasi. IM Cell PMI menyediakan data dan analisis yang menjadi dasar RenOps.
 
 Paket data RenOps terdiri dari 5 komponen:
-1. **Profil Wilayah** - demografi, baseline, peta administrasi
-2. **Data Dampak** - korban, pengungsi, kerusakan
-3. **Kapasitas Respons** - sumber daya, 4W, inventaris
-4. **Analisis** - PIN, gap analysis, prioritas
-5. **Rekomendasi** - target geografis, sektoral, timeline
+
+<figure class="chart"><img class="chart-light" src="../assets/img/grafik-08-paket-data-renops.svg" alt="Lima komponen paket data RenOps" loading="lazy"><img class="chart-dark" src="../assets/img/grafik-08-paket-data-renops-dark.svg" alt="" aria-hidden="true" loading="lazy"></figure>
 
 ---
 
@@ -131,13 +128,6 @@ Eskalasi ke pendamping jika:
 - Ada konflik data antar sumber yang tidak bisa diselesaikan
 - Paket data diminta lebih cepat dari waktu yang realistis
 - Kamu diminta merekomendasikan prioritas tanpa data gap yang cukup
-
----
-
-## Grafik atau Visual Terkait
-
-<div class="img-placeholder"><img src="../assets/img/grafik-08-paket-data-renops.svg" alt="Paket Data RenOps" style="max-width:100%;height:auto;border-radius:4px"></div>
-<div class="img-placeholder"><img src="../assets/img/grafik-02-alur-data-keputusan.svg" alt="Alur Data ke Keputusan" style="max-width:100%;height:auto;border-radius:4px"></div>
 
 ---
 

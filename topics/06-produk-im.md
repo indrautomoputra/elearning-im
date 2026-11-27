@@ -30,19 +30,29 @@ IM Cell PMI punya 4 produk utama:
 
 Semua produk harus cek kualitas dulu sebelum rilis. Satu angka salah bisa merusak kredibilitas laporan.
 
+### Template Siap Pakai
+
+Contoh isinya diambil dari data Gempa M6,7 Sulawesi Tengah (16 Juni 2026). Sel kuning = diisi, sel lain berisi rumus. Baris bertanda **CONTOH FIKTIF** hanya untuk latihan.
+
+<p class="downloads"><a class="btn btn-ghost" href="../assets/templates/Template_SitRep.docx" download>Unduh SitRep (.docx)</a> <a class="btn btn-ghost" href="../assets/templates/Template_4W_ImpactTracker_Dashboard.xlsx" download>Unduh 4W, Impact Tracker, Dashboard (.xlsx)</a></p>
+
+File Excel saling terhubung: **Data_Dampak** dan **4W** diisi, lalu **Impact_Tracker** dan **Dashboard** terhitung otomatis.
+
 ---
 
 ## Langkah Kerja
 
 ### Menyusun SitRep
 
-1. Buka template SitRep yang sudah ada
+1. Buka template SitRep (unduh di atas, atau pakai template posko jika sudah ada)
 2. Isi ringkasan eksekutif - 2-3 paragraf situasi terkini
 3. Masukkan data terkini: korban, pengungsi, kerusakan
 4. Catat respons PMI dan aktor lain
 5. Lampirkan rencana 24-48 jam ke depan
 6. Sebutkan kendala di lapangan
 7. Minta review dari pendamping sebelum distribusi
+
+<figure class="chart"><img class="chart-light" src="../assets/img/grafik-13-template-sitrep.svg" alt="Susunan SitRep: ringkasan eksekutif, situasi terkini, respons, rencana 24-48 jam, tantangan" loading="lazy"><img class="chart-dark" src="../assets/img/grafik-13-template-sitrep-dark.svg" alt="" aria-hidden="true" loading="lazy"></figure>
 
 Frekuensi: tanggap darurat = harian, transisi = 2-3 kali/minggu, pemulihan = mingguan.
 
@@ -51,6 +61,8 @@ Frekuensi: tanggap darurat = harian, transisi = 2-3 kali/minggu, pemulihan = min
 4W harus live - update setiap kali ada aktivitas baru, jangan nunggu akhir minggu.
 
 Kolom standar: Who, What, Where, When, Jumlah Penerima Manfaat, Status.
+
+<figure class="chart"><img class="chart-light" src="../assets/img/grafik-07-alur-4w.svg" alt="Alur 4W: who, what, where, when, lalu analisis gap, lalu bahan keputusan" loading="lazy"><img class="chart-dark" src="../assets/img/grafik-07-alur-4w-dark.svg" alt="" aria-hidden="true" loading="lazy"></figure>
 
 ### Cek Kualitas Data (5 Dimensi)
 
@@ -69,6 +81,16 @@ Kolom standar: Who, What, Where, When, Jumlah Penerima Manfaat, Status.
 3. Update realisasi secara berkala
 4. Hitung persentase dan analisis deviasi
 
+Di template, realisasi dijumlah otomatis dari kolom Indikator di 4W. Status berubah jadi **Eskalasi** jika capaian kurang dari 70% (deviasi lebih dari 30%).
+
+### Membuat Dashboard
+
+1. Tampilkan 4-6 angka utama di atas: titik terdampak, korban, rumah rusak, penerima manfaat
+2. Tambah rincian per wilayah dan per sektor - cukup tabel dengan batang warna
+3. Tampilkan capaian respons dari Impact Tracker
+4. Tulis sumber dan jumlah data yang dihitung (berapa yang duplikat dibuang)
+5. Maksimal 5 warna - merah hanya untuk korban, kerusakan, dan eskalasi
+
 ---
 
 ## Contoh Lapangan
@@ -85,6 +107,8 @@ Sambil nunggu data baru, kamu update 4W: ada distribusi air oleh PMI di Kecamata
 2. Update 4W matrix dengan 5 baris data fiktif (buat skenario sendiri)
 3. Cek kualitas data latihan - temukan minimal 2 red flags
 4. Buat Impact Tracker untuk 1 sektor dengan 3 indikator
+
+Belum punya data posko? Pakai template di atas. Sheet Data_Dampak sudah berisi red flags nyata dari data gempa Sulteng: laporan ganda, angka identik dari dua kecamatan, dan penulisan kabupaten yang tidak seragam.
 
 ---
 
@@ -124,13 +148,6 @@ Eskalasi ke pendamping jika:
 - SitRep sudah waktunya distribusi tapi data dari sektor belum masuk
 - Kamu menemukan indikasi manipulasi data dalam laporan
 - Impact Tracker menunjukkan deviasi >30% tanpa penjelasan
-
----
-
-## Grafik atau Visual Terkait
-
-<div class="img-placeholder"><img src="../assets/img/grafik-07-alur-4w.svg" alt="Alur 4W" style="max-width:100%;height:auto;border-radius:4px"></div>
-<div class="img-placeholder"><img src="../assets/img/grafik-13-template-sitrep.svg" alt="Template SitRep" style="max-width:100%;height:auto;border-radius:4px"></div>
 
 ---
 

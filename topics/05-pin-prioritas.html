@@ -1,14 +1,15 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="id">
 <head>
  <meta charset="UTF-8" />
+ <script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
  <title>PIN & Prioritas | IM Cell PMI</title>
  <meta name="description" content="Menghitung People in Need, lapisan data, RKS, prioritas." />
  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
  <link rel="preconnect" href="https://fonts.googleapis.com" />
  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
- <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+ <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;650;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
  <link rel="stylesheet" href="../assets/css/main.css" />
  <link rel="stylesheet" href="../assets/css/style.css" />
 </head>
@@ -47,20 +48,27 @@
   </main>
 
   <footer class="site-footer">
-  <div class="footer-main">
-   <div>
-    IM Cell PMI
-    <div class="footer-attr">Dibangun oleh <strong>@indrautomoputra</strong> - bukan dokumen resmi PMI/IFRC, untuk tujuan pembelajaran.</div>
+  <div class="footer-wrap">
+   <div class="footer-top">
+    <div class="footer-brand">
+     <a href="../index.html" class="footer-title">IM Cell PMI</a>
+     <p>Modul belajar Information Management untuk relawan PMI di posko bencana.</p>
+     <div class="footer-logos">
+      <span class="footer-support">Didukung oleh</span>
+      <a href="https://pmi.or.id/" target="_blank" rel="noopener"><img src="../assets/img/logo-pmi.svg" alt="PMI" class="footer-logo" /></a>
+      <a href="https://www.ifrc.org/" target="_blank" rel="noopener"><img src="../assets/img/logo-ifrc.svg" alt="IFRC" class="footer-logo footer-logo-ifrc" /></a>
+     </div>
+    </div>
+    <nav id="footer-nav" class="footer-nav" aria-label="Navigasi footer"></nav>
    </div>
-   <div class="footer-logos">
-    <span class="footer-support">Didukung oleh</span>
-    <a href="https://pmi.or.id/" target="_blank" rel="noopener"><img src="../assets/img/logo-pmi.svg" alt="PMI" class="footer-logo" /></a>
-    <a href="https://www.ifrc.org/" target="_blank" rel="noopener"><img src="../assets/img/logo-ifrc.svg" alt="IFRC" class="footer-logo footer-logo-ifrc" /></a>
+   <div class="footer-bottom">
+    <span>Dibangun oleh <strong>@indrautomoputra</strong></span>
+    <span>Bukan dokumen resmi PMI/IFRC · untuk tujuan pembelajaran</span>
    </div>
   </div>
-  </footer>
+ </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/marked@15/marked.min.js"></script>
+  <script src="../assets/js/marked.min.js"></script>
   <script src="../assets/js/main.js"></script>
 
 <script type="text/markdown" data-slug="05-pin-prioritas">
@@ -89,12 +97,9 @@ Topik ini dipakai saat menyusun analisis kebutuhan untuk perencanaan operasi. Bi
 
 PIN (People in Need) adalah perkiraan jumlah orang yang butuh bantuan. Bukan angka pasti, tapi perkiraan terbaik berdasarkan data yang ada.
 
-Data kemanusiaan berlapis:
-1. Total penduduk - semua orang di area operasi
-2. Populasi terdampak - kena dampak bencana
-3. Populasi terdampak parah - kehilangan rumah/mata pencaharian
-4. Populasi rentan - anak, lansia, difabel, ibu hamil
-5. Populasi target - yang akan dijangkau program
+Data kemanusiaan berlapis, dari yang paling luas sampai paling sempit:
+
+<figure class="chart"><img class="chart-light" src="../assets/img/grafik-04-piramida-populasi.svg" alt="Piramida lapisan populasi: total penduduk, terdampak, terdampak parah, rentan, target" loading="lazy"><img class="chart-dark" src="../assets/img/grafik-04-piramida-populasi-dark.svg" alt="" aria-hidden="true" loading="lazy"></figure>
 
 ---
 
@@ -114,11 +119,7 @@ Contoh: 50.000 jiwa x 33,75% = 16.875 jiwa
 Total Kebutuhan = Jumlah Populasi Target x Standar Sektoral
 ```
 
-Standar umum (Sphere):
-- Air bersih: 15 liter/orang/hari
-- Makanan: 2.100 kkal/orang/hari
-- Shelter: 1 unit/5 orang
-- MCK: 1 toilet/20 orang
+<figure class="chart"><img class="chart-light" src="../assets/img/grafik-12-standar-kebutuhan.svg" alt="Standar kebutuhan: air 15 liter, makanan 2.100 kkal per orang per hari, MCK 1 per 20 orang, shelter 1 unit per 5 orang" loading="lazy"><img class="chart-dark" src="../assets/img/grafik-12-standar-kebutuhan-dark.svg" alt="" aria-hidden="true" loading="lazy"></figure>
 
 ### Analisis Gap
 
@@ -135,6 +136,10 @@ Prioritaskan sektor dengan gap terbesar dan dampak paling kritis.
 | Air bersih | 16.875 | 5.000 | 11.875 | Tinggi |
 | Makanan | 20.000 | 12.000 | 8.000 | Sedang |
 | Shelter | 10.000 | 8.000 | 2.000 | Rendah |
+
+Selain besar gap, pertimbangkan **dampak** (seberapa parah kalau tidak ditangani) dan **urgensi** (seberapa cepat harus ditangani):
+
+<figure class="chart"><img class="chart-light" src="../assets/img/grafik-06-matriks-prioritas.svg" alt="Matriks dampak dan urgensi dengan empat kuadran prioritas" loading="lazy"><img class="chart-dark" src="../assets/img/grafik-06-matriks-prioritas-dark.svg" alt="" aria-hidden="true" loading="lazy"></figure>
 
 ---
 
@@ -165,7 +170,7 @@ Dari 16.875 jiwa, baru 5.000 yang dapat air bersih. Gap air bersih: 11.875 jiwa 
 <div class="pin-section">
 <h4>2. Metode Direct Count</h4>
 <p class="pin-desc">Jika data aktual tersedia (sensus, registrasi), masukkan jumlah PIN langsung dalam <strong>jiwa</strong>. Kosongkan jika pakai metode proporsi.</p>
-<label class="pin-direct-label"><strong>PIN (Direct Count):</strong> <input type="number" id="pin-direct" oninput="pinCalc()" placeholder="biarkan kosong" aria-label="PIN Direct Count" style="padding:8px 10px;border:1px solid var(--color-gray-300);border-radius:var(--radius-sm);font-size:1rem;width:180px"></label>
+<label style="font-size:var(--text-sm);display:flex;align-items:center;gap:8px"><strong>PIN (Direct Count):</strong> <input type="number" id="pin-direct" oninput="pinCalc()" placeholder="biarkan kosong" aria-label="PIN Direct Count" style="padding:8px 10px;border:1px solid var(--color-gray-300);border-radius:var(--radius-sm);font-size:1rem;width:180px"></label>
 </div>
 
 <div class="pin-result" id="pin-result">Masukkan Total Populasi dan minimal 1 indikator dampak, atau isi PIN langsung via Direct Count.</div>
@@ -222,14 +227,6 @@ Eskalasi ke pendamping jika:
 
 ---
 
-## Grafik atau Visual Terkait
-
-<div class="img-placeholder"><img src="../assets/img/grafik-04-piramida-populasi.svg" alt="Piramida Populasi"></div>
-<div class="img-placeholder"><img src="../assets/img/grafik-12-rasio-kebutuhan-sektor.svg" alt="Rasio Kebutuhan Sektoral"></div>
-<div class="img-placeholder"><img src="../assets/img/grafik-06-matriks-prioritas.svg" alt="Matriks Prioritas"></div>
-
----
-
 ## Catatan untuk Pendamping
 
 PIN adalah konsep yang paling sering salah dipahami relawan baru. Tekankan: PIN adalah perkiraan, bukan angka pasti. Selalu gunakan rentang.
@@ -253,7 +250,9 @@ function pinCalc() {
   const rAir = parseFloat(document.getElementById('pin-air').value) || 0;
   const rMP = parseFloat(document.getElementById('pin-mp').value) || 0;
   const rNgungsi = parseFloat(document.getElementById('pin-ngungsi').value) || 0;
-  const durasi = parseFloat(document.getElementById('pin-durasi').value) || 1;
+  const durasiRaw = document.getElementById('pin-durasi').value;
+  const durasi = durasiRaw === '' ? 30 : parseFloat(durasiRaw);
+  const fmt = (n) => n.toLocaleString('id-ID');
 
   const vals = [rUsak, rAir, rMP, rNgungsi].filter(v => v > 0);
   const avg = vals.length ? vals.reduce((a,b) => a+b, 0) / vals.length : 0;
@@ -275,22 +274,28 @@ function pinCalc() {
     tbl.innerHTML = '';
     return;
   }
+  if (!(durasi > 0)) {
+    result.innerHTML = 'Durasi operasi harus lebih dari 0 hari.';
+    tbl.innerHTML = '';
+    return;
+  }
 
-  let pinInfo = '<strong>PIN:</strong> ' + pin.toLocaleString() + ' jiwa'
+  let pinInfo = '<strong>PIN:</strong> ' + fmt(pin) + ' jiwa'
     + ' <small>(' + metode + ')</small>';
   if (!direct) {
     const pinMin = Math.round(total * Math.min(...vals) / 100);
     const pinMax = Math.round(total * Math.max(...vals) / 100);
-    pinInfo += ' | <strong>Rentang:</strong> ' + (pinMin !== pinMax ? pinMin.toLocaleString() + ' - ' + pinMax.toLocaleString() : pin.toLocaleString())
+    pinInfo += ' | <strong>Rentang:</strong> ' + (pinMin !== pinMax ? fmt(pinMin) + ' - ' + fmt(pinMax) : fmt(pin))
       + ' | <strong>Rata-rata dampak:</strong> ' + avg.toFixed(1) + '%';
   }
   result.innerHTML = pinInfo;
 
   const sectors = [
-    { name: 'Air Bersih', unit: 'L/org/hari', std: 15, lbl: 'L', id: 'pin-served-air' },
-    { name: 'Makanan', unit: 'kkal/org/hari', std: 2100, lbl: 'kkal', id: 'pin-served-mkn' },
-    { name: 'Shelter', unit: 'unit/5 org', std: 1/5, lbl: 'unit', id: 'pin-served-shl' },
-    { name: 'MCK', unit: 'unit/20 org', std: 1/20, lbl: 'unit', id: 'pin-served-mck' },
+    // daily: kebutuhan harian, dikali durasi. Shelter & MCK adalah unit fisik, tidak dikali durasi.
+    { name: 'Air Bersih', stdText: '15 L/org/hari', std: 15, daily: true, lbl: 'L', id: 'pin-served-air' },
+    { name: 'Makanan', stdText: '2.100 kkal/org/hari', std: 2100, daily: true, lbl: 'kkal', id: 'pin-served-mkn' },
+    { name: 'Shelter', stdText: '1 unit/5 org', std: 1/5, lbl: 'unit', id: 'pin-served-shl' },
+    { name: 'MCK', stdText: '1 unit/20 org', std: 1/20, lbl: 'unit', id: 'pin-served-mck' },
   ];
 
   const servedJiwa = {};
@@ -307,10 +312,11 @@ function pinCalc() {
     + '<th>Gap <small>unit (jiwa)</small></th>'
     + '<th>Prioritas</th></tr>';
   sectors.forEach(s => {
-    const needUnit = Math.round(pin * s.std * durasi);
+    const mult = s.daily ? durasi : 1;
+    const needUnit = Math.ceil(pin * s.std * mult);
     const needJiwa = pin;
     const serveJiwa = servedJiwa[s.id] || 0;
-    const serveUnit = Math.round(serveJiwa * s.std * durasi);
+    const serveUnit = Math.ceil(serveJiwa * s.std * mult);
     const gapUnit = Math.max(0, needUnit - serveUnit);
     const gapJiwa = Math.max(0, needJiwa - serveJiwa);
     const gapPct = needJiwa > 0 ? (gapJiwa / needJiwa * 100) : 0;
@@ -326,10 +332,10 @@ function pinCalc() {
     else { cls = 'prioritas-rendah'; label = 'Rendah'; }
 
     html += '<tr><td>' + s.name + '</td>'
-      + '<td>' + s.std + ' ' + s.unit + '</td>'
-      + '<td>' + needUnit.toLocaleString() + ' ' + s.lbl + ' <small>(' + needJiwa.toLocaleString() + ' jiwa)</small></td>'
-      + '<td><input type="number" id="' + s.id + '" oninput="pinCalc()" value="' + (serveJiwa || '') + '" placeholder="0" title="Jumlah jiwa yang sudah terlayani"></td>'
-      + '<td>' + gapUnit.toLocaleString() + ' ' + s.lbl + ' <small>(' + gapJiwa.toLocaleString() + ' jiwa)</small></td>'
+      + '<td>' + s.stdText + '</td>'
+      + '<td>' + fmt(needUnit) + ' ' + s.lbl + ' <small>(' + fmt(needJiwa) + ' jiwa)</small></td>'
+      + '<td><input type="number" id="' + s.id + '" onchange="pinCalc()" value="' + (serveJiwa || '') + '" placeholder="0" title="Jumlah jiwa yang sudah terlayani"></td>'
+      + '<td>' + fmt(gapUnit) + ' ' + s.lbl + ' <small>(' + fmt(gapJiwa) + ' jiwa)</small></td>'
       + '<td class="' + cls + '">' + label
       + ' <small>(sev' + sev + '/urg' + urg + ')</small></td></tr>';
   });
@@ -337,7 +343,7 @@ function pinCalc() {
 
   html += '<div style="margin-top:6px;display:flex;flex-wrap:wrap;gap:8px 16px;font-size:var(--text-xs);color:var(--color-gray-500)">'
     + '<span><strong>Satuan:</strong> Kebutuhan & Gap dalam unit sektor <small>(L, kkal, unit)</small> dan jiwa.</span>'
-    + '<span><strong>Terbantu:</strong> isi dalam jiwa otomatis dikonversi ke unit.</span>'
+    + '<span><strong>Terbantu:</strong> isi dalam jiwa, lalu tekan Enter/Tab untuk menghitung ulang.</span>'
     + '<span><strong>Severitas & Urgensi:</strong> atur dropdown di bawah.</span>'
     + '</div>';
 
@@ -379,7 +385,7 @@ function pinCalc() {
   if (kombo.some(s => s.gap > 0)) {
     const top = kombo[0];
     html += '<div class="pin-rekomendasi"><strong>Rekomendasi:</strong> Prioritaskan '
-      + top.name + ' (gap ' + top.gap.toLocaleString() + ' jiwa).';
+      + top.name + ' (gap ' + fmt(top.gap) + ' jiwa).';
     if (kombo[1] && kombo[1].gap > 0) html += ' Lanjut ke ' + kombo[1].name + '.';
     html += '</div>';
   }

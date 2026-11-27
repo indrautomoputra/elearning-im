@@ -1,14 +1,15 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="id">
 <head>
  <meta charset="UTF-8" />
+ <script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
  <title>Peran Relawan Lokal | IM Cell PMI</title>
  <meta name="description" content="Panduan untuk relawan PMI di lapangan: menghubungkan data bencana dengan tim IM Cell Pusat melalui Kobo, Excel, dan produk sederhana." />
  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
  <link rel="preconnect" href="https://fonts.googleapis.com" />
  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
- <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+ <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;650;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
  <link rel="stylesheet" href="../assets/css/main.css" />
  <link rel="stylesheet" href="../assets/css/style.css" />
 </head>
@@ -47,20 +48,27 @@
   </main>
 
   <footer class="site-footer">
-  <div class="footer-main">
-   <div>
-    IM Cell PMI
-    <div class="footer-attr">Dibangun oleh <strong>@indrautomoputra</strong> - bukan dokumen resmi PMI/IFRC, untuk tujuan pembelajaran.</div>
+  <div class="footer-wrap">
+   <div class="footer-top">
+    <div class="footer-brand">
+     <a href="../index.html" class="footer-title">IM Cell PMI</a>
+     <p>Modul belajar Information Management untuk relawan PMI di posko bencana.</p>
+     <div class="footer-logos">
+      <span class="footer-support">Didukung oleh</span>
+      <a href="https://pmi.or.id/" target="_blank" rel="noopener"><img src="../assets/img/logo-pmi.svg" alt="PMI" class="footer-logo" /></a>
+      <a href="https://www.ifrc.org/" target="_blank" rel="noopener"><img src="../assets/img/logo-ifrc.svg" alt="IFRC" class="footer-logo footer-logo-ifrc" /></a>
+     </div>
+    </div>
+    <nav id="footer-nav" class="footer-nav" aria-label="Navigasi footer"></nav>
    </div>
-   <div class="footer-logos">
-    <span class="footer-support">Didukung oleh</span>
-    <a href="https://pmi.or.id/" target="_blank" rel="noopener"><img src="../assets/img/logo-pmi.svg" alt="PMI" class="footer-logo" /></a>
-    <a href="https://www.ifrc.org/" target="_blank" rel="noopener"><img src="../assets/img/logo-ifrc.svg" alt="IFRC" class="footer-logo footer-logo-ifrc" /></a>
+   <div class="footer-bottom">
+    <span>Dibangun oleh <strong>@indrautomoputra</strong></span>
+    <span>Bukan dokumen resmi PMI/IFRC · untuk tujuan pembelajaran</span>
    </div>
   </div>
-  </footer>
+ </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/marked@15/marked.min.js"></script>
+  <script src="../assets/js/marked.min.js"></script>
   <script src="../assets/js/main.js"></script>
 
 
@@ -110,7 +118,7 @@ Topik ini untuk kamu yang bertugas di lokasi bencana dan akan membantu tim IM Pu
 
 Relawan lokal adalah jembatan antara data di lapangan dengan tim IM yang bekerja di posko/pusat. Alurnya sederhana:
 
-**Lapangan - Kamu - Tim IM Pusat**
+**Lapangan → Kamu → Tim IM Pusat**
 
 Tugas utamamu:
 1. **Enumerator** - bantu relawan lain mengisi form dan mengirim data
@@ -194,7 +202,7 @@ Tidak semua produk harus pakai QGIS atau Power BI. Tim IM akan menyesuaikan perm
 
 ## Checklist Cepat
 
-- [ ] Paham alur: lapangan - kamu - tim IM Pusat
+- [ ] Paham alur: lapangan → kamu → tim IM Pusat
 - [ ] Bisa bantu enumerator isi form Kobo
 - [ ] Bisa buka Excel dan cek kelengkapan data
 - [ ] Tahu cara hubungi tim IM Pusat kalau ada masalah

@@ -1,7 +1,8 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="id">
 <head>
  <meta charset="UTF-8" />
+ <script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
  <title>Memahami IM | IM Cell PMI</title>
  <meta name="description" content="Pengenalan dasar Information Management untuk relawan IM Cell PMI." />
@@ -9,7 +10,7 @@
  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
  <link rel="preconnect" href="https://fonts.googleapis.com" />
  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
- <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+ <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;650;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
  <link rel="stylesheet" href="../assets/css/main.css" />
  <link rel="stylesheet" href="../assets/css/style.css" />
 </head>
@@ -54,21 +55,28 @@
 
   <!-- Footer -->
   <footer class="site-footer">
-  <div class="footer-main">
-   <div>
-    IM Cell PMI
-    <div class="footer-attr">Dibangun oleh <strong>@indrautomoputra</strong> - bukan dokumen resmi PMI/IFRC, untuk tujuan pembelajaran.</div>
+  <div class="footer-wrap">
+   <div class="footer-top">
+    <div class="footer-brand">
+     <a href="../index.html" class="footer-title">IM Cell PMI</a>
+     <p>Modul belajar Information Management untuk relawan PMI di posko bencana.</p>
+     <div class="footer-logos">
+      <span class="footer-support">Didukung oleh</span>
+      <a href="https://pmi.or.id/" target="_blank" rel="noopener"><img src="../assets/img/logo-pmi.svg" alt="PMI" class="footer-logo" /></a>
+      <a href="https://www.ifrc.org/" target="_blank" rel="noopener"><img src="../assets/img/logo-ifrc.svg" alt="IFRC" class="footer-logo footer-logo-ifrc" /></a>
+     </div>
+    </div>
+    <nav id="footer-nav" class="footer-nav" aria-label="Navigasi footer"></nav>
    </div>
-   <div class="footer-logos">
-    <span class="footer-support">Didukung oleh</span>
-    <a href="https://pmi.or.id/" target="_blank" rel="noopener"><img src="../assets/img/logo-pmi.svg" alt="PMI" class="footer-logo" /></a>
-    <a href="https://www.ifrc.org/" target="_blank" rel="noopener"><img src="../assets/img/logo-ifrc.svg" alt="IFRC" class="footer-logo footer-logo-ifrc" /></a>
+   <div class="footer-bottom">
+    <span>Dibangun oleh <strong>@indrautomoputra</strong></span>
+    <span>Bukan dokumen resmi PMI/IFRC · untuk tujuan pembelajaran</span>
    </div>
   </div>
-  </footer>
+ </footer>
 
   <!-- Marked.js: render markdown dari CDN -->
-  <script src="https://cdn.jsdelivr.net/npm/marked@15/marked.min.js"></script>
+  <script src="../assets/js/marked.min.js"></script>
   <!-- main.js: inisialisasi SPA -->
   <script src="../assets/js/main.js"></script>
 
@@ -121,6 +129,12 @@ IM adalah proses mengumpulkan, mengolah, menyajikan, dan menyebarkan informasi y
 IM Cell PMI berada di bawah koordinasi Perencanaan dan Monitoring. Kita bukan pengganti sektor teknis - kita adalah pendukung data yang membantu sektor lain menyajikan data mereka secara konsisten.
 
 Tanpa IM, data tersebar dan keputusan berdasarkan asumsi. Dengan IM, data terpusat dan keputusan berdasarkan fakta.
+
+<figure class="chart"><img class="chart-light" src="../assets/img/grafik-02-alur-data-keputusan.svg" alt="Alur data menuju keputusan: input lapangan, proses IM Cell, produk IM, keputusan manajer operasi" loading="lazy"><img class="chart-dark" src="../assets/img/grafik-02-alur-data-keputusan-dark.svg" alt="" aria-hidden="true" loading="lazy"></figure>
+
+Siklus kerja harian IM Cell PMI berulang setiap hari:
+
+<figure class="chart"><img class="chart-light" src="../assets/img/grafik-01-siklus-im-harian.svg" alt="Siklus IM harian: pagi kumpulkan data, siang olah, sore laporkan, malam backup" loading="lazy"><img class="chart-dark" src="../assets/img/grafik-01-siklus-im-harian-dark.svg" alt="" aria-hidden="true" loading="lazy"></figure>
 
 ### Hubungan dengan Struktur Surge IFRC
 
@@ -213,13 +227,6 @@ Eskalasi ke pendamping atau IM senior jika:
 - Ada indikasi data palsu atau manipulasi
 - Kamu diminta membuat keputusan tanpa data yang cukup
 - Terjadi selisih data besar antar sumber (>20%) dan tidak bisa diverifikasi
-
----
-
-## Grafik atau Visual Terkait
-
-<div class="img-placeholder"><img src="../assets/img/grafik-01-siklus-im-harian.svg" alt="Siklus IM Harian"></div>
-<div class="img-placeholder"><img src="../assets/img/grafik-02-alur-data-keputusan.svg" alt="Alur Data ke Keputusan"></div>
 
 ---
 

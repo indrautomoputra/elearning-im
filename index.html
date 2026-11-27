@@ -3,6 +3,7 @@
 <head>
  <!-- Meta & font: charset, viewport, OG, favicon, Google Fonts, CSS -->
  <meta charset="UTF-8" />
+ <script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
  <title>IM Cell PMI</title>
  <meta name="description" content="Panduan untuk relawan lokal PMI di lokasi bencana. Semi-LMS untuk Information Management Cell PMI." />
@@ -13,7 +14,7 @@
  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
  <link rel="preconnect" href="https://fonts.googleapis.com" />
  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
- <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+ <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;650;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
  <link rel="stylesheet" href="assets/css/main.css" />
  <link rel="stylesheet" href="assets/css/style.css" />
 </head>
@@ -38,159 +39,185 @@
  </div>
  </header>
 
- <main id="main" class="main-content landing">
- <section class="hero">
- <!-- Hero: judul, deskripsi, CTA -->
- <div class="hero-content">
- <h1><em>Information Management</em><br />IM Cell PMI</h1>
- <p>Platform pembelajaran Information Management untuk Tim IM Cell PMI. Bukan kelas formal, langsung praktik, langsung berguna di posko.</p>
-  <a href="#topik" class="hero-cta">Mulai Belajar</a>
- <div class="disclaimer">
- <strong>Disclaimer:</strong> Materi ini merupakan rangkuman pembelajaran Information Management untuk Tim IM Cell PMI dan <strong>bukan</strong> dokumen resmi PMI atau IFRC.
- </div>
+ <main id="main" class="main-content landing home">
+
+ <!-- Hero: teks kiri, foto kanan -->
+ <section class="home-hero">
+  <div class="home-wrap home-hero-grid">
+   <div class="home-hero-text">
+    <p class="home-eyebrow">Platform belajar · IM Cell PMI</p>
+    <h1><em>Information Management</em> untuk relawan di posko.</h1>
+    <p class="home-lead">Bukan kelas formal. Langsung praktik, langsung berguna di posko bencana.</p>
+    <div class="home-actions">
+     <a href="topics/01-memahami-im.html" class="btn btn-primary">Mulai belajar</a>
+     <a href="#topik" class="btn btn-ghost">Lihat semua topik</a>
+    </div>
+    <dl class="home-stats">
+     <div><dt>8</dt><dd>Topik inti</dd></div>
+     <div><dt>4</dt><dd>Panduan tools</dd></div>
+     <div><dt>1</dt><dd>Panduan OJT</dd></div>
+    </dl>
+   </div>
+   <div class="home-hero-media" role="img" aria-label="Relawan PMI"></div>
   </div>
  </section>
 
- <!-- Tentang Platform -->
- <section id="tentang" class="about-section">
-  <h2>Tentang Platform Ini</h2>
- <p>IM Cell PMI dirancang untuk kamu relawan lokal yang sedang atau akan bertugas di posko bencana. Semua materi langsung terkait dengan kerja nyata: dari setup sistem, analisis data, sampai menyusun paket data untuk RenOps.</p>
- <p>Kamu bisa belajar secara tidak berurutan. Butuh cara cepat hitung PIN? Langsung buka topiknya. Mau cek apakah data siap dikirim? Pakai checklist QA.</p>
- </section>
-
-
-
- <section id="topik" class="about-section">
- <h2>Mulai Belajar</h2>
- <p>Pilih topik sesuai kebutuhanmu di posko:</p>
- <!-- Daftar Topik Belajar -->
- <div class="topic-grid">
- <!-- Kartu topik 1-8 -->
-   <a href="topics/01-memahami-im.html" class="topic-card">
-  <img class="topic-icon topic-icon-light" src="assets/img/topic-01-colour.svg" alt=""><img class="topic-icon topic-icon-dark" src="assets/img/topic-01-white.svg" alt="">
-  <div class="topic-body"><div class="topic-head"><h3>Memahami IM</h3></div>
-  <p>Apa itu Information Management, peran IM Cell PMI, siklus kerja harian, dan prinsip triangulasi.</p>
-  <span class="topic-badge">Mulai dari sini jika baru</span></div>
-  </a>
-  <a href="topics/02-setup-orientasi-sistem.html" class="topic-card">
-  <img class="topic-icon topic-icon-light" src="assets/img/topic-02-colour.svg" alt=""><img class="topic-icon topic-icon-dark" src="assets/img/topic-02-white.svg" alt="">
-  <div class="topic-body"><div class="topic-head"><h3>Setup &amp; Orientasi Sistem</h3></div>
-  <p>Onboarding akses, MS Teams, SharePoint, GitHub Kanban semua yang harus siap di hari pertama.</p>
-  <span class="topic-badge">Hari pertama di posko</span></div>
-  </a>
-  <a href="topics/03-tools-operasional.html" class="topic-card">
-  <img class="topic-icon topic-icon-light" src="assets/img/topic-03-colour.svg" alt=""><img class="topic-icon topic-icon-dark" src="assets/img/topic-03-white.svg" alt="">
-  <div class="topic-body"><div class="topic-head"><h3>Tools Operasional</h3></div>
-  <p>Data sekunder dan triase sumber, KoboToolbox, Excel, QGIS, Power BI.</p>
-  <span class="topic-badge">Saat mulai pegang data</span></div>
-  </a>
-  <a href="topics/04-analisis-kebutuhan.html" class="topic-card">
-  <img class="topic-icon topic-icon-light" src="assets/img/topic-04-colour.svg" alt=""><img class="topic-icon topic-icon-dark" src="assets/img/topic-04-white.svg" alt="">
-  <div class="topic-body"><div class="topic-head"><h3>Analisis Kebutuhan</h3></div>
-  <p>Tiga pilar analisis IFRC, mengidentifikasi info gap, dan wawancara informan kunci (KII).</p>
-  <span class="topic-badge">Saat data mulai masuk</span></div>
-  </a>
-  <a href="topics/05-pin-prioritas.html" class="topic-card">
-  <img class="topic-icon topic-icon-light" src="assets/img/topic-05-colour.svg" alt=""><img class="topic-icon topic-icon-dark" src="assets/img/topic-05-white.svg" alt="">
-  <div class="topic-body"><div class="topic-head"><h3>PIN &amp; Prioritas</h3></div>
-  <p>Menghitung People in Need, lapisan data, rasio kebutuhan sektoral, dan analisis prioritas.</p>
-  <span class="topic-badge">Untuk hitung kebutuhan</span></div>
-  </a>
-  <a href="topics/06-produk-im.html" class="topic-card">
-  <img class="topic-icon topic-icon-light" src="assets/img/topic-06-colour.svg" alt=""><img class="topic-icon topic-icon-dark" src="assets/img/topic-06-white.svg" alt="">
-  <div class="topic-body"><div class="topic-head"><h3>Produk IM</h3></div>
-  <p>SitRep, harmonisasi data sektoral, matriks 4W, Impact Tracker cara buat output IM yang benar.</p>
-  <span class="topic-badge">Saat harus melapor</span></div>
-  </a>
-  <a href="topics/07-paket-data-renops.html" class="topic-card">
-  <img class="topic-icon topic-icon-light" src="assets/img/topic-07-colour.svg" alt=""><img class="topic-icon topic-icon-dark" src="assets/img/topic-07-white.svg" alt="">
-  <div class="topic-body"><div class="topic-head"><h3>Paket Data RenOps</h3></div>
-  <p>Komponen paket data pendukung RenOps, standar kualitas, dan tips visualisasi.</p>
-  <span class="topic-badge">Untuk dukung keputusan</span></div>
-  </a>
-  <a href="topics/08-relawan-lokal.html" class="topic-card">
-  <img class="topic-icon topic-icon-light" src="assets/img/topic-08-colour.svg" alt=""><img class="topic-icon topic-icon-dark" src="assets/img/topic-08-white.svg" alt="">
-  <div class="topic-body"><div class="topic-head"><h3>Peran Relawan Lokal</h3></div>
-  <p>Menjadi penghubung data lapangan dengan tim IM Pusat lewat Kobo, Excel, dan produk sederhana.</p>
-  <span class="topic-badge">Untuk relawan di lokasi</span></div>
-  </a>
- </div>
- </section>
-
-
-
- <!-- Grafik Referensi Cepat (collapsible) -->
- <section class="about-section">
- <details class="collapsible-section">
- <summary><h2>Grafik Referensi Cepat</h2></summary>
- <div class="ref-grid">
-<div class="img-placeholder"><img src="assets/img/grafik-01-siklus-im-harian.svg" alt="Siklus IM Harian"></div>
-<div class="img-placeholder"><img src="assets/img/grafik-02-alur-data-keputusan.svg" alt="Alur Data ke Keputusan"></div>
-<div class="img-placeholder"><img src="assets/img/grafik-04-piramida-populasi.svg" alt="Piramida Populasi"></div>
-<div class="img-placeholder"><img src="assets/img/grafik-07-alur-4w.svg" alt="Alur 4W"></div>
- </div>
- </details>
- </section>
-
- <section id="kontribusi" class="about-section contribute-section">
- <h2>Berkontribusi</h2>
- <p>Kontribusi dari relawan, pendamping, atau siapa pun di komunitas IM Cell PMI sangat terbuka.</p>
- <p>Repo: <a href="https://github.com/indrautomoputra/elearning-im">github.com/indrautomoputra/elearning-im</a></p>
-
- <h3>Panduan</h3>
- <ol class="guide-steps">
-  <li><strong>Fork repository ini</strong> ke akun GitHub kamu.</li>
-  <li><strong>Buat branch</strong> untuk perubahanmu: <code>git checkout -b fix/typo</code> atau <code>feature/nama-fitur</code>.</li>
-  <li><strong>Lakukan perubahan</strong> - pastikan mengikuti pola dan struktur yang sudah ada.</li>
-  <li><strong>Uji perubahan</strong> - buka file HTML di browser, pastikan tidak ada error.</li>
-  <li><strong>Buat Pull Request</strong> - jelaskan apa yang diubah dan mengapa.</li>
- </ol>
-
- <h3>Yang Bisa Dibantu</h3>
- <div class="block-grid">
-  <div class="block-card"><h3>Konten</h3><p>Memperbaiki typo, menambahkan contoh lapangan, memperbarui data</p></div>
-  <div class="block-card"><h3>Visual</h3><p>Menambahkan grafik, diagram, atau infografis baru</p></div>
-  <div class="block-card"><h3>Kode</h3><p>Memperbaiki bug CSS/JS, meningkatkan aksesibilitas, optimasi performa</p></div>
-  <div class="block-card"><h3>Konten Baru</h3><p>Menambahkan topik baru, panduan tool, atau studi kasus</p></div>
-  <div class="block-card"><h3>Laporkan Masalah</h3><p>Buka <a href="https://github.com/indrautomoputra/elearning-im/issues">issue</a> di GitHub</p></div>
- </div>
-
- <div class="pedoman-grid">
-  <div>
-   <h3>Pedoman Konten</h3>
-   <ul>
-    <li>Gunakan bahasa Indonesia yang sederhana dan praktis</li>
-    <li>Hindari jargon yang tidak perlu; jika ada, jelaskan</li>
-    <li>Setiap topik harus punya contoh lapangan dan tugas praktik</li>
-    <li>Tulis dari sudut pandang relawan di posko</li>
-    <li>Sertakan kapan harus eskalasi ke IM senior</li>
-   </ul>
+ <!-- Tentang -->
+ <section id="tentang" class="home-section">
+  <div class="home-wrap home-split">
+   <h2>Tentang platform ini</h2>
+   <div>
+    <p>IM Cell PMI dirancang untuk kamu relawan lokal yang sedang atau akan bertugas di posko bencana. Semua materi langsung terkait dengan kerja nyata: dari setup sistem, analisis data, sampai menyusun paket data untuk RenOps.</p>
+    <p>Kamu bisa belajar secara tidak berurutan. Butuh cara cepat hitung PIN? Langsung buka topiknya. Mau cek apakah data siap dikirim? Pakai checklist QA.</p>
+   </div>
   </div>
-  <div>
-   <h3>Pedoman Kode</h3>
-   <ul>
-    <li>CSS: Gunakan design tokens dari <code>tokens.css</code></li>
-    <li>JS: Ikuti gaya kode yang sudah ada (vanilla JS)</li>
-    <li>HTML: Setiap halaman harus punya aksesibilitas dasar</li>
-    <li>Pastikan mode terang dan gelap tetap terbaca</li>
-    <li>Uji di Chrome dan Firefox sebelum Pull Request</li>
-   </ul>
+ </section>
+
+ <!-- Topik -->
+ <section id="topik" class="home-section">
+  <div class="home-wrap">
+   <div class="home-section-head">
+    <h2>Mulai belajar</h2>
+    <p>Pilih topik sesuai kebutuhanmu di posko.</p>
+   </div>
+   <div class="topic-grid">
+    <a href="topics/01-memahami-im.html" class="topic-card">
+     <img class="topic-icon topic-icon-light" src="assets/img/topic-01-colour.svg" alt=""><img class="topic-icon topic-icon-dark" src="assets/img/topic-01-white.svg" alt="">
+     <div class="topic-body"><h3>Memahami IM</h3>
+     <p>Apa itu Information Management, peran IM Cell PMI, siklus kerja harian, dan prinsip triangulasi.</p>
+     <span class="topic-badge">Mulai dari sini jika baru</span></div>
+    </a>
+    <a href="topics/02-setup-orientasi-sistem.html" class="topic-card">
+     <img class="topic-icon topic-icon-light" src="assets/img/topic-02-colour.svg" alt=""><img class="topic-icon topic-icon-dark" src="assets/img/topic-02-white.svg" alt="">
+     <div class="topic-body"><h3>Setup &amp; Orientasi Sistem</h3>
+     <p>Onboarding akses, MS Teams, SharePoint, GitHub Kanban, semua yang harus siap di hari pertama.</p>
+     <span class="topic-badge">Hari pertama di posko</span></div>
+    </a>
+    <a href="topics/03-tools-operasional.html" class="topic-card">
+     <img class="topic-icon topic-icon-light" src="assets/img/topic-03-colour.svg" alt=""><img class="topic-icon topic-icon-dark" src="assets/img/topic-03-white.svg" alt="">
+     <div class="topic-body"><h3>Tools Operasional</h3>
+     <p>Data sekunder dan triase sumber, KoboToolbox, Excel, QGIS, Power BI.</p>
+     <span class="topic-badge">Saat mulai pegang data</span></div>
+    </a>
+    <a href="topics/04-analisis-kebutuhan.html" class="topic-card">
+     <img class="topic-icon topic-icon-light" src="assets/img/topic-04-colour.svg" alt=""><img class="topic-icon topic-icon-dark" src="assets/img/topic-04-white.svg" alt="">
+     <div class="topic-body"><h3>Analisis Kebutuhan</h3>
+     <p>Tiga pilar analisis IFRC, mengidentifikasi info gap, dan wawancara informan kunci (KII).</p>
+     <span class="topic-badge">Saat data mulai masuk</span></div>
+    </a>
+    <a href="topics/05-pin-prioritas.html" class="topic-card">
+     <img class="topic-icon topic-icon-light" src="assets/img/topic-05-colour.svg" alt=""><img class="topic-icon topic-icon-dark" src="assets/img/topic-05-white.svg" alt="">
+     <div class="topic-body"><h3>PIN &amp; Prioritas</h3>
+     <p>Menghitung People in Need, lapisan data, rasio kebutuhan sektoral, dan analisis prioritas.</p>
+     <span class="topic-badge">Untuk hitung kebutuhan</span></div>
+    </a>
+    <a href="topics/06-produk-im.html" class="topic-card">
+     <img class="topic-icon topic-icon-light" src="assets/img/topic-06-colour.svg" alt=""><img class="topic-icon topic-icon-dark" src="assets/img/topic-06-white.svg" alt="">
+     <div class="topic-body"><h3>Produk IM</h3>
+     <p>SitRep, harmonisasi data sektoral, matriks 4W, Impact Tracker: cara buat output IM yang benar.</p>
+     <span class="topic-badge">Saat harus melapor</span></div>
+    </a>
+    <a href="topics/07-paket-data-renops.html" class="topic-card">
+     <img class="topic-icon topic-icon-light" src="assets/img/topic-07-colour.svg" alt=""><img class="topic-icon topic-icon-dark" src="assets/img/topic-07-white.svg" alt="">
+     <div class="topic-body"><h3>Paket Data RenOps</h3>
+     <p>Komponen paket data pendukung RenOps, standar kualitas, dan tips visualisasi.</p>
+     <span class="topic-badge">Untuk dukung keputusan</span></div>
+    </a>
+    <a href="topics/08-relawan-lokal.html" class="topic-card">
+     <img class="topic-icon topic-icon-light" src="assets/img/topic-08-colour.svg" alt=""><img class="topic-icon topic-icon-dark" src="assets/img/topic-08-white.svg" alt="">
+     <div class="topic-body"><h3>Peran Relawan Lokal</h3>
+     <p>Menjadi penghubung data lapangan dengan tim IM Pusat lewat Kobo, Excel, dan produk sederhana.</p>
+     <span class="topic-badge">Untuk relawan di lokasi</span></div>
+    </a>
+   </div>
   </div>
- </div>
+ </section>
+
+ <!-- Akses cepat: tools & OJT -->
+ <section class="home-section">
+  <div class="home-wrap">
+   <div class="home-section-head">
+    <h2>Panduan cepat</h2>
+    <p>Langsung ke tools yang sedang kamu pakai.</p>
+   </div>
+   <div class="quick-grid">
+    <a href="topics/tools-kobotoolbox.html" class="quick-link"><strong>KoboToolbox</strong><span>Form &amp; pengumpulan data</span></a>
+    <a href="topics/tools-excel.html" class="quick-link"><strong>Excel</strong><span>Olah &amp; bersihkan data</span></a>
+    <a href="topics/tools-qgis.html" class="quick-link"><strong>QGIS</strong><span>Peta operasi</span></a>
+    <a href="topics/tools-powerbi.html" class="quick-link"><strong>Power BI</strong><span>Dashboard</span></a>
+    <a href="topics/ojt-di-posko.html" class="quick-link"><strong>OJT di Posko</strong><span>Alur harian &amp; target mingguan</span></a>
+   </div>
+  </div>
+ </section>
+
+ <!-- Kontribusi -->
+ <section id="kontribusi" class="home-section home-contribute">
+  <div class="home-wrap">
+   <div class="home-section-head">
+    <h2>Berkontribusi</h2>
+    <p>Terbuka untuk relawan, pendamping, dan komunitas IM Cell PMI. Repo: <a href="https://github.com/indrautomoputra/elearning-im">github.com/indrautomoputra/elearning-im</a></p>
+   </div>
+   <ol class="guide-steps">
+    <li><strong>Fork repository</strong> ke akun GitHub kamu.</li>
+    <li><strong>Buat branch</strong> misalnya <code>fix/typo</code> atau <code>feature/nama-fitur</code>.</li>
+    <li><strong>Lakukan perubahan</strong> sesuai pola dan struktur yang ada.</li>
+    <li><strong>Uji perubahan</strong> di browser, pastikan tidak ada error.</li>
+    <li><strong>Buat Pull Request</strong> dan jelaskan apa yang diubah.</li>
+   </ol>
+   <div class="home-columns">
+    <div>
+     <h3>Yang bisa dibantu</h3>
+     <ul>
+      <li><strong>Konten:</strong> typo, contoh lapangan, data terbaru</li>
+      <li><strong>Visual:</strong> grafik, diagram, infografis</li>
+      <li><strong>Kode:</strong> bug CSS/JS, aksesibilitas, performa</li>
+      <li><strong>Konten baru:</strong> topik, panduan tool, studi kasus</li>
+      <li><strong>Masalah:</strong> buka <a href="https://github.com/indrautomoputra/elearning-im/issues">issue</a> di GitHub</li>
+     </ul>
+    </div>
+    <div>
+     <h3>Pedoman konten</h3>
+     <ul>
+      <li>Bahasa Indonesia yang sederhana dan praktis</li>
+      <li>Hindari jargon; jika ada, jelaskan</li>
+      <li>Setiap topik punya contoh lapangan dan tugas praktik</li>
+      <li>Tulis dari sudut pandang relawan di posko</li>
+      <li>Sertakan kapan harus eskalasi ke IM senior</li>
+     </ul>
+    </div>
+    <div>
+     <h3>Pedoman kode</h3>
+     <ul>
+      <li>CSS: pakai design tokens dari <code>tokens.css</code></li>
+      <li>JS: vanilla, ikuti gaya yang ada</li>
+      <li>HTML: aksesibilitas dasar di setiap halaman</li>
+      <li>Mode terang dan gelap tetap terbaca</li>
+      <li>Uji di Chrome dan Firefox sebelum PR</li>
+     </ul>
+    </div>
+   </div>
+  </div>
  </section>
  </main>
 
  <!-- Footer -->
  <footer class="site-footer">
-  <div class="footer-main">
-   <div>
-    IM Cell PMI
-    <div class="footer-attr">Dibangun oleh <strong>@indrautomoputra</strong> - bukan dokumen resmi PMI/IFRC, untuk tujuan pembelajaran.</div>
+  <div class="footer-wrap">
+   <div class="footer-top">
+    <div class="footer-brand">
+     <a href="index.html" class="footer-title">IM Cell PMI</a>
+     <p>Modul belajar Information Management untuk relawan PMI di posko bencana.</p>
+     <div class="footer-logos">
+      <span class="footer-support">Didukung oleh</span>
+      <a href="https://pmi.or.id/" target="_blank" rel="noopener"><img src="assets/img/logo-pmi.svg" alt="PMI" class="footer-logo" /></a>
+      <a href="https://www.ifrc.org/" target="_blank" rel="noopener"><img src="assets/img/logo-ifrc.svg" alt="IFRC" class="footer-logo footer-logo-ifrc" /></a>
+     </div>
+    </div>
+    <nav id="footer-nav" class="footer-nav" aria-label="Navigasi footer"></nav>
    </div>
-   <div class="footer-logos">
-    <span class="footer-support">Didukung oleh</span>
-    <a href="https://pmi.or.id/" target="_blank" rel="noopener"><img src="assets/img/logo-pmi.svg" alt="PMI" class="footer-logo" /></a>
-    <a href="https://www.ifrc.org/" target="_blank" rel="noopener"><img src="assets/img/logo-ifrc.svg" alt="IFRC" class="footer-logo footer-logo-ifrc" /></a>
+   <div class="footer-bottom">
+    <span>Dibangun oleh <strong>@indrautomoputra</strong></span>
+    <span>Bukan dokumen resmi PMI/IFRC · untuk tujuan pembelajaran</span>
    </div>
   </div>
  </footer>

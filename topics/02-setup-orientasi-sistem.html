@@ -1,14 +1,15 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="id">
 <head>
  <meta charset="UTF-8" />
+ <script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
  <title>Setup & Orientasi Sistem | IM Cell PMI</title>
  <meta name="description" content="Onboarding akses, MS Teams, SharePoint, GitHub Kanban untuk relawan IM." />
  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
  <link rel="preconnect" href="https://fonts.googleapis.com" />
  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
- <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+ <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;650;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
  <link rel="stylesheet" href="../assets/css/main.css" />
  <link rel="stylesheet" href="../assets/css/style.css" />
 </head>
@@ -47,20 +48,27 @@
   </main>
 
   <footer class="site-footer">
-  <div class="footer-main">
-   <div>
-    IM Cell PMI
-    <div class="footer-attr">Dibangun oleh <strong>@indrautomoputra</strong> - bukan dokumen resmi PMI/IFRC, untuk tujuan pembelajaran.</div>
+  <div class="footer-wrap">
+   <div class="footer-top">
+    <div class="footer-brand">
+     <a href="../index.html" class="footer-title">IM Cell PMI</a>
+     <p>Modul belajar Information Management untuk relawan PMI di posko bencana.</p>
+     <div class="footer-logos">
+      <span class="footer-support">Didukung oleh</span>
+      <a href="https://pmi.or.id/" target="_blank" rel="noopener"><img src="../assets/img/logo-pmi.svg" alt="PMI" class="footer-logo" /></a>
+      <a href="https://www.ifrc.org/" target="_blank" rel="noopener"><img src="../assets/img/logo-ifrc.svg" alt="IFRC" class="footer-logo footer-logo-ifrc" /></a>
+     </div>
+    </div>
+    <nav id="footer-nav" class="footer-nav" aria-label="Navigasi footer"></nav>
    </div>
-   <div class="footer-logos">
-    <span class="footer-support">Didukung oleh</span>
-    <a href="https://pmi.or.id/" target="_blank" rel="noopener"><img src="../assets/img/logo-pmi.svg" alt="PMI" class="footer-logo" /></a>
-    <a href="https://www.ifrc.org/" target="_blank" rel="noopener"><img src="../assets/img/logo-ifrc.svg" alt="IFRC" class="footer-logo footer-logo-ifrc" /></a>
+   <div class="footer-bottom">
+    <span>Dibangun oleh <strong>@indrautomoputra</strong></span>
+    <span>Bukan dokumen resmi PMI/IFRC · untuk tujuan pembelajaran</span>
    </div>
   </div>
-  </footer>
+ </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/marked@15/marked.min.js"></script>
+  <script src="../assets/js/marked.min.js"></script>
   <script src="../assets/js/main.js"></script>
 
 
@@ -116,10 +124,10 @@ Kuncinya: konsistensi. Nama file, struktur folder, dan cara update tugas harus s
 ### Onboarding Sistem
 
 1. Minta akses ke pendamping IM untuk semua sistem berikut:
- - Email PMI
- - Microsoft 365 (Teams, SharePoint, Excel Online)
- - GitHub organisasi
- - KoboToolbox (jika bertugas kelola survei)
+   - Email PMI
+   - Microsoft 365 (Teams, SharePoint, Excel Online)
+   - GitHub organisasi
+   - KoboToolbox (jika bertugas kelola survei)
 2. Gabung ke channel MS Teams IM Cell PMI dan grup WhatsApp
 3. Buka folder SharePoint dan pelajari struktur foldernya
 4. Cek GitHub board - lihat tugas yang ada di kolom To Do
@@ -129,6 +137,12 @@ Kuncinya: konsistensi. Nama file, struktur folder, dan cara update tugas harus s
 Gunakan format: `YYYY-MM-DD_Tipe_Deskripsi_v{N}.ext`
 
 Contoh: `2024-01-15_SitRep_Harian_v1.xlsx`
+
+### Struktur Folder dan Alur Data
+
+<figure class="chart"><img class="chart-light" src="../assets/img/grafik-09-struktur-folder-im-cell.svg" alt="Struktur folder IM-Cell: 01_Data (Incoming, Cleaned, Archive) dan 02_Analysis (SitRep)" loading="lazy"><img class="chart-dark" src="../assets/img/grafik-09-struktur-folder-im-cell-dark.svg" alt="" aria-hidden="true" loading="lazy"></figure>
+
+<figure class="chart"><img class="chart-light" src="../assets/img/grafik-10-alur-upload.svg" alt="Alur data Incoming, Cleaned, Archive" loading="lazy"><img class="chart-dark" src="../assets/img/grafik-10-alur-upload-dark.svg" alt="" aria-hidden="true" loading="lazy"></figure>
 
 ### Navigasi MS Teams
 
@@ -194,13 +208,6 @@ Eskalasi ke pendamping jika:
 
 ---
 
-## Grafik atau Visual Terkait
-
-<div class="img-placeholder"><img src="../assets/img/grafik-09-struktur-folder-im-cell.svg" alt="Struktur Folder IM Cell PMI"></div>
-<div class="img-placeholder"><img src="../assets/img/grafik-10-alur-upload.svg" alt="Alur Upload"></div>
-
----
-
 ## Catatan untuk Pendamping
 
 Relawan baru bisa kewalahan dengan banyaknya sistem. Prioritaskan: akses email dan Teams dulu, baru SharePoint dan GitHub.
@@ -213,8 +220,8 @@ Buat panduan cetak 1 halaman - langkah-langkah login dan navigasi dasar. Tempel 
 
 - Pastikan akses semua sistem siap di hari pertama
 - Gunakan format nama file standar
-- Struktur folder: Incoming (mentah) - Cleaned (siap olah) - Archive (lama)
-- GitHub: To Do - In Progress - Review - Done
+- Struktur folder: Incoming (mentah) → Cleaned (siap olah) → Archive (lama)
+- GitHub: To Do → In Progress → Review → Done
 - Jangan edit file di folder Incoming - salin dulu ke Cleaned
 </script>
 </body>

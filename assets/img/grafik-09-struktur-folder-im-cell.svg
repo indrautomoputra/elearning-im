@@ -1,98 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="auto">
-<defs>
-  <style>
-    text { font-family: Arial, Helvetica, sans-serif; }
-  </style>
-  <linearGradient id="headerGrad" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0%" stop-color="#D32F2F"/>
-    <stop offset="100%" stop-color="#B71C1C"/>
-  </linearGradient>
-  <linearGradient id="folderGrad" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0%" stop-color="#FFF9C4"/>
-    <stop offset="100%" stop-color="#FFF176"/>
-  </linearGradient>
-  <linearGradient id="folderOpen" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0%" stop-color="#FFF9C4"/>
-    <stop offset="100%" stop-color="#FFEE58"/>
-  </linearGradient>
-</defs>
-<rect x="0" y="0" width="800" height="500" fill="#FAFAFA" rx="8"/>
-<rect x="0" y="0" width="800" height="60" fill="url(#headerGrad)" rx="8"/>
-<rect x="0" y="30" width="800" height="30" fill="url(#headerGrad)"/>
-<text x="400" y="28" text-anchor="middle" fill="#FFF" font-size="13">TIM INTI — UNIT IMO</text>
-<text x="400" y="48" text-anchor="middle" fill="#FFF" font-size="18" font-weight="bold">Struktur Folder — IM Cell SharePoint</text>
-
-<g transform="translate(60, 85)">
-  <rect x="0" y="0" width="24" height="18" fill="url(#folderGrad)" stroke="#F9A825" stroke-width="1" rx="2"/>
-  <polygon points="0,4 6,4 8,2 24,2 24,4 4,4" fill="#FFF9C4" stroke="#F9A825" stroke-width="0.5"/>
-  <text x="32" y="14" fill="#333" font-size="15" font-weight="bold">IM Cell /</text>
-</g>
-
-<g transform="translate(100, 120)">
-  <rect x="0" y="0" width="24" height="18" fill="url(#folderOpen)" stroke="#F9A825" stroke-width="1" rx="2"/>
-  <polygon points="0,4 6,4 8,2 24,2 24,4 4,4" fill="#FFF9C4" stroke="#F9A825" stroke-width="0.5"/>
-  <text x="32" y="14" fill="#D32F2F" font-size="14" font-weight="bold">01_Incoming /</text>
-</g>
-
-<g transform="translate(140, 152)">
-  <rect x="0" y="0" width="20" height="15" fill="url(#folderGrad)" stroke="#F9A825" stroke-width="1" rx="2"/>
-  <polygon points="0,3 5,3 7,1 20,1 20,3 3,3" fill="#FFF9C4" stroke="#F9A825" stroke-width="0.5"/>
-  <text x="28" y="12" fill="#555" font-size="13">Sektor_Kesehatan</text>
-</g>
-<g transform="translate(140, 178)">
-  <rect x="0" y="0" width="20" height="15" fill="url(#folderGrad)" stroke="#F9A825" stroke-width="1" rx="2"/>
-  <polygon points="0,3 5,3 7,1 20,1 20,3 3,3" fill="#FFF9C4" stroke="#F9A825" stroke-width="0.5"/>
-  <text x="28" y="12" fill="#555" font-size="13">Sektor_Air_Bersih</text>
-</g>
-<g transform="translate(140, 204)">
-  <rect x="0" y="0" width="20" height="15" fill="url(#folderGrad)" stroke="#F9A825" stroke-width="1" rx="2"/>
-  <polygon points="0,3 5,3 7,1 20,1 20,3 3,3" fill="#FFF9C4" stroke="#F9A825" stroke-width="0.5"/>
-  <text x="28" y="12" fill="#555" font-size="13">Laporan_Lapangan</text>
-</g>
-
-<g transform="translate(100, 240)">
-  <rect x="0" y="0" width="24" height="18" fill="url(#folderOpen)" stroke="#F9A825" stroke-width="1" rx="2"/>
-  <polygon points="0,4 6,4 8,2 24,2 24,4 4,4" fill="#FFF9C4" stroke="#F9A825" stroke-width="0.5"/>
-  <text x="32" y="14" fill="#D32F2F" font-size="14" font-weight="bold">02_Working /</text>
-</g>
-
-<g transform="translate(140, 272)">
-  <rect x="0" y="0" width="20" height="15" fill="url(#folderGrad)" stroke="#F9A825" stroke-width="1" rx="2"/>
-  <polygon points="0,3 5,3 7,1 20,1 20,3 3,3" fill="#FFF9C4" stroke="#F9A825" stroke-width="0.5"/>
-  <text x="28" y="12" fill="#555" font-size="13">Analisis</text>
-</g>
-<g transform="translate(140, 298)">
-  <rect x="0" y="0" width="20" height="15" fill="url(#folderGrad)" stroke="#F9A825" stroke-width="1" rx="2"/>
-  <polygon points="0,3 5,3 7,1 20,1 20,3 3,3" fill="#FFF9C4" stroke="#F9A825" stroke-width="0.5"/>
-  <text x="28" y="12" fill="#555" font-size="13">Produk_IM</text>
-</g>
-
-<g transform="translate(100, 334)">
-  <rect x="0" y="0" width="24" height="18" fill="url(#folderOpen)" stroke="#F9A825" stroke-width="1" rx="2"/>
-  <polygon points="0,4 6,4 8,2 24,2 24,4 4,4" fill="#FFF9C4" stroke="#F9A825" stroke-width="0.5"/>
-  <text x="32" y="14" fill="#D32F2F" font-size="14" font-weight="bold">03_Archive /</text>
-</g>
-
-<g transform="translate(140, 366)">
-  <rect x="0" y="0" width="20" height="15" fill="url(#folderGrad)" stroke="#F9A825" stroke-width="1" rx="2"/>
-  <polygon points="0,3 5,3 7,1 20,1 20,3 3,3" fill="#FFF9C4" stroke="#F9A825" stroke-width="0.5"/>
-  <text x="28" y="12" fill="#555" font-size="13">SitRep</text>
-</g>
-<g transform="translate(140, 392)">
-  <rect x="0" y="0" width="20" height="15" fill="url(#folderGrad)" stroke="#F9A825" stroke-width="1" rx="2"/>
-  <polygon points="0,3 5,3 7,1 20,1 20,3 3,3" fill="#FFF9C4" stroke="#F9A825" stroke-width="0.5"/>
-  <text x="28" y="12" fill="#555" font-size="13">Data_Referensi</text>
-</g>
-
-<g transform="translate(100, 428)">
-  <rect x="0" y="0" width="24" height="18" fill="url(#folderOpen)" stroke="#F9A825" stroke-width="1" rx="2"/>
-  <polygon points="0,4 6,4 8,2 24,2 24,4 4,4" fill="#FFF9C4" stroke="#F9A825" stroke-width="0.5"/>
-  <text x="32" y="14" fill="#D32F2F" font-size="14" font-weight="bold">04_Templates /</text>
-</g>
-
-<line x1="145" y1="85" x2="145" y2="120" stroke="#BDBDBD" stroke-width="1.5" stroke-dasharray="3,3"/>
-<line x1="185" y1="120" x2="185" y2="152" stroke="#BDBDBD" stroke-width="1" stroke-dasharray="2,2"/>
-<line x1="145" y1="240" x2="145" y2="120" stroke="#BDBDBD" stroke-width="1.5" stroke-dasharray="3,3"/>
-<line x1="145" y1="334" x2="145" y2="240" stroke="#BDBDBD" stroke-width="1.5" stroke-dasharray="3,3"/>
-<line x1="145" y1="428" x2="145" y2="334" stroke="#BDBDBD" stroke-width="1.5" stroke-dasharray="3,3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Struktur folder IM Cell" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#A8A29E"/></marker><marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#D52B1E"/></marker></defs>
+<rect x="0" y="0" width="800" height="500" rx="0" fill="#FFFFFF"/>
+<text x="40" y="50" font-size="22" font-weight="700" fill="#0B1220">Struktur folder IM Cell</text>
+<text x="40" y="74" font-size="13" font-weight="400" fill="#78716C">Di SharePoint: satu tempat, satu pola nama untuk semua anggota tim.</text>
+<rect x="40" y="98" width="720" height="356" rx="14" fill="#F5F5F4"/><path d="M64 120 h7 l2.5 2.5 h10 a2 2 0 0 1 2 2 v9.5 a2 2 0 0 1 -2 2 h-17.5 a2 2 0 0 1 -2 -2 v-12 a2 2 0 0 1 2 -2z" fill="#D52B1E"/><text x="92" y="131" font-size="14" font-weight="600" fill="#0B1220">IM-Cell /</text><path d="M 74 136 V 168 H 92" fill="none" stroke="#D6D3D1" stroke-width="1.2"/><path d="M98 164 h7 l2.5 2.5 h10 a2 2 0 0 1 2 2 v9.5 a2 2 0 0 1 -2 2 h-17.5 a2 2 0 0 1 -2 -2 v-12 a2 2 0 0 1 2 -2z" fill="#0B1220"/><text x="126" y="175" font-size="14" font-weight="600" fill="#0B1220">01_Data /</text><path d="M 108 180 V 212 H 126" fill="none" stroke="#D6D3D1" stroke-width="1.2"/><path d="M132 208 h7 l2.5 2.5 h10 a2 2 0 0 1 2 2 v9.5 a2 2 0 0 1 -2 2 h-17.5 a2 2 0 0 1 -2 -2 v-12 a2 2 0 0 1 2 -2z" fill="#0B1220"/><text x="160" y="219" font-size="14" font-weight="600" fill="#0B1220">Incoming /</text><line x1="258" y1="215" x2="392" y2="215" stroke="#D6D3D1" stroke-width="1" stroke-dasharray="2 4"/><rect x="400" y="198" width="340" height="34" rx="8" fill="#FFFFFF" stroke="#E7E5E4" stroke-width="1"/><text x="414" y="219" font-size="12" font-weight="600" fill="#D52B1E">Data mentah dari sektor &amp; lapangan. Jangan diedit.</text><path d="M 108 180 V 256 H 126" fill="none" stroke="#D6D3D1" stroke-width="1.2"/><path d="M132 252 h7 l2.5 2.5 h10 a2 2 0 0 1 2 2 v9.5 a2 2 0 0 1 -2 2 h-17.5 a2 2 0 0 1 -2 -2 v-12 a2 2 0 0 1 2 -2z" fill="#0B1220"/><text x="160" y="263" font-size="14" font-weight="600" fill="#0B1220">Cleaned /</text><line x1="249.39999999999998" y1="259" x2="392" y2="259" stroke="#D6D3D1" stroke-width="1" stroke-dasharray="2 4"/><rect x="400" y="242" width="340" height="34" rx="8" fill="#FFFFFF" stroke="#E7E5E4" stroke-width="1"/><text x="414" y="263" font-size="12" font-weight="400" fill="#3F3B38">Salinan yang sudah divalidasi &amp; diformat.</text><path d="M 108 180 V 300 H 126" fill="none" stroke="#D6D3D1" stroke-width="1.2"/><path d="M132 296 h7 l2.5 2.5 h10 a2 2 0 0 1 2 2 v9.5 a2 2 0 0 1 -2 2 h-17.5 a2 2 0 0 1 -2 -2 v-12 a2 2 0 0 1 2 -2z" fill="#0B1220"/><text x="160" y="307" font-size="14" font-weight="600" fill="#0B1220">Archive /</text><line x1="249.39999999999998" y1="303" x2="392" y2="303" stroke="#D6D3D1" stroke-width="1" stroke-dasharray="2 4"/><rect x="400" y="286" width="340" height="34" rx="8" fill="#FFFFFF" stroke="#E7E5E4" stroke-width="1"/><text x="414" y="307" font-size="12" font-weight="400" fill="#3F3B38">Data lama dan final.</text><path d="M 74 136 V 344 H 92" fill="none" stroke="#D6D3D1" stroke-width="1.2"/><path d="M98 340 h7 l2.5 2.5 h10 a2 2 0 0 1 2 2 v9.5 a2 2 0 0 1 -2 2 h-17.5 a2 2 0 0 1 -2 -2 v-12 a2 2 0 0 1 2 -2z" fill="#0B1220"/><text x="126" y="351" font-size="14" font-weight="600" fill="#0B1220">02_Analysis /</text><line x1="249.8" y1="347" x2="392" y2="347" stroke="#D6D3D1" stroke-width="1" stroke-dasharray="2 4"/><rect x="400" y="330" width="340" height="34" rx="8" fill="#FFFFFF" stroke="#E7E5E4" stroke-width="1"/><text x="414" y="351" font-size="12" font-weight="400" fill="#3F3B38">Lembar kerja analisis.</text><path d="M 108 356 V 388 H 126" fill="none" stroke="#D6D3D1" stroke-width="1.2"/><path d="M132 384 h7 l2.5 2.5 h10 a2 2 0 0 1 2 2 v9.5 a2 2 0 0 1 -2 2 h-17.5 a2 2 0 0 1 -2 -2 v-12 a2 2 0 0 1 2 -2z" fill="#0B1220"/><text x="160" y="395" font-size="14" font-weight="600" fill="#0B1220">SitRep /</text><line x1="240.8" y1="391" x2="392" y2="391" stroke="#D6D3D1" stroke-width="1" stroke-dasharray="2 4"/><rect x="400" y="374" width="340" height="34" rx="8" fill="#FFFFFF" stroke="#E7E5E4" stroke-width="1"/><text x="414" y="395" font-size="12" font-weight="400" fill="#3F3B38">Bahan dan draf SitRep.</text>
+<line x1="40" y1="466" x2="760" y2="466" stroke="#E7E5E4" stroke-width="1"/>
+<text x="40" y="486" font-size="10.5" font-weight="400" fill="#A8A29E">Sumber: Topik 02 · Setup &amp; Orientasi Sistem</text>
+<text x="760" y="486" font-size="10.5" font-weight="600" fill="#A8A29E" text-anchor="end">IM Cell PMI</text>
 </svg>

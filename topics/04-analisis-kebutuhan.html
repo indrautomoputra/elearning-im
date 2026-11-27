@@ -1,14 +1,15 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="id">
 <head>
  <meta charset="UTF-8" />
+ <script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
  <title>Analisis Kebutuhan | IM Cell PMI</title>
  <meta name="description" content="Tiga pilar analisis IFRC, info gap, KII untuk operasi." />
  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
  <link rel="preconnect" href="https://fonts.googleapis.com" />
  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
- <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+ <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;650;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
  <link rel="stylesheet" href="../assets/css/main.css" />
  <link rel="stylesheet" href="../assets/css/style.css" />
 </head>
@@ -47,20 +48,27 @@
   </main>
 
   <footer class="site-footer">
-  <div class="footer-main">
-   <div>
-    IM Cell PMI
-    <div class="footer-attr">Dibangun oleh <strong>@indrautomoputra</strong> - bukan dokumen resmi PMI/IFRC, untuk tujuan pembelajaran.</div>
+  <div class="footer-wrap">
+   <div class="footer-top">
+    <div class="footer-brand">
+     <a href="../index.html" class="footer-title">IM Cell PMI</a>
+     <p>Modul belajar Information Management untuk relawan PMI di posko bencana.</p>
+     <div class="footer-logos">
+      <span class="footer-support">Didukung oleh</span>
+      <a href="https://pmi.or.id/" target="_blank" rel="noopener"><img src="../assets/img/logo-pmi.svg" alt="PMI" class="footer-logo" /></a>
+      <a href="https://www.ifrc.org/" target="_blank" rel="noopener"><img src="../assets/img/logo-ifrc.svg" alt="IFRC" class="footer-logo footer-logo-ifrc" /></a>
+     </div>
+    </div>
+    <nav id="footer-nav" class="footer-nav" aria-label="Navigasi footer"></nav>
    </div>
-   <div class="footer-logos">
-    <span class="footer-support">Didukung oleh</span>
-    <a href="https://pmi.or.id/" target="_blank" rel="noopener"><img src="../assets/img/logo-pmi.svg" alt="PMI" class="footer-logo" /></a>
-    <a href="https://www.ifrc.org/" target="_blank" rel="noopener"><img src="../assets/img/logo-ifrc.svg" alt="IFRC" class="footer-logo footer-logo-ifrc" /></a>
+   <div class="footer-bottom">
+    <span>Dibangun oleh <strong>@indrautomoputra</strong></span>
+    <span>Bukan dokumen resmi PMI/IFRC · untuk tujuan pembelajaran</span>
    </div>
   </div>
-  </footer>
+ </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/marked@15/marked.min.js"></script>
+  <script src="../assets/js/marked.min.js"></script>
   <script src="../assets/js/main.js"></script>
 
 
@@ -106,9 +114,7 @@ Topik ini dipakai saat kamu perlu memahami situasi secara lebih dalam - bukan cu
 
 IFRC menggunakan kerangka **Tiga Pilar** untuk manajemen informasi darurat:
 
-1. **Situasi** - apa yang terjadi? (dampak, korban, kerusakan)
-2. **Kapasitas Respons** - apa yang sudah dilakukan? (4W, coverage)
-3. **Kesenjangan** - apa yang kurang? (gap, prioritas)
+<figure class="chart"><img class="chart-light" src="../assets/img/grafik-03-tiga-pilar-analisis.svg" alt="Tiga pilar analisis: situasi, kapasitas respons, kesenjangan" loading="lazy"><img class="chart-dark" src="../assets/img/grafik-03-tiga-pilar-analisis-dark.svg" alt="" aria-hidden="true" loading="lazy"></figure>
 
 Selain data kuantitatif, kita juga butuh data kualitatif dari wawancara dengan informan kunci - kepala desa, puskesmas, tokoh masyarakat. Data ini melengkapi angka-angka yang ada.
 
@@ -130,7 +136,7 @@ Selain data kuantitatif, kita juga butuh data kualitatif dari wawancara dengan i
 
 **Pilar 3 - Kesenjangan:**
 1. Bandingkan kebutuhan dengan respons
-2. Hitung gap (kebutuhan - respons)
+2. Hitung gap (kebutuhan − respons)
 3. Tentukan prioritas penutupan gap
 
 ### Identifikasi Info Gap
@@ -141,6 +147,8 @@ Selain data kuantitatif, kita juga butuh data kualitatif dari wawancara dengan i
 4. Klasifikasikan gap: kritis, sedang, rendah
 
 Setiap gap harus punya rencana aksi. Gap kritis harus segera ditutup.
+
+<figure class="chart"><img class="chart-light" src="../assets/img/grafik-11-matriks-identifikasi-gap.svg" alt="Contoh matriks identifikasi gap informasi per sektor" loading="lazy"><img class="chart-dark" src="../assets/img/grafik-11-matriks-identifikasi-gap-dark.svg" alt="" aria-hidden="true" loading="lazy"></figure>
 
 ### Key Informant Interview
 
@@ -204,13 +212,6 @@ Eskalasi ke pendamping jika:
 
 ---
 
-## Grafik atau Visual Terkait
-
-<div class="img-placeholder"><img src="../assets/img/grafik-03-tiga-pilar-analisis.svg" alt="Tiga Pilar Analisis"></div>
-<div class="img-placeholder"><img src="../assets/img/grafik-11-matriks-identifikasi-gap.svg" alt="Matriks Identifikasi Gap"></div>
-
----
-
 ## Catatan untuk Pendamping
 
 Analisis tiga pilar adalah kerangka berpikir, bukan sekadar teori. Ajak relawan menerapkannya ke data operasi yang nyata. Tunjukkan bahwa analisis gap adalah output yang paling ditunggu Manajer Operasi/Kepala Operasi.
@@ -221,7 +222,7 @@ Latih relawan melakukan KII - mulai dari peran sebagai pencatat, lalu sebagai pe
 
 ## Ringkasan Cepat
 
-- Tiga Pilar: Situasi - Kapasitas - Kesenjangan - urutannya jangan terbalik
+- Tiga Pilar: Situasi → Kapasitas → Kesenjangan - urutannya jangan terbalik
 - Info gap: apa yang tidak diketahui sama pentingnya dengan apa yang diketahui
 - KII melengkapi data kuantitatif dengan konteks dari lapangan
 - Setiap gap harus punya rencana aksi - apalagi yang kritis

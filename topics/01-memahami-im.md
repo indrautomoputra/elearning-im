@@ -28,6 +28,12 @@ IM Cell PMI berada di bawah koordinasi Perencanaan dan Monitoring. Kita bukan pe
 
 Tanpa IM, data tersebar dan keputusan berdasarkan asumsi. Dengan IM, data terpusat dan keputusan berdasarkan fakta.
 
+<figure class="chart"><img class="chart-light" src="../assets/img/grafik-02-alur-data-keputusan.svg" alt="Alur data menuju keputusan: input lapangan, proses IM Cell, produk IM, keputusan manajer operasi" loading="lazy"><img class="chart-dark" src="../assets/img/grafik-02-alur-data-keputusan-dark.svg" alt="" aria-hidden="true" loading="lazy"></figure>
+
+Siklus kerja harian IM Cell PMI berulang setiap hari:
+
+<figure class="chart"><img class="chart-light" src="../assets/img/grafik-01-siklus-im-harian.svg" alt="Siklus IM harian: pagi kumpulkan data, siang olah, sore laporkan, malam backup" loading="lazy"><img class="chart-dark" src="../assets/img/grafik-01-siklus-im-harian-dark.svg" alt="" aria-hidden="true" loading="lazy"></figure>
+
 ### Hubungan dengan Struktur Surge IFRC
 
 Di tingkat global, IFRC memiliki sistem Surge yang menempatkan 4 role Information Management saat terjadi bencana besar: **IM Coordinator**, **Humanitarian Information Analysis Officer**, **Primary Data Collection Officer**, dan **Mapping & Visualisation Officer**. Keempat role ini tergabung dalam jaringan **SIMS (Surge Information Management Support)** yang menyediakan dukungan IM jarak jauh maupun langsung.
@@ -119,13 +125,6 @@ Eskalasi ke pendamping atau IM senior jika:
 - Ada indikasi data palsu atau manipulasi
 - Kamu diminta membuat keputusan tanpa data yang cukup
 - Terjadi selisih data besar antar sumber (>20%) dan tidak bisa diverifikasi
-
----
-
-## Grafik atau Visual Terkait
-
-<div class="img-placeholder"><img src="../assets/img/grafik-01-siklus-im-harian.svg" alt="Siklus IM Harian" style="max-width:100%;height:auto;border-radius:4px"></div>
-<div class="img-placeholder"><img src="../assets/img/grafik-02-alur-data-keputusan.svg" alt="Alur Data ke Keputusan" style="max-width:100%;height:auto;border-radius:4px"></div>
 
 ---
 

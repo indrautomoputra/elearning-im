@@ -1,83 +1,112 @@
-/* ===== Design Tokens ===== */
+/* ===== Design Tokens - modern minimalis ===== */
 :root {
+  color-scheme: light;
+  /* Brand & netral */
   --color-red: #D52B1E;
-  --color-navy: #011E41;
-  --color-black: #1A1A1A;
+  --color-red-soft: rgba(213, 43, 30, 0.08);
+  --color-navy: #0B1220;
+  --color-black: #0B1220;
   --color-white: #FFFFFF;
+  --color-bg: #FAFAF9;
   --color-on-accent: #FFFFFF;
-  --color-gray-50: #F8F9FA;
-  --color-gray-100: #F0F2F5;
-  --color-gray-200: #E1E4E8;
-  --color-gray-300: #C8CCD2;
-  --color-gray-400: #9CA3AF;
-  --color-gray-500: #6B7280;
-  --color-gray-600: #4B5563;
-  --color-gray-700: #374151;
-  --color-gray-800: #1F2937;
-  --color-green: #059669;
+  --color-gray-50: #F5F5F4;
+  --color-gray-100: #EFEFED;
+  --color-gray-200: #E7E5E4;
+  --color-gray-300: #D6D3D1;
+  --color-gray-400: #A8A29E;
+  --color-gray-500: #78716C;
+  --color-gray-600: #57534E;
+  --color-gray-700: #3F3B38;
+  --color-gray-800: #1C1917;
+  --color-green: #16A34A;
   --color-orange: #D97706;
   --color-blue: #2563EB;
-  /* Warna brand & netral */
-  /* Warna callout */
-  --color-callout-tip-bg: #ECFDF5;
-  --color-callout-warning-bg: #FFFBEB;
-  --color-callout-critical-bg: #FEF2F2;
+  /* Callout */
+  --color-callout-tip-bg: rgba(22, 163, 74, 0.07);
+  --color-callout-warning-bg: rgba(217, 119, 6, 0.08);
+  --color-callout-critical-bg: rgba(213, 43, 30, 0.07);
+  --color-callout-info-bg: rgba(37, 99, 235, 0.07);
   /* Tipografi */
-  --font-heading: 'Montserrat', 'Arial', sans-serif;
-  --font-body: 'Open Sans', Arial, sans-serif;
-  --font-mono: 'SFMono-Regular', 'Consolas', 'Liberation Mono', Menlo, monospace;
-  /* Spasi, radius, shadow */
-  --text-sm: 0.8rem;
-  --text-base: 0.85rem;
-  --text-md: 0.9rem;
+  --font-heading: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, monospace;
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-base: 0.875rem;
+  --text-md: 0.9375rem;
   --text-lg: 1rem;
-  --text-xl: 1.15rem;
-  --text-2xl: 1.35rem;
-  --text-3xl: 2rem;
-  --text-4xl: 2.5rem;
-  --sidebar-width: 280px;
-  --header-height: 76px;
-  --radius-sm: 4px;
-  --radius-md: 8px;
-  --radius-lg: 12px;
-  --shadow-sm: 0 1px 2px rgba(0,0,0,0.04);
-  --shadow-md: 0 4px 12px rgba(0,0,0,0.08);
-  --shadow-lg: 0 8px 24px rgba(0,0,0,0.12);
+  --text-xl: 1.125rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 2.25rem;
+  --text-4xl: 3rem;
+  /* Skala spasi (kelipatan 4px). Pakai token ini, jangan angka bebas. */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  /* Standar jarak section */
+  --section-gap: var(--space-12);   /* antar section: 48px (ponsel 32px) */
+  --section-head-gap: var(--space-6); /* judul section -> isi: 24px */
+  --gutter: var(--space-8);         /* tepi kiri-kanan: 32px (ponsel 16px) */
+  /* Layout */
+  --sidebar-width: 272px;
+  --header-height: 64px;
+  --content-width: 760px;
+  /* Radius & shadow */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-full: 999px;
+  --shadow-sm: 0 1px 2px rgba(12, 10, 9, 0.04);
+  --shadow-md: 0 4px 16px -4px rgba(12, 10, 9, 0.08);
+  --shadow-lg: 0 16px 40px -12px rgba(12, 10, 9, 0.18);
   /* Transisi */
   --transition-fast: 150ms ease;
-  --transition-normal: 250ms ease;
-  --transition-slow: 400ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 220ms ease;
+  --transition-slow: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@media (max-width: 768px) {
+  :root { --section-gap: var(--space-8); --gutter: var(--space-4); }
 }
 
 /* Smooth transition untuk theme switch */
 html { transition: background var(--transition-slow), color var(--transition-slow); }
-html *, html *::before, html *::after { transition: background-color var(--transition-slow), border-color var(--transition-slow), box-shadow var(--transition-slow); }
+html *, html *::before, html *::after { transition: background-color var(--transition-slow), border-color var(--transition-slow); }
 @media (prefers-reduced-motion: reduce) {
-  html *, html *::before, html *::after { transition: none !important; }
+  html *, html *::before, html *::after { transition: none !important; animation: none !important; }
 }
 
 /* Dark mode - override token values */
 [data-theme="dark"] {
-  --color-red: #EF4444;
-  --color-navy: #E2E8F0;
-  --color-black: #E5E7EB;
-  --color-white: #0F1117;
-  --color-gray-50: #161922;
-  --color-gray-100: #1A1D28;
-  --color-gray-200: #2A2D3A;
-  --color-gray-300: #3F4354;
-  --color-gray-400: #6B7085;
-  --color-gray-500: #9CA0B0;
-  --color-gray-600: #B0B4C4;
-  --color-gray-700: #C8CCD8;
-  --color-gray-800: #E2E6F0;
-  --color-green: #34D399;
+  color-scheme: dark;
+  --color-red: #F25C50;
+  --color-red-soft: rgba(242, 92, 80, 0.12);
+  --color-navy: #F5F5F4;
+  --color-black: #F5F5F4;
+  --color-white: #121212;
+  --color-bg: #0C0C0C;
+  --color-gray-50: #181818;
+  --color-gray-100: #1F1F1F;
+  --color-gray-200: #2A2A2A;
+  --color-gray-300: #3A3A3A;
+  --color-gray-400: #6E6E6E;
+  --color-gray-500: #9A9A9A;
+  --color-gray-600: #B5B5B5;
+  --color-gray-700: #D0D0D0;
+  --color-gray-800: #E8E8E8;
+  --color-green: #4ADE80;
   --color-orange: #FBBF24;
   --color-blue: #60A5FA;
-  --color-callout-tip-bg: #0D2818;
-  --color-callout-warning-bg: #2D200B;
-  --color-callout-critical-bg: #2D0F0F;
-  --shadow-sm: 0 1px 2px rgba(0,0,0,0.2);
-  --shadow-md: 0 4px 12px rgba(0,0,0,0.3);
-  --shadow-lg: 0 8px 24px rgba(0,0,0,0.4);
+  --color-callout-tip-bg: rgba(74, 222, 128, 0.08);
+  --color-callout-warning-bg: rgba(251, 191, 36, 0.08);
+  --color-callout-critical-bg: rgba(242, 92, 80, 0.1);
+  --color-callout-info-bg: rgba(96, 165, 250, 0.08);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 16px -4px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 16px 40px -12px rgba(0, 0, 0, 0.7);
 }

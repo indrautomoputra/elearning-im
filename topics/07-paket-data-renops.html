@@ -1,14 +1,15 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="id">
 <head>
  <meta charset="UTF-8" />
+ <script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
  <title>Paket Data RenOps | IM Cell PMI</title>
  <meta name="description" content="Komponen paket data, standar kualitas, tips visualisasi." />
  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
  <link rel="preconnect" href="https://fonts.googleapis.com" />
  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
- <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+ <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;650;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
  <link rel="stylesheet" href="../assets/css/main.css" />
  <link rel="stylesheet" href="../assets/css/style.css" />
 </head>
@@ -47,20 +48,27 @@
   </main>
 
   <footer class="site-footer">
-  <div class="footer-main">
-   <div>
-    IM Cell PMI
-    <div class="footer-attr">Dibangun oleh <strong>@indrautomoputra</strong> - bukan dokumen resmi PMI/IFRC, untuk tujuan pembelajaran.</div>
+  <div class="footer-wrap">
+   <div class="footer-top">
+    <div class="footer-brand">
+     <a href="../index.html" class="footer-title">IM Cell PMI</a>
+     <p>Modul belajar Information Management untuk relawan PMI di posko bencana.</p>
+     <div class="footer-logos">
+      <span class="footer-support">Didukung oleh</span>
+      <a href="https://pmi.or.id/" target="_blank" rel="noopener"><img src="../assets/img/logo-pmi.svg" alt="PMI" class="footer-logo" /></a>
+      <a href="https://www.ifrc.org/" target="_blank" rel="noopener"><img src="../assets/img/logo-ifrc.svg" alt="IFRC" class="footer-logo footer-logo-ifrc" /></a>
+     </div>
+    </div>
+    <nav id="footer-nav" class="footer-nav" aria-label="Navigasi footer"></nav>
    </div>
-   <div class="footer-logos">
-    <span class="footer-support">Didukung oleh</span>
-    <a href="https://pmi.or.id/" target="_blank" rel="noopener"><img src="../assets/img/logo-pmi.svg" alt="PMI" class="footer-logo" /></a>
-    <a href="https://www.ifrc.org/" target="_blank" rel="noopener"><img src="../assets/img/logo-ifrc.svg" alt="IFRC" class="footer-logo footer-logo-ifrc" /></a>
+   <div class="footer-bottom">
+    <span>Dibangun oleh <strong>@indrautomoputra</strong></span>
+    <span>Bukan dokumen resmi PMI/IFRC · untuk tujuan pembelajaran</span>
    </div>
   </div>
-  </footer>
+ </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/marked@15/marked.min.js"></script>
+  <script src="../assets/js/marked.min.js"></script>
   <script src="../assets/js/main.js"></script>
 
 
@@ -107,11 +115,8 @@ Topik ini dipakai saat perencanaan operasi - biasanya setelah PIN dan analisis g
 RenOps adalah dokumen perencanaan yang menjabarkan strategi, sumber daya, dan kegiatan operasi. IM Cell PMI menyediakan data dan analisis yang menjadi dasar RenOps.
 
 Paket data RenOps terdiri dari 5 komponen:
-1. **Profil Wilayah** - demografi, baseline, peta administrasi
-2. **Data Dampak** - korban, pengungsi, kerusakan
-3. **Kapasitas Respons** - sumber daya, 4W, inventaris
-4. **Analisis** - PIN, gap analysis, prioritas
-5. **Rekomendasi** - target geografis, sektoral, timeline
+
+<figure class="chart"><img class="chart-light" src="../assets/img/grafik-08-paket-data-renops.svg" alt="Lima komponen paket data RenOps" loading="lazy"><img class="chart-dark" src="../assets/img/grafik-08-paket-data-renops-dark.svg" alt="" aria-hidden="true" loading="lazy"></figure>
 
 ---
 
@@ -215,13 +220,6 @@ Eskalasi ke pendamping jika:
 - Ada konflik data antar sumber yang tidak bisa diselesaikan
 - Paket data diminta lebih cepat dari waktu yang realistis
 - Kamu diminta merekomendasikan prioritas tanpa data gap yang cukup
-
----
-
-## Grafik atau Visual Terkait
-
-<div class="img-placeholder"><img src="../assets/img/grafik-08-paket-data-renops.svg" alt="Paket Data RenOps"></div>
-<div class="img-placeholder"><img src="../assets/img/grafik-02-alur-data-keputusan.svg" alt="Alur Data ke Keputusan"></div>
 
 ---
 

@@ -46,6 +46,12 @@ Gunakan format: `YYYY-MM-DD_Tipe_Deskripsi_v{N}.ext`
 
 Contoh: `2024-01-15_SitRep_Harian_v1.xlsx`
 
+### Struktur Folder dan Alur Data
+
+<figure class="chart"><img class="chart-light" src="../assets/img/grafik-09-struktur-folder-im-cell.svg" alt="Struktur folder IM-Cell: 01_Data (Incoming, Cleaned, Archive) dan 02_Analysis (SitRep)" loading="lazy"><img class="chart-dark" src="../assets/img/grafik-09-struktur-folder-im-cell-dark.svg" alt="" aria-hidden="true" loading="lazy"></figure>
+
+<figure class="chart"><img class="chart-light" src="../assets/img/grafik-10-alur-upload.svg" alt="Alur data Incoming, Cleaned, Archive" loading="lazy"><img class="chart-dark" src="../assets/img/grafik-10-alur-upload-dark.svg" alt="" aria-hidden="true" loading="lazy"></figure>
+
 ### Navigasi MS Teams
 
 - `Ctrl + E` - cari pesan
@@ -107,13 +113,6 @@ Eskalasi ke pendamping jika:
 - File di folder Incoming tiba-tiba berubah tanpa jejak
 - Ada konflik nama file karena dua orang edit file sama
 - Aplikasi tidak bisa diinstal karena kebijakan IT
-
----
-
-## Grafik atau Visual Terkait
-
-<div class="img-placeholder"><img src="../assets/img/grafik-09-struktur-folder-im-cell.svg" alt="Struktur Folder IM Cell PMI" style="max-width:100%;height:auto;border-radius:4px"></div>
-<div class="img-placeholder"><img src="../assets/img/grafik-10-alur-upload.svg" alt="Alur Upload" style="max-width:100%;height:auto;border-radius:4px"></div>
 
 ---
 
