@@ -276,3 +276,4 @@
 /* Tombol unduh template di dalam topik */
 .content-body .downloads { display: flex; flex-wrap: wrap; gap: var(--space-3); margin: var(--space-4) 0; }
 .content-body .downloads .btn { text-decoration: none; }
+.content-body .chart a { display: block; cursor: zoom-in; }

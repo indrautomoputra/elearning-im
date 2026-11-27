@@ -134,6 +134,14 @@ function structureContent(body, slug) {
     if (cb && e.target !== cb && !e.target.closest('a')) cb.checked = !cb.checked;
   });
 
+  // grafik kecil di ponsel: bungkus dengan link ke SVG aslinya agar bisa dibuka penuh dan di-zoom
+  body.querySelectorAll('figure.chart img').forEach(img => {
+    const a = document.createElement('a');
+    a.href = img.getAttribute('src'); a.target = '_blank'; a.rel = 'noopener';
+    a.className = img.className; a.title = 'Buka grafik ukuran penuh';
+    img.className = ''; img.replaceWith(a); a.appendChild(img);
+  });
+
   const h1 = body.querySelector(':scope > h1');
   if (h1) {
     const page = PAGES.find(p => p.slug === slug);

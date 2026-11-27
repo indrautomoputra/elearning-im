@@ -1,5 +1,13 @@
 {
+  "scripts": {
+    "charts": "node tools/charts.js assets/img",
+    "templates": "node tools/templates.js assets/templates"
+  },
   "dependencies": {
     "playwright": "^1.61.1"
+  },
+  "devDependencies": {
+    "docx": "9.0.2",
+    "exceljs": "4.4.0"
   }
 }
