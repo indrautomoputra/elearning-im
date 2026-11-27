@@ -55,7 +55,7 @@
     <dl class="home-stats">
      <div><dt>8</dt><dd>Topik inti</dd></div>
      <div><dt>4</dt><dd>Panduan tools</dd></div>
-     <div><dt>1</dt><dd>Panduan OJT</dd></div>
+     <div><dt>40</dt><dd>Soal kuis</dd></div>
     </dl>
    </div>
    <div class="home-hero-media" role="img" aria-label="Relawan PMI"></div>
@@ -69,6 +69,7 @@
    <div>
     <p>IM Cell PMI dirancang untuk kamu relawan lokal yang sedang atau akan bertugas di posko bencana. Semua materi langsung terkait dengan kerja nyata: dari setup sistem, analisis data, sampai menyusun paket data untuk RenOps.</p>
     <p>Kamu bisa belajar secara tidak berurutan. Butuh cara cepat hitung PIN? Langsung buka topiknya. Mau cek apakah data siap dikirim? Pakai checklist QA.</p>
+    <p>Materi disusun dari slide pelatihan Information Management yang pernah diikuti penulis, lalu dilengkapi contoh lapangan. Ini referensi belajar untuk relawan maupun tim IM, bukan dokumen resmi PMI atau IFRC.</p>
    </div>
   </div>
  </section>
@@ -78,56 +79,62 @@
   <div class="home-wrap">
    <div class="home-section-head">
     <h2>Mulai belajar</h2>
-    <p>Pilih topik sesuai kebutuhanmu di posko.</p>
+    <p>Ikuti jalur dari Dasar ke Lanjut, atau langsung pilih topik sesuai kebutuhanmu. Setiap topik berisi pelajaran singkat, simulasi, dan kuis.</p>
+    <p class="home-progress" id="home-progress" hidden></p>
    </div>
+   <ol class="level-path">
+    <li><span class="level" data-level="1" title="Tingkat Dasar"><i></i><i></i><i></i>Dasar</span><strong>Mulai di sini</strong><p>Topik 01, 02, 03, 04 serta Kobo dan Excel. Untuk relawan baru dan relawan lokal di lokasi bencana.</p></li>
+    <li><span class="level" data-level="2" title="Tingkat Menengah"><i></i><i></i><i></i>Menengah</span><strong>Sudah pegang data</strong><p>Topik 05 dan 06 serta QGIS. Untuk relawan yang mulai menyusun laporan dan menganalisis kebutuhan.</p></li>
+    <li><span class="level" data-level="3" title="Tingkat Lanjut"><i></i><i></i><i></i>Lanjut</span><strong>Bahan keputusan</strong><p>Topik 07 dan 08 serta Power BI. Untuk tim IM yang menghitung kebutuhan dan menyiapkan RenOps.</p></li>
+   </ol>
    <div class="topic-grid">
     <a href="topics/01-memahami-im.html" class="topic-card">
      <img class="topic-icon topic-icon-light" src="assets/img/topic-01-colour.svg" alt=""><img class="topic-icon topic-icon-dark" src="assets/img/topic-01-white.svg" alt="">
      <div class="topic-body"><h3>Memahami IM</h3>
      <p>Apa itu Information Management, peran IM Cell PMI, siklus kerja harian, dan prinsip triangulasi.</p>
-     <span class="topic-badge">Mulai dari sini jika baru</span></div>
+     <span class="topic-tags"><span class="level" data-level="1" title="Tingkat Dasar"><i></i><i></i><i></i>Dasar</span><span class="topic-badge">Mulai dari sini jika baru</span></span></div>
     </a>
     <a href="topics/02-setup-orientasi-sistem.html" class="topic-card">
      <img class="topic-icon topic-icon-light" src="assets/img/topic-02-colour.svg" alt=""><img class="topic-icon topic-icon-dark" src="assets/img/topic-02-white.svg" alt="">
      <div class="topic-body"><h3>Setup &amp; Orientasi Sistem</h3>
      <p>Onboarding akses, MS Teams, SharePoint, GitHub Kanban, semua yang harus siap di hari pertama.</p>
-     <span class="topic-badge">Hari pertama di posko</span></div>
+     <span class="topic-tags"><span class="level" data-level="1" title="Tingkat Dasar"><i></i><i></i><i></i>Dasar</span><span class="topic-badge">Hari pertama di posko</span></span></div>
     </a>
     <a href="topics/03-tools-operasional.html" class="topic-card">
      <img class="topic-icon topic-icon-light" src="assets/img/topic-03-colour.svg" alt=""><img class="topic-icon topic-icon-dark" src="assets/img/topic-03-white.svg" alt="">
      <div class="topic-body"><h3>Tools Operasional</h3>
      <p>Data sekunder dan triase sumber, KoboToolbox, Excel, QGIS, Power BI.</p>
-     <span class="topic-badge">Saat mulai pegang data</span></div>
+     <span class="topic-tags"><span class="level" data-level="1" title="Tingkat Dasar"><i></i><i></i><i></i>Dasar</span><span class="topic-badge">Saat mulai pegang data</span></span></div>
     </a>
-    <a href="topics/04-analisis-kebutuhan.html" class="topic-card">
-     <img class="topic-icon topic-icon-light" src="assets/img/topic-04-colour.svg" alt=""><img class="topic-icon topic-icon-dark" src="assets/img/topic-04-white.svg" alt="">
-     <div class="topic-body"><h3>Analisis Kebutuhan</h3>
-     <p>Tiga pilar analisis IFRC, mengidentifikasi info gap, dan wawancara informan kunci (KII).</p>
-     <span class="topic-badge">Saat data mulai masuk</span></div>
-    </a>
-    <a href="topics/05-pin-prioritas.html" class="topic-card">
-     <img class="topic-icon topic-icon-light" src="assets/img/topic-05-colour.svg" alt=""><img class="topic-icon topic-icon-dark" src="assets/img/topic-05-white.svg" alt="">
-     <div class="topic-body"><h3>PIN &amp; Prioritas</h3>
-     <p>Menghitung People in Need, lapisan data, rasio kebutuhan sektoral, dan analisis prioritas.</p>
-     <span class="topic-badge">Untuk hitung kebutuhan</span></div>
-    </a>
-    <a href="topics/06-produk-im.html" class="topic-card">
-     <img class="topic-icon topic-icon-light" src="assets/img/topic-06-colour.svg" alt=""><img class="topic-icon topic-icon-dark" src="assets/img/topic-06-white.svg" alt="">
-     <div class="topic-body"><h3>Produk IM</h3>
-     <p>SitRep, harmonisasi data sektoral, matriks 4W, Impact Tracker: cara buat output IM yang benar.</p>
-     <span class="topic-badge">Saat harus melapor</span></div>
-    </a>
-    <a href="topics/07-paket-data-renops.html" class="topic-card">
-     <img class="topic-icon topic-icon-light" src="assets/img/topic-07-colour.svg" alt=""><img class="topic-icon topic-icon-dark" src="assets/img/topic-07-white.svg" alt="">
-     <div class="topic-body"><h3>Paket Data RenOps</h3>
-     <p>Komponen paket data pendukung RenOps, standar kualitas, dan tips visualisasi.</p>
-     <span class="topic-badge">Untuk dukung keputusan</span></div>
-    </a>
-    <a href="topics/08-relawan-lokal.html" class="topic-card">
+    <a href="topics/04-relawan-lokal.html" class="topic-card">
      <img class="topic-icon topic-icon-light" src="assets/img/topic-08-colour.svg" alt=""><img class="topic-icon topic-icon-dark" src="assets/img/topic-08-white.svg" alt="">
      <div class="topic-body"><h3>Peran Relawan Lokal</h3>
      <p>Menjadi penghubung data lapangan dengan tim IM Pusat lewat Kobo, Excel, dan produk sederhana.</p>
-     <span class="topic-badge">Untuk relawan di lokasi</span></div>
+     <span class="topic-tags"><span class="level" data-level="1" title="Tingkat Dasar"><i></i><i></i><i></i>Dasar</span><span class="topic-badge">Untuk relawan di lokasi</span></span></div>
+    </a>
+    <a href="topics/05-produk-im.html" class="topic-card">
+     <img class="topic-icon topic-icon-light" src="assets/img/topic-06-colour.svg" alt=""><img class="topic-icon topic-icon-dark" src="assets/img/topic-06-white.svg" alt="">
+     <div class="topic-body"><h3>Produk IM</h3>
+     <p>SitRep, harmonisasi data sektoral, matriks 4W, Impact Tracker: cara buat output IM yang benar.</p>
+     <span class="topic-tags"><span class="level" data-level="2" title="Tingkat Menengah"><i></i><i></i><i></i>Menengah</span><span class="topic-badge">Saat harus melapor</span></span></div>
+    </a>
+    <a href="topics/06-analisis-kebutuhan.html" class="topic-card">
+     <img class="topic-icon topic-icon-light" src="assets/img/topic-04-colour.svg" alt=""><img class="topic-icon topic-icon-dark" src="assets/img/topic-04-white.svg" alt="">
+     <div class="topic-body"><h3>Analisis Kebutuhan</h3>
+     <p>Tiga pilar analisis IFRC, mengidentifikasi info gap, dan wawancara informan kunci (KII).</p>
+     <span class="topic-tags"><span class="level" data-level="2" title="Tingkat Menengah"><i></i><i></i><i></i>Menengah</span><span class="topic-badge">Saat data mulai masuk</span></span></div>
+    </a>
+    <a href="topics/07-pin-prioritas.html" class="topic-card">
+     <img class="topic-icon topic-icon-light" src="assets/img/topic-05-colour.svg" alt=""><img class="topic-icon topic-icon-dark" src="assets/img/topic-05-white.svg" alt="">
+     <div class="topic-body"><h3>PIN &amp; Prioritas</h3>
+     <p>Menghitung People in Need, lapisan data, standar kebutuhan sektoral, dan analisis prioritas.</p>
+     <span class="topic-tags"><span class="level" data-level="3" title="Tingkat Lanjut"><i></i><i></i><i></i>Lanjut</span><span class="topic-badge">Untuk hitung kebutuhan</span></span></div>
+    </a>
+    <a href="topics/08-paket-data-renops.html" class="topic-card">
+     <img class="topic-icon topic-icon-light" src="assets/img/topic-07-colour.svg" alt=""><img class="topic-icon topic-icon-dark" src="assets/img/topic-07-white.svg" alt="">
+     <div class="topic-body"><h3>Paket Data RenOps</h3>
+     <p>Komponen paket data pendukung RenOps, standar kualitas, dan tips visualisasi.</p>
+     <span class="topic-tags"><span class="level" data-level="3" title="Tingkat Lanjut"><i></i><i></i><i></i>Lanjut</span><span class="topic-badge">Untuk dukung keputusan</span></span></div>
     </a>
    </div>
   </div>
@@ -146,6 +153,7 @@
     <a href="topics/tools-qgis.html" class="quick-link"><strong>QGIS</strong><span>Peta operasi</span></a>
     <a href="topics/tools-powerbi.html" class="quick-link"><strong>Power BI</strong><span>Dashboard</span></a>
     <a href="topics/ojt-di-posko.html" class="quick-link"><strong>OJT di Posko</strong><span>Alur harian &amp; target mingguan</span></a>
+    <a href="topics/glosarium.html" class="quick-link"><strong>Glosarium</strong><span>Arti istilah IM</span></a>
    </div>
   </div>
  </section>

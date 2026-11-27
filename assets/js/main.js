@@ -18,22 +18,27 @@ if (markedLib) {
 // === Daftar Halaman ===
 // Satu-satunya daftar halaman: dipakai sidebar, breadcrumb, navigasi topik, dan pencarian.
 // num = topik inti bernomor (ikut navigasi sebelum/berikutnya), sub = sub-menu, sep = judul grup sebelum halaman ini.
+// level = tingkat materi: 1 Dasar, 2 Menengah, 3 Lanjut.
 const PAGES = [
   { slug: 'index', label: 'Beranda', file: 'index.html' },
-  { slug: '01-memahami-im', label: 'Memahami IM', num: 1, sep: 'Topik inti' },
-  { slug: '02-setup-orientasi-sistem', label: 'Setup & Orientasi Sistem', num: 2 },
-  { slug: '03-tools-operasional', label: 'Tools Operasional', num: 3 },
-  { slug: 'tools-kobotoolbox', label: 'KoboToolbox', sub: true },
-  { slug: 'tools-excel', label: 'Excel', sub: true },
-  { slug: 'tools-qgis', label: 'QGIS', sub: true },
-  { slug: 'tools-powerbi', label: 'Power BI', sub: true },
-  { slug: '04-analisis-kebutuhan', label: 'Analisis Kebutuhan', num: 4 },
-  { slug: '05-pin-prioritas', label: 'PIN & Prioritas', num: 5 },
-  { slug: '06-produk-im', label: 'Produk IM', num: 6 },
-  { slug: '07-paket-data-renops', label: 'Paket Data & RenOps', num: 7 },
-  { slug: '08-relawan-lokal', label: 'Peran Relawan Lokal', num: 8 },
+  { slug: '01-memahami-im', label: 'Memahami IM', num: 1, level: 1, sep: 'Topik inti' },
+  { slug: '02-setup-orientasi-sistem', label: 'Setup & Orientasi Sistem', num: 2, level: 1 },
+  { slug: '03-tools-operasional', label: 'Tools Operasional', num: 3, level: 1 },
+  { slug: 'tools-kobotoolbox', label: 'KoboToolbox', sub: true, level: 1 },
+  { slug: 'tools-excel', label: 'Excel', sub: true, level: 1 },
+  { slug: 'tools-qgis', label: 'QGIS', sub: true, level: 2 },
+  { slug: 'tools-powerbi', label: 'Power BI', sub: true, level: 3 },
+  { slug: '04-relawan-lokal', label: 'Peran Relawan Lokal', num: 4, level: 1 },
+  { slug: '05-produk-im', label: 'Produk IM', num: 5, level: 2 },
+  { slug: '06-analisis-kebutuhan', label: 'Analisis Kebutuhan', num: 6, level: 2 },
+  { slug: '07-pin-prioritas', label: 'PIN & Prioritas', num: 7, level: 3 },
+  { slug: '08-paket-data-renops', label: 'Paket Data & RenOps', num: 8, level: 3 },
   { slug: 'ojt-di-posko', label: 'OJT di Posko', sep: 'Panduan' },
+  { slug: 'glosarium', label: 'Glosarium' },
 ];
+const LEVELS = ['', 'Dasar', 'Menengah', 'Lanjut'];
+// chip tingkat: 1-3 batang terisi + nama tingkat (dipakai juga di beranda, markup sama)
+const levelChip = (n) => `<span class="level" data-level="${n}" title="Tingkat ${LEVELS[n]}"><i></i><i></i><i></i>${LEVELS[n]}</span>`;
 const pageHref = (p) => BASE_PATH + (p.file || 'topics/' + p.slug + '.html');
 // Slug dari URL; mendukung "clean URL" tanpa .html (npx serve, sebagian hosting)
 const currentSlug = () => {
@@ -50,10 +55,12 @@ function initSidebar() {
   const slug = currentSlug();
   nav.innerHTML = PAGES.map((p) => {
     const active = p.slug === slug ? 'active' : '';
-    const num = p.num ? `<span class="nav-num">${String(p.num).padStart(2, '0')}</span>` : '';
+    const done = p.num && isDone(p.slug);
+    const num = p.num ? `<span class="nav-num">${done ? '✓' : String(p.num).padStart(2, '0')}</span>` : '';
     const sep = p.sep ? `<li class="sep"><span>${p.sep}</span></li>` : '';
     const current = active ? ' aria-current="page"' : '';
-    return `${sep}<li class="${p.sub ? 'sub ' : ''}${active}"><a href="${pageHref(p)}"${current}>${num}<span class="nav-label">${escapeHtml(p.label)}</span></a></li>`;
+    const doneLabel = done ? '<span class="visually-hidden"> (selesai)</span>' : '';
+    return `${sep}<li class="${p.sub ? 'sub ' : ''}${done ? 'done ' : ''}${active}"><a href="${pageHref(p)}"${current}>${num}<span class="nav-label">${escapeHtml(p.label)}</span>${doneLabel}</a></li>`;
   }).join('');
 }
 
@@ -62,23 +69,18 @@ function initSidebar() {
 function initFooterNav() {
   const nav = document.getElementById('footer-nav');
   if (!nav) return;
-  const link = (href, label) => `<li><a href="${href}">${escapeHtml(label)}</a></li>`;
-  const col = (title, items) => `<div class="footer-col"><h3>${title}</h3><ul>${items.join('')}</ul></div>`;
-  nav.innerHTML =
-    col('Topik inti', PAGES.filter(p => p.num).map(p => link(pageHref(p), `${String(p.num).padStart(2, '0')} ${p.label}`))) +
-    col('Panduan', PAGES.filter(p => p.sub || p.sep === 'Panduan').map(p => link(pageHref(p), p.label))) +
-    col('Lainnya', [
-      link(pageHref(PAGES[0]), 'Beranda'),
-      link(pageHref(PAGES[0]) + '#kontribusi', 'Berkontribusi'),
-      '<li><a href="https://github.com/indrautomoputra/elearning-im" target="_blank" rel="noopener">GitHub</a></li>',
-      '<li><a href="https://github.com/indrautomoputra/elearning-im/issues" target="_blank" rel="noopener">Laporkan masalah</a></li>',
-    ]);
+  // daftar topik sudah ada di sidebar; footer cukup tautan umum
+  nav.innerHTML = `<ul>
+    <li><a href="${pageHref(PAGES[0])}">Beranda</a></li>
+    <li><a href="${pageHref(PAGES[0])}#kontribusi">Berkontribusi</a></li>
+    <li><a href="https://github.com/indrautomoputra/elearning-im" target="_blank" rel="noopener">GitHub</a></li>
+    <li><a href="https://github.com/indrautomoputra/elearning-im/issues" target="_blank" rel="noopener">Laporkan masalah</a></li>
+  </ul>`;
 }
 
 // === Resolver path Markdown ===
 // Mencari file .md berdasarkan slug halaman
 function resolveMdPath(slug) {
-  if (slug === 'index') return BASE_PATH + 'index.md';
   return BASE_PATH + 'topics/' + slug + '.md';
 }
 
@@ -110,6 +112,8 @@ async function renderPage() {
   body.innerHTML = markedLib.parse(md).replace(/—/g, '');
   body.querySelectorAll('input[type="checkbox"]').forEach(cb => cb.removeAttribute('disabled'));
   structureContent(body, slug);
+  await renderSimSection(body, slug);
+  await renderQuiz(body, slug);
   renderToc();
   renderBreadcrumb(slug);
   renderTopicNav(slug);
@@ -119,10 +123,14 @@ async function renderPage() {
 // Mengubah Markdown datar jadi: kepala halaman + bagian bernomor (<section class="sec">).
 // data-kind dipakai CSS untuk memberi gaya per jenis bagian (eskalasi, ringkasan, dll).
 const SECTION_KINDS = [
+  // format modul (topik 01-08)
+  ['tujuan belajar', 'goals'], ['kapan dipakai', 'intro'], ['pelajaran', 'lesson'], ['tugas ojt', 'task'],
+  ['untuk pendamping', 'mentor'],
+  // format lama (halaman tools)
   ['kapan topik', 'intro'], ['yang harus kamu bisa', 'goals'], ['langkah', 'steps'],
   ['contoh lapangan', 'example'], ['tugas praktik', 'task'], ['output minimum', 'output'],
   ['checklist', 'checklist'], ['kesalahan umum', 'mistakes'], ['eskalasi', 'escalate'],
-  ['catatan untuk pendamping', 'mentor'], ['ringkasan cepat', 'summary'],
+  ['catatan untuk pendamping', 'mentor'], ['ringkasan', 'summary'], ['rujukan', 'refs'],
 ];
 
 function structureContent(body, slug) {
@@ -133,6 +141,9 @@ function structureContent(body, slug) {
     const cb = li?.querySelector(':scope > input[type="checkbox"]');
     if (cb && e.target !== cb && !e.target.closest('a')) cb.checked = !cb.checked;
   });
+
+  // link ke situs luar (rujukan, tools) dibuka di tab baru agar halaman materi tidak tertutup
+  body.querySelectorAll('a[href^="http"]').forEach(a => { a.target = '_blank'; a.rel = 'noopener'; });
 
   // grafik kecil di ponsel: bungkus dengan link ke SVG aslinya agar bisa dibuka penuh dan di-zoom
   body.querySelectorAll('figure.chart img').forEach(img => {
@@ -152,6 +163,7 @@ function structureContent(body, slug) {
     const eyebrow = document.createElement('p');
     eyebrow.className = 'page-eyebrow';
     eyebrow.textContent = page?.num ? `Topik ${pad(page.num)} / ${pad(total)}` : page?.sub ? 'Panduan Tools' : 'Panduan';
+    if (page?.level) eyebrow.insertAdjacentHTML('beforeend', levelChip(page.level));
     h1.before(head);
     const lead = h1.nextElementSibling;
     head.append(eyebrow, h1);
@@ -159,7 +171,8 @@ function structureContent(body, slug) {
     const words = body.textContent.trim().split(/\s+/).length;
     const meta = document.createElement('p');
     meta.className = 'page-meta';
-    meta.textContent = `±${Math.max(1, Math.round(words / 200))} menit baca · ${body.querySelectorAll(':scope > h2').length} bagian`;
+    // jumlah bagian tidak ditulis di sini: kuis ditambahkan belakangan, daftar isi sudah menampilkannya
+    meta.textContent = `±${Math.max(1, Math.round(words / 200))} menit baca`;
     head.append(meta);
   }
 
@@ -181,6 +194,141 @@ function structureContent(body, slug) {
     num.textContent = String(i + 1).padStart(2, '0');
     secHead.append(num, h2);
     sec.append(secHead, secBody);
+  });
+
+  // panduan pendamping dilipat: ditujukan ke mentor, bukan bagian materi peserta
+  body.querySelectorAll(':scope > .sec[data-kind="mentor"] > .sec-body').forEach(sb => {
+    const d = document.createElement('details');
+    d.className = 'mentor-box';
+    d.innerHTML = '<summary>Buka panduan untuk pendamping</summary>';
+    d.append(...sb.childNodes);
+    sb.append(d);
+  });
+}
+
+// === Progres belajar ===
+// Topik selesai = kuis lulus (maksimal 1 salah) dan simulasi (kalau ada) sudah dikerjakan sampai akhir.
+// Disimpan di localStorage peserta: quiz:<slug>, sim:<slug>, done:<slug>.
+const store = {
+  get: (k) => { try { return localStorage.getItem(k); } catch { return null; } },
+  set: (k, v) => { try { localStorage.setItem(k, v); } catch {} },
+};
+const isDone = (slug) => store.get('done:' + slug) === '1';
+function updateDone(slug) {
+  const qs = window.QUIZ?.[slug];
+  if (!qs) return false;
+  const quizOk = Number(store.get('quiz:' + slug) || 0) >= qs.length - 1;
+  const simOk = !window.SIM?.[slug] || store.get('sim:' + slug) !== null;
+  if (quizOk && simOk && !isDone(slug)) { store.set('done:' + slug, '1'); initSidebar(); }
+  return isDone(slug);
+}
+
+// Beranda: bilah progres dan tanda selesai di kartu topik
+function initProgress() {
+  const topics = PAGES.filter(p => p.num);
+  const done = topics.filter(p => isDone(p.slug)).length;
+  document.querySelectorAll('a.topic-card').forEach(card => {
+    const slug = card.getAttribute('href').split('/').pop().replace('.html', '');
+    if (isDone(slug)) card.classList.add('is-done');
+  });
+  const el = document.getElementById('home-progress');
+  if (!el || !done) return;
+  el.hidden = false;
+  el.innerHTML = `<span>Progres kamu: <strong>${done} dari ${topics.length}</strong> topik selesai</span><span class="home-progress-bar"><i style="width:${(done / topics.length) * 100}%"></i></span>`;
+}
+
+// === Kuis ===
+// Soal ada di assets/js/quiz.js (dimuat hanya di halaman topik). Skor terbaik disimpan di localStorage.
+const loadScript = (file) => new Promise(done => {
+  const s = document.createElement('script');
+  s.src = BASE_PATH + 'assets/js/' + file;
+  s.onload = s.onerror = done;
+  document.head.append(s);
+});
+
+// Section tambahan (Simulasi, Kuis) disisipkan setelah materi, sebelum Tugas OJT / Ringkasan / Pendamping / Rujukan
+// (urutan modul: pelajaran -> latihan -> evaluasi -> penugasan), lalu semua nomor bagian dihitung ulang
+function addSection(body, kind, id, title) {
+  const sec = document.createElement('section');
+  sec.className = 'sec';
+  sec.dataset.kind = kind;
+  sec.id = id;
+  sec.innerHTML = `<div class="sec-head"><span class="sec-num"></span><h2>${escapeHtml(title)}</h2></div><div class="sec-body"></div>`;
+  const after = body.querySelector(':scope > .sec:is([data-kind="task"], [data-kind="summary"], [data-kind="mentor"], [data-kind="refs"])');
+  if (after) after.before(sec); else body.append(sec);
+  body.querySelectorAll(':scope > .sec > .sec-head > .sec-num').forEach((n, i) => { n.textContent = String(i + 1).padStart(2, '0'); });
+  return sec;
+}
+
+// === Simulasi kasus ===
+// Mesin dan data di assets/js/sim.js; hanya topik yang punya window.SIM[slug] yang menampilkannya.
+async function renderSimSection(body, slug) {
+  if (!PAGES.find(p => p.slug === slug)?.num) return;
+  if (!window.SIM) await loadScript('sim.js');
+  if (!window.SIM?.[slug]) return;
+  window.renderSim(addSection(body, 'sim', 'simulasi', window.SIM[slug].title), slug, escapeHtml);
+}
+
+async function renderQuiz(body, slug) {
+  if (!PAGES.find(p => p.slug === slug)?.num) return;
+  if (!window.QUIZ) await loadScript('quiz.js');
+  const qs = window.QUIZ?.[slug];
+  if (!qs) return;
+
+  const key = 'quiz:' + slug;
+  const sec = addSection(body, 'quiz', 'kuis', 'Kuis');
+  const secBody = sec.querySelector('.sec-body');
+
+  // urutan pilihan diacak tiap kali kuis digambar, agar posisi jawaban benar tidak bisa ditebak
+  let order = [];
+  const shuffle = (n) => { const a = [...Array(n).keys()]; for (let i = n - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const draw = () => {
+    order = qs.map(item => shuffle(item.o.length));
+    let best = null;
+    best = store.get(key);
+    secBody.innerHTML = `
+        <p class="quiz-intro">Cek pemahamanmu: ${qs.length} soal. Penjelasan muncul setelah kamu memilih jawaban.${best ? ` <span class="quiz-best">Skor terbaik: ${best}/${qs.length}</span>` : ''}</p>
+        <ol class="quiz-list">${qs.map((item, i) => `
+          <li class="quiz-item">
+            <p class="quiz-q">${escapeHtml(item.q)}</p>
+            <div class="quiz-options" role="group" aria-label="Pilihan jawaban soal ${i + 1}">${order[i].map((j, pos) =>
+              `<button type="button" class="quiz-opt" data-q="${i}" data-o="${j}"><span class="quiz-key">${'ABCD'[pos]}</span><span>${escapeHtml(item.o[j])}</span></button>`).join('')}</div>
+            <p class="quiz-why" hidden></p>
+          </li>`).join('')}
+        </ol>
+        <div class="quiz-result" aria-live="polite"></div>`;
+  };
+  draw();
+
+  let score = 0, answered = 0;
+  sec.addEventListener('click', (e) => {
+    if (e.target.closest('.quiz-retry')) { score = answered = 0; draw(); return; }
+    const btn = e.target.closest('.quiz-opt');
+    if (!btn || btn.disabled) return;
+    const item = qs[btn.dataset.q], li = btn.closest('.quiz-item');
+    const right = Number(btn.dataset.o) === item.a;
+    li.querySelectorAll('.quiz-opt').forEach(b => {
+      b.disabled = true;
+      if (Number(b.dataset.o) === item.a) b.classList.add('is-correct');
+    });
+    if (!right) btn.classList.add('is-wrong');
+    li.classList.add(right ? 'answered-right' : 'answered-wrong');
+    const why = li.querySelector('.quiz-why');
+    why.innerHTML = `<strong>${right ? 'Benar.' : 'Belum tepat.'}</strong> ${escapeHtml(item.why)}`;
+    why.hidden = false;
+    if (right) score++;
+    if (++answered < qs.length) return;
+
+    if (score > Number(store.get(key) || 0)) store.set(key, String(score));
+    const pass = score >= qs.length - 1;
+    const done = updateDone(slug);
+    const msg = !pass ? 'Baca ulang bagian yang belum tepat, lalu coba lagi.'
+      : done ? 'Lulus. Topik ini selesai, lanjut ke topik berikutnya.'
+      : 'Lulus. Kerjakan juga simulasi di atas untuk menandai topik ini selesai.';
+    sec.querySelector('.quiz-result').innerHTML = `
+      <div class="quiz-score ${pass ? 'pass' : ''}"><strong>${score}/${qs.length}</strong>
+      <span>${msg}</span>
+      <button type="button" class="quiz-retry">Ulangi kuis</button></div>`;
   });
 }
 
@@ -340,6 +488,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initSidebar();
   initFooterNav();
   initNavToggle();
+  initProgress();
   renderPage();
   initSearch();
 });

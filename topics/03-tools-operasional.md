@@ -1,10 +1,24 @@
-﻿# Panduan Tools Operasional
+# Panduan Tools Operasional
 
-IM Cell PMI menggunakan 4 alat utama. Masing-masing punya fungsi spesifik dalam alur kerja data: dari pengumpulan hingga penyajian.
+IM Cell PMI pakai 4 alat utama. Masing-masing punya tugasnya sendiri, dari mengumpulkan data sampai menyajikannya.
 
 ---
 
-## Empat Alat Utama
+## Tujuan Belajar
+
+- [ ] Pilih alat yang tepat untuk setiap tugas (Kobo, Excel, QGIS, Power BI)
+- [ ] Jelaskan alur data dari satu alat ke alat berikutnya
+- [ ] Lakukan triase data: tentukan data mana yang diolah duluan
+
+---
+
+## Kapan Dipakai di Posko
+
+Pakai topik ini begitu kamu mulai pegang data. Topik ini adalah pintu masuk ke 4 panduan tools; buka panduan tool-nya sesuai tugasmu hari itu.
+
+---
+
+## Pelajaran 1: Empat Alat Utama
 
 | Tools | Fungsi | Dipakai Saat |
 |-------|--------|-------------|
@@ -15,7 +29,7 @@ IM Cell PMI menggunakan 4 alat utama. Masing-masing punya fungsi spesifik dalam 
 
 ---
 
-## Alur Tools dalam Siklus IM
+## Pelajaran 2: Alur Tools dalam Siklus IM
 
 1. **KoboToolbox** data masuk dari lapangan
 2. **Excel** data dibersihkan dan diolah
@@ -26,7 +40,7 @@ Kamu tidak harus kuasai semua tools sekaligus. Pelajari bertahap sesuai tugas di
 
 ---
 
-## Triase Data (Sebelum Gunakan Tools)
+## Pelajaran 3: Triase Data (Sebelum Gunakan Tools)
 
 Sebelum ngolah, kamu harus triase dulu tentukan data mana yang prioritas:
 
@@ -39,7 +53,15 @@ Prioritas 1: olah segera. Prioritas 2: olah setelah prioritas 1 selesai. Priorit
 
 ---
 
-## Catatan untuk Pendamping
+## Ringkasan
+
+- Triase dulu sebelum ngolah data: prioritas 1 dulu
+- Klik masing-masing tools di atas untuk panduan lengkap
+- Satu dashboard = satu tujuan. Jangan campur aduk informasi
+
+---
+
+## Untuk Pendamping
 
 Relawan tidak harus kuasai semua tools sekaligus. Ajarkan bertahap:
 1. Minggu 1: triase + Excel
@@ -50,8 +72,12 @@ Beri tugas kecil berdasarkan tools yang paling dipakai di posko saat itu.
 
 ---
 
-## Ringkasan Cepat
+## Rujukan
 
-- Triase dulu sebelum ngolah data: prioritas 1 dulu
-- Klik masing-masing tools di atas untuk panduan lengkap
-- Satu dashboard = satu tujuan. Jangan campur aduk informasi
+Bacaan lanjutan dari IFRC dan lembaga kemanusiaan lain, sebagian besar berbahasa Inggris. Materi di atas adalah ringkasan praktisnya; buka rujukan ini kalau mau mendalami.
+
+- **[KoboToolbox Help Center](https://support.kobotoolbox.org/)** (KoboToolbox): panduan resmi membuat formulir dan mengumpulkan data.
+- **[QGIS Training Manual](https://docs.qgis.org/latest/en/docs/training_manual/)** (QGIS): latihan QGIS dari dasar.
+- **[Power BI documentation](https://learn.microsoft.com/en-us/power-bi/fundamentals/)** (Microsoft): dasar-dasar membuat laporan dan dashboard.
+- **[IFRC Data Playbook](https://preparecenter.org/toolkit/data-playbook-toolkit/)** (IFRC, 2022): modul belajar data untuk Palang Merah: dasar data, pengelolaan, analisis, dan visualisasi.
+- **[Humanitarian Data Exchange (HDX)](https://data.humdata.org/)** (OCHA): kumpulan data terbuka: batas wilayah, populasi, dan data krisis.

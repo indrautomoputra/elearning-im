@@ -71,20 +71,14 @@
   <script src="../assets/js/marked.min.js"></script>
   <script src="../assets/js/main.js"></script>
 
-<script type="text/markdown" data-slug="05-pin-prioritas">
+<script type="text/markdown" data-slug="07-pin-prioritas">
 # Menghitung PIN dan Prioritas Kebutuhan
 
-Cara menghitung jumlah populasi terdampak (PIN) dan menentukan prioritas respons berdasarkan data.
+Cara menghitung berapa orang yang butuh bantuan (PIN) dan menentukan mana yang ditangani duluan.
 
 ---
 
-## Kapan Topik Ini Dipakai di Posko
-
-Topik ini dipakai saat menyusun analisis kebutuhan untuk perencanaan operasi. Biasanya setelah data terkumpul dan sebelum RenOps disusun.
-
----
-
-## Yang Harus Kamu Bisa Lakukan
+## Tujuan Belajar
 
 - [ ] Hitung PIN dengan metode direct count dan proporsi
 - [ ] Hitung kebutuhan per sektor pakai standar Sphere
@@ -93,17 +87,33 @@ Topik ini dipakai saat menyusun analisis kebutuhan untuk perencanaan operasi. Bi
 
 ---
 
-## Gambaran Singkat
+## Kapan Dipakai di Posko
 
-PIN (People in Need) adalah perkiraan jumlah orang yang butuh bantuan. Bukan angka pasti, tapi perkiraan terbaik berdasarkan data yang ada.
+Pakai topik ini waktu menyusun analisis kebutuhan untuk rencana operasi, biasanya setelah data terkumpul dan sebelum RenOps dibuat.
 
-Data kemanusiaan berlapis, dari yang paling luas sampai paling sempit:
+---
+
+## Pelajaran 1: Apa Itu PIN
+
+PIN (People in Need) adalah perkiraan jumlah orang yang butuh bantuan. Ingat, ini perkiraan terbaik dari data yang ada, bukan angka pasti.
+
+Bayangkan data populasi seperti piramida, dari yang paling luas di bawah sampai paling sempit di puncak:
 
 <figure class="chart"><img class="chart-light" src="../assets/img/grafik-04-piramida-populasi.svg" alt="Piramida lapisan populasi: total penduduk, terdampak, terdampak parah, rentan, target" loading="lazy"><img class="chart-dark" src="../assets/img/grafik-04-piramida-populasi-dark.svg" alt="" aria-hidden="true" loading="lazy"></figure>
 
 ---
 
-## Langkah Kerja
+## Pelajaran 2: Menghitung PIN
+
+### Hitung PIN - Metode Direct Count (Saat Data Lengkap)
+
+Jika ada data hitungan langsung (registrasi pengungsi, sensus posko, data desa), jumlahkan saja orang yang butuh bantuan. Ini metode paling akurat. Tulis sumber dan tanggal datanya.
+
+```
+PIN = jumlah jiwa terdampak yang tercatat di semua lokasi
+```
+
+Contoh: posko A 1.200 jiwa + posko B 850 jiwa + pengungsi mandiri tercatat desa 400 jiwa = 2.450 jiwa.
 
 ### Hitung PIN - Metode Proporsi (Saat Data Terbatas)
 
@@ -113,7 +123,9 @@ PIN = Total Populasi Area x % Populasi Terdampak
 
 Contoh: 50.000 jiwa x 33,75% = 16.875 jiwa
 
-### Hitung Kebutuhan Sektoral
+---
+
+## Pelajaran 3: Menghitung Kebutuhan per Sektor
 
 ```
 Total Kebutuhan = Jumlah Populasi Target x Standar Sektoral
@@ -121,7 +133,9 @@ Total Kebutuhan = Jumlah Populasi Target x Standar Sektoral
 
 <figure class="chart"><img class="chart-light" src="../assets/img/grafik-12-standar-kebutuhan.svg" alt="Standar kebutuhan: air 15 liter, makanan 2.100 kkal per orang per hari, MCK 1 per 20 orang, shelter 1 unit per 5 orang" loading="lazy"><img class="chart-dark" src="../assets/img/grafik-12-standar-kebutuhan-dark.svg" alt="" aria-hidden="true" loading="lazy"></figure>
 
-### Analisis Gap
+---
+
+## Pelajaran 4: Menghitung Gap
 
 ```
 Gap = Total Kebutuhan - Total Respons (actual + planned)
@@ -129,7 +143,9 @@ Gap = Total Kebutuhan - Total Respons (actual + planned)
 
 Prioritaskan sektor dengan gap terbesar dan dampak paling kritis.
 
-### Matriks Prioritas
+---
+
+## Pelajaran 5: Menentukan Prioritas
 
 | Sektor | PIN | Sudah Terbantu | Gap | Prioritas |
 |--------|-----|----------------|-----|-----------|
@@ -179,33 +195,6 @@ Dari 16.875 jiwa, baru 5.000 yang dapat air bersih. Gap air bersih: 11.875 jiwa 
 
 ---
 
-## Tugas Praktik OJT
-
-1. Hitung PIN dari data latihan yang diberikan pendamping (pakai metode proporsi)
-2. Hitung kebutuhan air bersih untuk PIN tersebut selama 30 hari
-3. Buat matriks prioritas untuk 4 sektor (air, makanan, shelter, kesehatan)
-4. Tulis rekomendasi prioritas - sektor mana yang harus ditangani dulu
-
----
-
-## Output Minimum
-
-- 1 lembar kerja perhitungan PIN
-- 1 matriks prioritas (4 sektor)
-- 1 rekomendasi prioritas (1 paragraf)
-
----
-
-## Checklist Cepat
-
-- [ ] PIN sudah dihitung - cantumkan rentang dan metode
-- [ ] Kebutuhan sektoral sudah pakai standar yang benar
-- [ ] Gap analysis sudah selesai untuk semua sektor utama
-- [ ] Prioritas sudah ditentukan berdasarkan severity dan urgency
-- [ ] Rekomendasi sudah ditulis jelas untuk pengambil keputusan
-
----
-
 ## Kesalahan Umum
 
 | Kesalahan | Dampak | Pencegahan |
@@ -227,7 +216,40 @@ Eskalasi ke pendamping jika:
 
 ---
 
-## Catatan untuk Pendamping
+## Tugas OJT
+
+1. Hitung PIN dari data latihan yang diberikan pendamping (pakai metode proporsi)
+2. Hitung kebutuhan air bersih untuk PIN tersebut selama 30 hari
+3. Buat matriks prioritas untuk 4 sektor (air, makanan, shelter, kesehatan)
+4. Tulis rekomendasi prioritas - sektor mana yang harus ditangani dulu
+
+**Yang diserahkan ke pendamping:**
+
+- 1 lembar kerja perhitungan PIN
+- 1 matriks prioritas (4 sektor)
+- 1 rekomendasi prioritas (1 paragraf)
+
+---
+
+## Ringkasan
+
+- PIN = perkiraan populasi butuh bantuan - bukan angka pasti
+- 5 lapisan data: total > terdampak > parah > rentan > target
+- Kebutuhan sektoral = populasi target x standar
+- Gap = kebutuhan - respons - fokus ke gap terbesar
+- Output utama: PIN + matriks prioritas + rekomendasi
+
+**Cek sebelum lanjut ke topik berikutnya:**
+
+- [ ] PIN sudah dihitung - cantumkan rentang dan metode
+- [ ] Kebutuhan sektoral sudah pakai standar yang benar
+- [ ] Gap analysis sudah selesai untuk semua sektor utama
+- [ ] Prioritas sudah ditentukan berdasarkan severity dan urgency
+- [ ] Rekomendasi sudah ditulis jelas untuk pengambil keputusan
+
+---
+
+## Untuk Pendamping
 
 PIN adalah konsep yang paling sering salah dipahami relawan baru. Tekankan: PIN adalah perkiraan, bukan angka pasti. Selalu gunakan rentang.
 
@@ -235,13 +257,13 @@ Latih relawan dengan satu skenario: beri data latihan dan minta mereka hitung PI
 
 ---
 
-## Ringkasan Cepat
+## Rujukan
 
-- PIN = perkiraan populasi butuh bantuan - bukan angka pasti
-- 5 lapisan data: total > terdampak > parah > rentan > target
-- Kebutuhan sektoral = populasi target x standar
-- Gap = kebutuhan - respons - fokus ke gap terbesar
-- Output utama: PIN + matriks prioritas + rekomendasi
+Bacaan lanjutan dari IFRC dan lembaga kemanusiaan lain, sebagian besar berbahasa Inggris. Materi di atas adalah ringkasan praktisnya; buka rujukan ini kalau mau mendalami.
+
+- **[The Sphere Handbook](https://spherestandards.org/handbook/)** (Sphere, 2018): standar minimum bantuan kemanusiaan, misalnya air minimal 15 liter per orang per hari.
+- **[Guidelines for Assessment in Emergencies](https://www.icrc.org/eng/assets/files/publications/icrc-002-118009.pdf)** (ICRC & IFRC, 2008, PDF): panduan kajian kebutuhan saat darurat, ditulis untuk relawan non-spesialis.
+- **[JIAF 2.0 Technical Manual](https://interagencystandingcommittee.org/node/44026)** (IASC, 2023): metode antarlembaga untuk menghitung PIN dan tingkat keparahan; untuk pendalaman tim IM.
 </script>
 <script>
 function pinCalc() {

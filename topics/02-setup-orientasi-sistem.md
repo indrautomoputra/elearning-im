@@ -1,16 +1,10 @@
 # Setup dan Orientasi Sistem
 
-Persiapan sistem dan alat kerja IM Cell PMI agar kamu bisa langsung produktif di posko.
+Siapkan akun dan alat kerja dulu, biar begitu sampai di posko kamu bisa langsung kerja.
 
 ---
 
-## Kapan Topik Ini Dipakai di Posko
-
-Topik ini untuk hari pertama kamu masuk posko. Sebelum mulai mengelola data, pastikan semua akses sistem sudah siap: email, Microsoft 365, GitHub, folder bersama, dan alat komunikasi.
-
----
-
-## Yang Harus Kamu Bisa Lakukan
+## Tujuan Belajar
 
 - [ ] Akses dan navigasi MS Teams dan SharePoint
 - [ ] Cari file di struktur folder IM Cell PMI
@@ -19,17 +13,21 @@ Topik ini untuk hari pertama kamu masuk posko. Sebelum mulai mengelola data, pas
 
 ---
 
-## Gambaran Singkat
+## Kapan Dipakai di Posko
 
-IM Cell PMI menggunakan beberapa sistem sekaligus. MS Teams untuk komunikasi harian, SharePoint untuk penyimpanan dokumen, dan GitHub Kanban untuk melacak tugas.
-
-Kuncinya: konsistensi. Nama file, struktur folder, dan cara update tugas harus seragam biar semua orang bisa kerja tanpa kebingungan.
+Pakai topik ini di hari pertama kamu di posko. Sebelum pegang data, cek dulu semua akses sudah jalan: email, Microsoft 365, GitHub, folder bersama, dan grup komunikasi.
 
 ---
 
-## Langkah Kerja
+## Pelajaran 1: Sistem yang Dipakai IM Cell
 
-### Onboarding Sistem
+IM Cell PMI pakai beberapa aplikasi sekaligus: MS Teams buat ngobrol sehari-hari, SharePoint buat simpan dokumen, dan GitHub Kanban buat mencatat siapa mengerjakan apa.
+
+Kuncinya: seragam. Kalau nama file, folder, dan cara update tugas sama semua, siapa pun bisa lanjutkan kerjaan orang lain tanpa bingung.
+
+---
+
+## Pelajaran 2: Onboarding Sistem
 
 1. Minta akses ke pendamping IM untuk semua sistem berikut:
    - Email PMI
@@ -40,13 +38,17 @@ Kuncinya: konsistensi. Nama file, struktur folder, dan cara update tugas harus s
 3. Buka folder SharePoint dan pelajari struktur foldernya
 4. Cek GitHub board - lihat tugas yang ada di kolom To Do
 
-### Penamaan File
+---
+
+## Pelajaran 3: Penamaan File
 
 Gunakan format: `YYYY-MM-DD_Tipe_Deskripsi_v{N}.ext`
 
 Contoh: `2024-01-15_SitRep_Harian_v1.xlsx`
 
-### Struktur Folder dan Alur Data
+---
+
+## Pelajaran 4: Struktur Folder dan Alur Data
 
 <figure class="chart"><img class="chart-light" src="../assets/img/grafik-09-struktur-folder-im-cell.svg" alt="Struktur folder IM-Cell: 01_Data (Incoming, Cleaned, Archive) dan 02_Analysis (SitRep)" loading="lazy"><img class="chart-dark" src="../assets/img/grafik-09-struktur-folder-im-cell-dark.svg" alt="" aria-hidden="true" loading="lazy"></figure>
 
@@ -65,34 +67,6 @@ Contoh: `2024-01-15_SitRep_Harian_v1.xlsx`
 Hari pertama kamu di posko. Pendamping IM memberi akses ke SharePoint. Kamu lihat folder `IM-Cell/01_Data/Incoming/` - isinya sudah ada 5 file dari sektor kesehatan, shelter, dan WASH. Kamu buka file, lihat nama file-nya konsisten, langsung paham kapan data masuk dan dari mana.
 
 Di GitHub, kamu ambil kartu "Update 4W Matrix" dari kolom To Do, pindahkan ke In Progress, dan mulai kerja.
-
----
-
-## Tugas Praktik OJT
-
-1. Minta pendamping membuatkan akun/akses ke semua sistem yang diperlukan
-2. Login ke MS Teams dan eksplorasi setiap channel IM Cell PMI
-3. Buka folder SharePoint dan catat struktur foldernya
-4. Buat 3 file contoh dengan nama standar di folder latihan
-5. Buat 1 issue di GitHub dan pindahkan kartu dari To Do ke Done
-
----
-
-## Output Minimum
-
-- Semua akses sistem sudah aktif dan bisa dipakai
-- 1 file contoh dengan format nama standar
-- 1 kartu GitHub yang pernah dipindahkan di board
-
----
-
-## Checklist Cepat
-
-- [ ] Email dan M365 sudah aktif
-- [ ] MS Teams channel sudah diikuti
-- [ ] Folder SharePoint bisa diakses
-- [ ] GitHub board bisa dibuka
-- [ ] Format penamaan file sudah dipahami
 
 ---
 
@@ -116,18 +90,52 @@ Eskalasi ke pendamping jika:
 
 ---
 
-## Catatan untuk Pendamping
+## Tugas OJT
 
-Relawan baru bisa kewalahan dengan banyaknya sistem. Prioritaskan: akses email dan Teams dulu, baru SharePoint dan GitHub.
+1. Minta pendamping membuatkan akun/akses ke semua sistem yang diperlukan
+2. Login ke MS Teams dan eksplorasi setiap channel IM Cell PMI
+3. Buka folder SharePoint dan catat struktur foldernya
+4. Buat 3 file contoh dengan nama standar di folder latihan
+5. Buat 1 issue di GitHub dan pindahkan kartu dari To Do ke Done
 
-Buat panduan cetak 1 halaman - langkah-langkah login dan navigasi dasar. Tempel di meja posko.
+**Yang diserahkan ke pendamping:**
+
+- Semua akses sistem sudah aktif dan bisa dipakai
+- 1 file contoh dengan format nama standar
+- 1 kartu GitHub yang pernah dipindahkan di board
 
 ---
 
-## Ringkasan Cepat
+## Ringkasan
 
 - Pastikan akses semua sistem siap di hari pertama
 - Gunakan format nama file standar
 - Struktur folder: Incoming (mentah) → Cleaned (siap olah) → Archive (lama)
 - GitHub: To Do → In Progress → Review → Done
 - Jangan edit file di folder Incoming - salin dulu ke Cleaned
+
+**Cek sebelum lanjut ke topik berikutnya:**
+
+- [ ] Email dan M365 sudah aktif
+- [ ] MS Teams channel sudah diikuti
+- [ ] Folder SharePoint bisa diakses
+- [ ] GitHub board bisa dibuka
+- [ ] Format penamaan file sudah dipahami
+
+---
+
+## Untuk Pendamping
+
+Relawan baru gampang kewalahan dengan banyaknya aplikasi. Mulai dari email dan Teams dulu, SharePoint dan GitHub menyusul.
+
+Buat panduan cetak 1 halaman - langkah-langkah login dan navigasi dasar. Tempel di meja posko.
+
+---
+
+## Rujukan
+
+Bacaan lanjutan dari IFRC dan lembaga kemanusiaan lain, sebagian besar berbahasa Inggris. Materi di atas adalah ringkasan praktisnya; buka rujukan ini kalau mau mendalami.
+
+- **[IFRC Data Playbook](https://preparecenter.org/toolkit/data-playbook-toolkit/)** (IFRC, 2022): modul belajar data untuk Palang Merah: dasar data, pengelolaan, analisis, dan visualisasi.
+- **[IFRC Policy on the Protection of Personal Data](https://www.ifrc.org/sites/default/files/249_e_v100_IFRC-Data-Protection-Policy.pdf)** (IFRC, PDF): aturan IFRC soal data pribadi; berlaku juga untuk relawan.
+- **[Operational Guidance on Data Responsibility in Humanitarian Action](https://interagencystandingcommittee.org/node/43830)** (IASC, 2023): prinsip mengelola data secara aman dan bertanggung jawab.

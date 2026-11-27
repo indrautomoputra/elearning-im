@@ -4,13 +4,7 @@ Kamu adalah mata dan telinga IM Cell PMI di lapangan. Tugasmu menghubungkan data
 
 ---
 
-## Kapan Topik Ini Dipakai
-
-Topik ini untuk kamu yang bertugas di lokasi bencana dan akan membantu tim IM Pusat/Provinsi yang bekerja secara remote. Kamu tidak perlu jadi ahli IM - cukup paham alur data dan bisa pakai alat sederhana.
-
----
-
-## Yang Harus Kamu Bisa Lakukan
+## Tujuan Belajar
 
 - [ ] Jelaskan peranmu sebagai penghubung data lapangan dengan tim IM
 - [ ] Bantu enumerator mengisi dan mengirim form Kobo
@@ -20,7 +14,13 @@ Topik ini untuk kamu yang bertugas di lokasi bencana dan akan membantu tim IM Pu
 
 ---
 
-## Gambaran Singkat
+## Kapan Dipakai di Posko
+
+Topik ini untuk kamu yang bertugas di lokasi bencana dan akan membantu tim IM Pusat/Provinsi yang bekerja secara remote. Kamu tidak perlu jadi ahli IM - cukup paham alur data dan bisa pakai alat sederhana.
+
+---
+
+## Pelajaran 1: Peranmu di Lapangan
 
 Relawan lokal adalah jembatan antara data di lapangan dengan tim IM yang bekerja di posko/pusat. Alurnya sederhana:
 
@@ -36,16 +36,16 @@ Tim IM Pusat akan membantumu dari jarak jauh. Kamu tidak kerja sendiri.
 
 ---
 
-## Langkah Kerja
-
-### Alur Kerja Harian
+## Pelajaran 2: Alur Kerja Harian
 
 1. **Pagi**: cek pesan dari tim IM Pusat - data apa yang mereka butuhkan hari ini?
 2. **Siang**: koordinasi dengan enumerator di lapangan - pastikan mereka isi data
 3. **Sore**: kumpulkan data masuk, cek kelengkapan, kirim ke tim IM
 4. **Malam**: laporkan kendala ke tim IM Pusat
 
-### Bantuan ke Enumerator (Kobo)
+---
+
+## Pelajaran 3: Bantuan ke Enumerator (Kobo)
 
 Kamu tidak perlu bikin form Kobo. Tim IM Pusat yang buat dan kirim link-nya ke kamu.
 
@@ -56,7 +56,9 @@ Tugasmu:
 4. Cek progres: apakah semua enumerator sudah kirim?
 5. Kalau ada enumerator yang bingung, bantu langsung atau hubungi tim IM
 
-### Olah Data Pakai Excel
+---
+
+## Pelajaran 4: Olah Data Pakai Excel
 
 Tugasmu di Excel sederhana. Tim IM Pusat akan kirim file Excel dan minta kamu:
 
@@ -67,7 +69,9 @@ Tugasmu di Excel sederhana. Tim IM Pusat akan kirim file Excel dan minta kamu:
 
 **Tips**: simpan file asli jangan ditimpa. Kalau ragu, tanya dulu ke tim IM.
 
-### Produk Sederhana (Bila Diminta)
+---
+
+## Pelajaran 5: Produk Sederhana (Bila Diminta)
 
 Kadang tim IM Pusat minta kamu buat produk sendiri. Ini yang bisa kamu buat:
 
@@ -89,33 +93,6 @@ Tidak semua produk harus pakai QGIS atau Power BI. Tim IM akan menyesuaikan perm
 
 ---
 
-## Tugas Praktik OJT
-
-1. Minta link form contoh dari pendamping (simulasi form Kobo) - isi 2 data uji
-2. Buka data Excel contoh - cek kolom mana yang kosong, catat temuan
-3. Buat 1 produk sederhana: laporan 1 halaman (situasi + data + foto)
-4. Kirim hasilnya ke pendamping (simulasi kirim ke tim IM Pusat)
-
----
-
-## Output Minimum
-
-- 1 form Kobo berhasil diisi dan terkirim
-- 1 file Excel yang sudah dicek kelengkapan
-- 1 laporan 1 halaman (bisa pakai Word/tulis tangan)
-
----
-
-## Checklist Cepat
-
-- [ ] Paham alur: lapangan → kamu → tim IM Pusat
-- [ ] Bisa bantu enumerator isi form Kobo
-- [ ] Bisa buka Excel dan cek kelengkapan data
-- [ ] Tahu cara hubungi tim IM Pusat kalau ada masalah
-- [ ] Backup data setiap hari (copy ke flashdisk/email)
-
----
-
 ## Kesalahan Umum
 
 | Kesalahan | Dampak | Pencegahan |
@@ -124,6 +101,7 @@ Tidak semua produk harus pakai QGIS atau Power BI. Tim IM akan menyesuaikan perm
 | Menunggu data sempurna baru kirim | Laporan telat | Kirim dulu data yang ada dengan catatan |
 | Tidak lapor kendala | Tim IM tidak tahu ada masalah | Laporkan setiap kendala, sekecil apa pun |
 | Mengisi form asal-asalan karena buru-buru | Data tidak bisa dipakai | Isi dengan teliti, kalau tidak tahu tanya |
+| Kirim daftar pengungsi lengkap ke grup WhatsApp | Data pribadi bocor, warga bisa dirugikan | Kirim langsung ke tim IM; ke grup cukup angka ringkasan |
 
 ---
 
@@ -138,7 +116,42 @@ Hubungi tim IM Pusat jika:
 
 ---
 
-## Catatan untuk Pendamping
+## Tugas OJT
+
+1. Minta link form contoh dari pendamping (simulasi form Kobo) - isi 2 data uji
+2. Buka data Excel contoh - cek kolom mana yang kosong, catat temuan
+3. Buat 1 produk sederhana: laporan 1 halaman (situasi + data + foto)
+4. Kirim hasilnya ke pendamping (simulasi kirim ke tim IM Pusat)
+
+**Yang diserahkan ke pendamping:**
+
+- 1 form Kobo berhasil diisi dan terkirim
+- 1 file Excel yang sudah dicek kelengkapan
+- 1 laporan 1 halaman (bisa pakai Word/tulis tangan)
+
+---
+
+## Ringkasan
+
+- Kamu adalah penghubung antara lapangan dan tim IM Pusat
+- Tugas utama: bantu enumerator, cek data, kirim ke pusat
+- Kobo: kamu bagikan dan bantu isi, bukan bikin form
+- Excel: cukup buka, cek, filter, kirim balik
+- Produk: buat yang sederhana dulu pakai alat yang ada
+- Kalau ragu atau ada masalah, hubungi tim IM Pusat
+
+**Cek sebelum lanjut ke topik berikutnya:**
+
+- [ ] Paham alur: lapangan → kamu → tim IM Pusat
+- [ ] Bisa bantu enumerator isi form Kobo
+- [ ] Bisa buka Excel dan cek kelengkapan data
+- [ ] Tahu cara hubungi tim IM Pusat kalau ada masalah
+- [ ] Backup data setiap hari (copy ke flashdisk/email)
+- [ ] Data berisi nama, NIK, atau nomor HP pengungsi hanya dikirim langsung ke tim IM, bukan ke grup WhatsApp umum
+
+---
+
+## Untuk Pendamping
 
 Relawan lokal tidak perlu diajari semua tools sekaligus. Cukup ajarkan sesuai kebutuhan operasi saat itu.
 
@@ -148,11 +161,11 @@ Beri nomor telepon/WA yang bisa dihubungi kapan saja. Relawan lokal harus merasa
 
 ---
 
-## Ringkasan Cepat
+## Rujukan
 
-- Kamu adalah penghubung antara lapangan dan tim IM Pusat
-- Tugas utama: bantu enumerator, cek data, kirim ke pusat
-- Kobo: kamu bagikan dan bantu isi, bukan bikin form
-- Excel: cukup buka, cek, filter, kirim balik
-- Produk: buat yang sederhana dulu pakai alat yang ada
-- Kalau ragu atau ada masalah, hubungi tim IM Pusat
+Bacaan lanjutan dari IFRC dan lembaga kemanusiaan lain, sebagian besar berbahasa Inggris. Materi di atas adalah ringkasan praktisnya; buka rujukan ini kalau mau mendalami.
+
+- **[IFRC Policy on the Protection of Personal Data](https://www.ifrc.org/sites/default/files/249_e_v100_IFRC-Data-Protection-Policy.pdf)** (IFRC, PDF): aturan IFRC soal data pribadi; berlaku juga untuk relawan.
+- **[Operational Guidance on Data Responsibility in Humanitarian Action](https://interagencystandingcommittee.org/node/43830)** (IASC, 2023): prinsip mengelola data secara aman dan bertanggung jawab.
+- **[KoboToolbox Help Center](https://support.kobotoolbox.org/)** (KoboToolbox): panduan resmi membuat formulir dan mengumpulkan data.
+- **[IFRC Surge Information Management Support (SIMS)](https://www.rcrcsims.org/)** (IFRC): jaringan IM jarak jauh Palang Merah dan Bulan Sabit Merah, contoh produk dan cara kerjanya.

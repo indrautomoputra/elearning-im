@@ -22,10 +22,7 @@
   --color-orange: #D97706;
   --color-blue: #2563EB;
   /* Callout */
-  --color-callout-tip-bg: rgba(22, 163, 74, 0.07);
-  --color-callout-warning-bg: rgba(217, 119, 6, 0.08);
   --color-callout-critical-bg: rgba(213, 43, 30, 0.07);
-  --color-callout-info-bg: rgba(37, 99, 235, 0.07);
   /* Tipografi */
   --font-heading: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -102,10 +99,7 @@ html *, html *::before, html *::after { transition: background-color var(--trans
   --color-green: #4ADE80;
   --color-orange: #FBBF24;
   --color-blue: #60A5FA;
-  --color-callout-tip-bg: rgba(74, 222, 128, 0.08);
-  --color-callout-warning-bg: rgba(251, 191, 36, 0.08);
   --color-callout-critical-bg: rgba(242, 92, 80, 0.1);
-  --color-callout-info-bg: rgba(96, 165, 250, 0.08);
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
   --shadow-md: 0 4px 16px -4px rgba(0, 0, 0, 0.5);
   --shadow-lg: 0 16px 40px -12px rgba(0, 0, 0, 0.7);

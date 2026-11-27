@@ -17,7 +17,11 @@ Relawan dapat mengakses 8 topik inti + 4 panduan tools, menyelesaikan tugas OJT 
 
 ## Fitur
 
-- **8 Topik Inti** - dari Memahami IM hingga Peran Relawan Lokal
+- **8 Topik Inti** berformat modul - dari Memahami IM hingga Paket Data RenOps, berjenjang Dasar → Menengah → Lanjut
+- **Simulasi kasus** di setiap topik - peserta membuat produk IM (SitRep, 4W, Impact Tracker, analisis PIN, paket RenOps) dengan data Gempa Sulteng
+- **Kuis dan progres belajar** - tanda selesai di sidebar dan beranda (tersimpan di browser)
+- **Template unduhan** - SitRep (.docx) serta Impact Tracker, 4W, Dashboard (.xlsx)
+- **Glosarium** dan **rujukan** IFRC/lembaga kemanusiaan di setiap topik
 - **4 Panduan Tools** - KoboToolbox, Excel, QGIS, Power BI
 - **Panduan OJT di Posko** - alur harian dan target mingguan
 - **Pencarian Global** - pencarian client-side di semua halaman
@@ -32,7 +36,7 @@ Relawan dapat mengakses 8 topik inti + 4 panduan tools, menyelesaikan tugas OJT 
 - **Hosting:** GitHub Pages (static site, via `.nojekyll`)
 - **CSS:** Vanilla CSS dengan design tokens (`tokens.css`)
 - **JavaScript:** Vanilla JS (SPA-like client-side rendering)
-- **Markdown Renderer:** [marked.js](https://marked.js.org/) (CDN)
+- **Markdown Renderer:** [marked.js](https://marked.js.org/) (lokal di assets/js)
 - **Ikon & Grafik:** SVG (13 grafik infografis + ikon topik + logo)
 - **Testing:** Playwright
 
@@ -41,32 +45,32 @@ Relawan dapat mengakses 8 topik inti + 4 panduan tools, menyelesaikan tugas OJT 
 ```
 elearning-im/
 ├── index.html                # Halaman utama (SPA shell)
-├── index.md                  # Sumber Markdown halaman utama
 ├── 404.html                  # Halaman error kustom
 ├── favicon.svg               # Favicon PMI
-├── _config.yml               # Konfigurasi GitHub Pages
 ├── .nojekyll                 # Menonaktifkan pemrosesan Jekyll
-├── opencode.json             # Konfigurasi OpenCode AI
 ├── package.json              # Playwright (testing)
 │
 ├── assets/
 │   ├── css/
 │   │   ├── tokens.css        # Design tokens (warna, font, spacing, shadow)
 │   │   ├── main.css          # Layout inti, header, sidebar, grid, responsif
-│   │   └── style.css         # Komponen: kartu, kalkulator PIN, callout, hero
+│   │   └── style.css         # Komponen: kartu, kalkulator PIN, hero, kuis, simulasi
 │   ├── js/
-│   │   └── main.js           # Render Markdown, navigasi, pencarian, tema
+│   │   ├── main.js           # Render Markdown, navigasi, pencarian, tema, progres
+│   │   ├── quiz.js           # Soal kuis per topik
+│   │   └── sim.js            # Simulasi kasus per topik
 │   └── img/                  # 30 SVG: grafik, ikon topik (colour + white), logo
 │
 └── topics/                   # Semua halaman materi
     ├── 01-memahami-im.md/html
     ├── 02-setup-orientasi-sistem.md/html
     ├── 03-tools-operasional.md/html
-    ├── 04-analisis-kebutuhan.md/html
-    ├── 05-pin-prioritas.md/html
-    ├── 06-produk-im.md/html
-    ├── 07-paket-data-renops.md/html
-    ├── 08-relawan-lokal.md/html
+    ├── 04-relawan-lokal.md/html
+    ├── 05-produk-im.md/html
+    ├── 06-analisis-kebutuhan.md/html
+    ├── 07-pin-prioritas.md/html
+    ├── 08-paket-data-renops.md/html
+    ├── glosarium.md/html
     ├── ojt-di-posko.html       # Panduan OJT
     ├── tools-kobotoolbox.md/html
     ├── tools-excel.md/html
@@ -83,21 +87,20 @@ Setiap topik memiliki dua file:
 
 ### Struktur Konten Topik
 
-Setiap topik mengikuti kerangka yang konsisten:
+Setiap topik berformat modul:
 
-1. Kapan Topik Ini Dipakai
-2. Yang Harus Kamu Bisa Lakukan (dengan checkbox)
-3. Gambaran Singkat
-4. Langkah Kerja (langkah demi langkah)
-5. Contoh Lapangan
-6. Tugas Praktik OJT
-7. Output Minimum
-8. Checklist Cepat
-9. Kesalahan Umum (tabel)
-10. Kapan Harus Eskalasi
-11. Grafik atau Visual Terkait
-12. Catatan untuk Pendamping
-13. Ringkasan Cepat
+1. Tujuan Belajar
+2. Kapan Dipakai di Posko
+3. Pelajaran 1, 2, 3, ... (materi dipecah kecil)
+4. Contoh Lapangan
+5. Kesalahan Umum (tabel)
+6. Kapan Harus Eskalasi
+7. Simulasi (otomatis dari assets/js/sim.js)
+8. Kuis (otomatis dari assets/js/quiz.js)
+9. Tugas OJT (+ yang diserahkan)
+10. Ringkasan (+ cek sebelum lanjut)
+11. Untuk Pendamping (dilipat)
+12. Rujukan
 
 ## Cara Menjalankan Lokal
 

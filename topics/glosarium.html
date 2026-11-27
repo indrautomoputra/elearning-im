@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="id">
+<head>
+ <meta charset="UTF-8" />
+ <script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+ <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+ <title>Glosarium | IM Cell PMI</title>
+ <meta name="description" content="Daftar istilah Information Management yang dipakai di posko PMI, dijelaskan dengan bahasa sehari-hari." />
+ <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+ <link rel="preconnect" href="https://fonts.googleapis.com" />
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+ <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;650;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+ <link rel="stylesheet" href="../assets/css/main.css" />
+ <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+ <a href="#main" class="skip-link">Lompat ke konten utama</a>
+
+ <header class="site-header">
+ <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigasi"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg></button>
+ <div class="logo">
+ <a href="../index.html">
+ <img class="logo-img logo-img-light" src="../assets/img/logo-header.svg" alt="IM Cell PMI" />
+ <img class="logo-img logo-img-dark" src="../assets/img/logo-header-white.svg" alt="IM Cell PMI" />
+ </a>
+ </div>
+ <div class="header-nav">
+ <div class="header-search">
+ <input id="global-search" type="search" placeholder="Cari..." />
+ <div id="search-results" class="search-results"></div>
+ </div>
+ <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode"><svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+ </div>
+ </header>
+
+ <aside id="sidebar" class="sidebar">
+ <nav aria-label="Navigasi materi">
+ <ul id="sidebar-nav" class="sidebar-nav"></ul>
+ </nav>
+ </aside>
+
+ <main id="main" class="main-content">
+ <div id="breadcrumb" class="breadcrumb"></div>
+ <div id="content-body" class="content-body">
+ <p>Konten sedang dimuat... Jika tidak muncul dalam beberapa detik, <a href="../index.html">kembali ke Beranda</a>.</p>
+  </div>
+  <div id="topic-nav"></div>
+  </main>
+
+  <footer class="site-footer">
+  <div class="footer-wrap">
+   <div class="footer-top">
+    <div class="footer-brand">
+     <a href="../index.html" class="footer-title">IM Cell PMI</a>
+     <p>Modul belajar Information Management untuk relawan PMI di posko bencana.</p>
+     <div class="footer-logos">
+      <span class="footer-support">Didukung oleh</span>
+      <a href="https://pmi.or.id/" target="_blank" rel="noopener"><img src="../assets/img/logo-pmi.svg" alt="PMI" class="footer-logo" /></a>
+      <a href="https://www.ifrc.org/" target="_blank" rel="noopener"><img src="../assets/img/logo-ifrc.svg" alt="IFRC" class="footer-logo footer-logo-ifrc" /></a>
+     </div>
+    </div>
+    <nav id="footer-nav" class="footer-nav" aria-label="Navigasi footer"></nav>
+   </div>
+   <div class="footer-bottom">
+    <span>Dibangun oleh <strong>@indrautomoputra</strong></span>
+    <span>Bukan dokumen resmi PMI/IFRC · untuk tujuan pembelajaran</span>
+   </div>
+  </div>
+ </footer>
+
+  <script src="../assets/js/marked.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script type="text/markdown" data-slug="glosarium">
+# Glosarium Istilah IM
+
+Daftar istilah yang sering muncul di materi dan di posko, dijelaskan dengan bahasa sehari-hari.
+
+---
+
+## Istilah Umum
+
+| Istilah | Artinya | Dibahas di |
+|---------|---------|------------|
+| **IM (Information Management)** | Proses mengumpulkan, mengolah, menyajikan, dan menyebarkan informasi agar keputusan operasi berdasarkan fakta | Topik 01 |
+| **IM Cell PMI** | Tim pengelola data di posko, di bawah Perencanaan & Monitoring. Pendukung data, bukan sektor teknis | Topik 01 |
+| **Posko** | Pos komando tanggap darurat tempat operasi dikoordinasikan | Topik 01 |
+| **Manajer Operasi / Kepala Operasi** | Pengambil keputusan utama operasi; pengguna utama produk IM | Topik 01 |
+| **Pendamping** | IM senior yang membimbing relawan selama OJT | OJT di Posko |
+| **OJT (On the Job Training)** | Belajar sambil bekerja langsung di posko | OJT di Posko |
+| **Eskalasi** | Menyerahkan masalah ke orang yang lebih berwenang (pendamping / IM senior) saat di luar kemampuanmu | Semua topik |
+| **Surge / SIMS** | Sistem IFRC untuk mengirim tenaga IM saat bencana besar; SIMS = jaringan dukungan IM jarak jauh | Topik 01 |
+
+---
+
+## Istilah Data
+
+| Istilah | Artinya | Dibahas di |
+|---------|---------|------------|
+| **Triangulasi** | Membandingkan satu angka dari minimal 3 sumber sebelum dipakai | Topik 01 |
+| **Red flag** | Tanda data mencurigakan: angka terlalu bulat, tidak berubah berhari-hari, satu sumber, tanpa tanggal | Topik 01 |
+| **Data mentah** | Data apa adanya dari lapangan, belum dicek. Disimpan di folder Incoming | Topik 02 |
+| **Cleaning (pembersihan data)** | Memperbaiki salah ketik, menghapus duplikat, menyeragamkan penulisan | Tools Excel |
+| **Duplikat** | Satu kejadian yang tercatat lebih dari sekali; harus dihitung sekali saja | Topik 05 |
+| **Baseline** | Data sebelum bencana (jumlah penduduk, fasilitas) sebagai pembanding | Topik 08 |
+| **Proksi** | Data pengganti sementara dari wilayah mirip, saat data asli belum ada | Topik 06 |
+| **Enumerator** | Petugas yang mengisi formulir survei di lapangan | Topik 04 |
+| **KoboToolbox / XLSForm** | Aplikasi formulir survei digital; XLSForm = cara menyusun formulirnya di Excel | Tools Kobo |
+| **Koordinat (Latitude, Longitude)** | Posisi titik di peta. Latitude = utara-selatan, Longitude = barat-timur | Topik 05 |
+
+---
+
+## Istilah Analisis
+
+| Istilah | Artinya | Dibahas di |
+|---------|---------|------------|
+| **Tiga Pilar** | Kerangka analisis IFRC: Situasi → Kapasitas Respons → Kesenjangan | Topik 06 |
+| **Gap (kesenjangan)** | Selisih kebutuhan dengan respons. Gap = kebutuhan − respons | Topik 06, 07 |
+| **Info gap** | Informasi yang dibutuhkan tapi belum tersedia | Topik 06 |
+| **KII (Key Informant Interview)** | Wawancara dengan informan kunci: kepala desa, puskesmas, tokoh masyarakat | Topik 06 |
+| **Coverage (cakupan)** | Seberapa banyak kebutuhan atau wilayah yang sudah terjangkau respons | Topik 06 |
+| **PIN (People in Need)** | Perkiraan jumlah orang yang butuh bantuan. Selalu perkiraan, sajikan dengan rentang | Topik 07 |
+| **Direct count** | Menghitung PIN dari data hitungan langsung (registrasi, sensus posko) | Topik 07 |
+| **Metode proporsi** | Menghitung PIN dari total populasi × persentase terdampak, saat data terbatas | Topik 07 |
+| **Standar Sphere** | Standar minimum bantuan kemanusiaan internasional, misal air 15 liter/orang/hari | Topik 07 |
+| **Matriks prioritas** | Tabel untuk menentukan sektor mana ditangani dulu berdasarkan gap, dampak, dan urgensi | Topik 07 |
+
+---
+
+## Produk IM
+
+| Istilah | Artinya | Dibahas di |
+|---------|---------|------------|
+| **SitRep (Situation Report)** | Laporan situasi berkala: ringkasan, situasi, respons, rencana, tantangan | Topik 05 |
+| **4W (Who, What, Where, When)** | Tabel siapa melakukan apa, di mana, kapan | Topik 05 |
+| **Impact Tracker** | Daftar titik dampak: lokasi, koordinat, keterangan, wilayah, dan sumber | Topik 05 |
+| **Dashboard** | Tampilan ringkas angka dan grafik utama untuk dilihat sekilas | Topik 05, Tools Power BI |
+| **RenOps (Rencana Operasi)** | Dokumen strategi, sumber daya, dan kegiatan operasi | Topik 08 |
+| **Paket data RenOps** | Kumpulan data pendukung RenOps: profil, dampak, kapasitas, analisis, rekomendasi | Topik 08 |
+| **README** | File penjelasan isi folder, agar orang lain paham tanpa bertanya | Topik 08 |
+</script>
+</body>
+</html>
+

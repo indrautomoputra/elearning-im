@@ -109,7 +109,7 @@ function build() {
     svg('grafik-02-alur-data-keputusan.svg', 'Alur data menuju keputusan', 'Dari data mentah di lapangan sampai aksi manajer operasi.', b, 'Sumber: Topik 01 · Memahami IM');
   }
 
-  // 03 Tiga pilar analisis (topik 04): digambar sebagai bangunan berpilar
+  // 03 Tiga pilar analisis (topik 06): digambar sebagai bangunan berpilar
   {
     const pillars = [
       ['Situasi', 'Apa yang terjadi?', ['Dampak bencana', 'Korban & pengungsi', 'Kerusakan', 'Peta area terdampak']],
@@ -140,10 +140,10 @@ function build() {
     b += R(70, 404, 660, 18, { r: 3, fill: C.line2 });
     b += R(52, 422, 696, 26, { r: 4, fill: C.inv });
     b += T(400, 440, 'Data: dampak, 4W, dan kebutuhan per sektor', { size: 11.5, weight: 600, fill: C.onInv, anchor: 'middle' });
-    svg('grafik-03-tiga-pilar-analisis.svg', 'Tiga pilar analisis', 'Situasi → kapasitas respons → kesenjangan. Urutannya jangan terbalik.', b, 'Sumber: Topik 04 · Analisis Kebutuhan');
+    svg('grafik-03-tiga-pilar-analisis.svg', 'Tiga pilar analisis', 'Situasi → kapasitas respons → kesenjangan. Urutannya jangan terbalik.', b, 'Sumber: Topik 06 · Analisis Kebutuhan');
   }
 
-  // 04 Piramida populasi (topik 05): segitiga utuh, 5 lapisan
+  // 04 Piramida populasi (topik 07): segitiga utuh, 5 lapisan
   {
     const levels = [
       ['Populasi target', 'Yang akan dijangkau program'],
@@ -170,10 +170,10 @@ function build() {
       b += T(482, ly - 3, title, { size: 14, weight: 600, fill: C.ink });
       b += T(482, ly + 16, desc, { size: 12, fill: C.muted });
     });
-    svg('grafik-04-piramida-populasi.svg', 'Lapisan data populasi', 'Dari total penduduk (dasar) sampai populasi target (puncak).', b, 'Sumber: Topik 05 · PIN & Prioritas');
+    svg('grafik-04-piramida-populasi.svg', 'Lapisan data populasi', 'Dari total penduduk (dasar) sampai populasi target (puncak).', b, 'Sumber: Topik 07 · PIN & Prioritas');
   }
 
-  // 06 Matriks dampak x urgensi (topik 05)
+  // 06 Matriks dampak x urgensi (topik 07)
   {
     const gx = 110, gy = 100, cw = 321, ch = 162, g = 8;
     const quads = [
@@ -196,10 +196,10 @@ function build() {
     b += T(92, gy + ch / 2 + 4, 'Tinggi', { size: 11, fill: C.muted, anchor: 'end' }) + T(92, gy + ch * 1.5 + g + 4, 'Rendah', { size: 11, fill: C.muted, anchor: 'end' });
     b += T(gx + cw / 2, gy + 2 * ch + g + 22, 'Rendah', { size: 11, fill: C.muted, anchor: 'middle' }) + T(gx + cw * 1.5 + g, gy + 2 * ch + g + 22, 'Tinggi', { size: 11, fill: C.muted, anchor: 'middle' });
     b += T(gx + cw + g / 2, gy + 2 * ch + g + 22, 'URGENSI →', { size: 10.5, weight: 600, fill: C.faint, anchor: 'middle', ls: 1 });
-    svg('grafik-06-matriks-prioritas.svg', 'Matriks dampak × urgensi', 'Penempatan sektor hanya contoh; posisi sebenarnya mengikuti data operasi.', b, 'Sumber: Topik 05 · PIN & Prioritas');
+    svg('grafik-06-matriks-prioritas.svg', 'Matriks dampak × urgensi', 'Penempatan sektor hanya contoh; posisi sebenarnya mengikuti data operasi.', b, 'Sumber: Topik 07 · PIN & Prioritas');
   }
 
-  // 07 Alur 4W (topik 06)
+  // 07 Alur 4W (topik 05)
   {
     const ws = [['Who', 'Siapa'], ['What', 'Melakukan apa'], ['Where', 'Di mana'], ['When', 'Kapan']];
     const w = 165, gap = 20, y = 104, h = 74;
@@ -220,10 +220,10 @@ function build() {
     b += R(170, 350, 460, 78, { r: 14, fill: C.inv });
     b += EYEBROW(400, 376, 'Output', C.onInvAccent, 'middle') + T(400, 398, 'Bahan keputusan', { size: 16, weight: 700, fill: C.onInv, anchor: 'middle' });
     b += T(400, 416, 'Masuk ke SitRep, dashboard, dan paket data RenOps', { size: 12, fill: C.onInvMuted, anchor: 'middle' });
-    svg('grafik-07-alur-4w.svg', 'Dari 4W ke keputusan', 'Who, What, Where, When: siapa melakukan apa, di mana, dan kapan.', b, 'Sumber: Topik 06 · Produk IM');
+    svg('grafik-07-alur-4w.svg', 'Dari 4W ke keputusan', 'Who, What, Where, When: siapa melakukan apa, di mana, dan kapan.', b, 'Sumber: Topik 05 · Produk IM');
   }
 
-  // 08 Paket data RenOps (topik 07)
+  // 08 Paket data RenOps (topik 08)
   {
     const items = [
       ['Profil wilayah', 'Demografi, baseline, peta administrasi'],
@@ -242,7 +242,7 @@ function build() {
       b += BADGE(rx + 28, my, i + 1, { fill: key ? C.red : C.inv, color: key ? C.onRed : C.onInv });
       b += T(rx + 52, my - 4, t, { size: 14, weight: 600, fill: key ? C.onInv : C.ink }) + T(rx + 52, my + 14, d, { size: 12, fill: key ? C.onInvMuted : C.muted });
     });
-    svg('grafik-08-paket-data-renops.svg', 'Paket data RenOps', 'Lima komponen data dan analisis yang menjadi dasar Rencana Operasi.', b, 'Sumber: Topik 07 · Paket Data RenOps');
+    svg('grafik-08-paket-data-renops.svg', 'Paket data RenOps', 'Lima komponen data dan analisis yang menjadi dasar Rencana Operasi.', b, 'Sumber: Topik 08 · Paket Data RenOps');
   }
 
   // 09 Struktur folder (topik 02)
@@ -305,7 +305,7 @@ function build() {
     svg('grafik-10-alur-upload.svg', 'Alur data: Incoming → Cleaned → Archive', 'File di Incoming tidak pernah diedit. Selalu salin dulu ke Cleaned.', b, 'Sumber: Topik 02 · Setup & Orientasi Sistem');
   }
 
-  // 11 Matriks identifikasi gap (topik 04)
+  // 11 Matriks identifikasi gap (topik 06)
   {
     const rows = [
       ['Kesehatan', 'Jumlah korban luka', 'Ketersediaan obat & tenaga medis', true, 'RS rujukan, Poskesdes', 'ok'],
@@ -334,10 +334,10 @@ function build() {
       const [lbl, bg, fg] = status[st];
       b += PILL(cols[4] + 14, y + 15, lbl, bg, fg, 92);
     });
-    svg('grafik-11-matriks-identifikasi-gap.svg', 'Contoh matriks identifikasi gap informasi', 'Cek per sektor: informasi apa yang sudah ada dan apa yang masih kurang.', b, 'Contoh ilustrasi · Topik 04. Hijau = tersedia · oranye = parsial · merah = gap.');
+    svg('grafik-11-matriks-identifikasi-gap.svg', 'Contoh matriks identifikasi gap informasi', 'Cek per sektor: informasi apa yang sudah ada dan apa yang masih kurang.', b, 'Contoh ilustrasi · Topik 06. Hijau = tersedia · oranye = parsial · merah = gap.');
   }
 
-  // 12 Standar kebutuhan (topik 05)
+  // 12 Standar kebutuhan (topik 07)
   {
     const cards = [
       ['Air bersih', '15', 'liter', 'per orang per hari', 'Sphere', true],
@@ -360,10 +360,10 @@ function build() {
     b += R(40, 372, 720, 72, { r: 12, fill: C.surface });
     b += T(60, 400, 'Total kebutuhan = populasi target × standar  (× durasi untuk kebutuhan harian)', { size: 13, weight: 600, fill: C.ink });
     b += T(60, 422, '*Sphere untuk shelter: minimal 3,5 m² ruang tertutup per orang. "1 unit per 5 orang" adalah kebiasaan lapangan.', { size: 11.5, fill: C.muted });
-    svg('grafik-12-standar-kebutuhan.svg', 'Standar kebutuhan umum', 'Dipakai untuk menghitung total kebutuhan per sektor dari angka PIN.', b, 'Sumber: Topik 05 · PIN & Prioritas; Sphere Handbook');
+    svg('grafik-12-standar-kebutuhan.svg', 'Standar kebutuhan umum', 'Dipakai untuk menghitung total kebutuhan per sektor dari angka PIN.', b, 'Sumber: Topik 07 · PIN & Prioritas; Sphere Handbook');
   }
 
-  // 13 Susunan SitRep (topik 06)
+  // 13 Susunan SitRep (topik 05)
   {
     const px = 40, py = 92, pw = 720, ph = 362;
     let b = R(px, py, pw, ph, { r: 14, stroke: C.line });
@@ -387,7 +387,7 @@ function build() {
       // garis teks tiruan
       b += R(px + 470, my - 8, 210 - i * 18, 6, { r: 3, fill: C.surface }) + R(px + 470, my + 4, 160 - i * 10, 6, { r: 3, fill: C.surface });
     });
-    svg('grafik-13-template-sitrep.svg', 'Susunan SitRep', 'Lima bagian wajib di setiap situation report.', b, 'Sumber: Topik 06 · Produk IM');
+    svg('grafik-13-template-sitrep.svg', 'Susunan SitRep', 'Lima bagian wajib di setiap situation report.', b, 'Sumber: Topik 05 · Produk IM');
   }
 }
 
