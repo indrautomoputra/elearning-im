@@ -17,7 +17,7 @@
  <a href="#main" class="skip-link">Lompat ke konten utama</a>
 
  <header class="site-header">
- <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigasi"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg></button>
+ <button type="button" id="nav-toggle" class="nav-toggle" aria-label="Buka atau tutup menu" aria-controls="sidebar" aria-expanded="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg></button>
  <div class="logo">
  <a href="../index.html">
  <img class="logo-img logo-img-light" src="../assets/img/logo-header.svg" alt="IM Cell PMI" />
@@ -26,10 +26,10 @@
  </div>
  <div class="header-nav">
  <div class="header-search">
- <input id="global-search" type="search" placeholder="Cari..." />
+ <input id="global-search" type="search" placeholder="Cari..." aria-label="Cari halaman" />
  <div id="search-results" class="search-results"></div>
  </div>
- <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode"><svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+ <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Ganti mode terang atau gelap"><svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
  </div>
  </header>
 
@@ -40,7 +40,7 @@
  </aside>
 
  <main id="main" class="main-content">
- <div id="breadcrumb" class="breadcrumb"></div>
+ <nav id="breadcrumb" class="breadcrumb" aria-label="Breadcrumb"></nav>
  <div id="content-body" class="content-body">
  <p>Konten sedang dimuat... Jika tidak muncul dalam beberapa detik, <a href="../index.html">kembali ke Beranda</a>.</p>
  </div>

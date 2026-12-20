@@ -204,6 +204,21 @@ function structureContent(body, slug) {
     d.append(...sb.childNodes);
     sb.append(d);
   });
+  wrapTables(body);
+}
+
+// Tabel digulir di dalam pembungkusnya, bukan halamannya; dipakai juga oleh sim.js
+function wrapTables(root) {
+  root.querySelectorAll('table').forEach(t => {
+    if (t.closest('.table-wrap, .pin-table')) return;
+    const w = document.createElement('div');
+    w.className = 'table-wrap';
+    w.tabIndex = 0;
+    w.setAttribute('role', 'region');
+    w.setAttribute('aria-label', 'Tabel: ' + (t.closest('.sec')?.querySelector('h2')?.textContent || 'data'));
+    t.replaceWith(w);
+    w.append(t);
+  });
 }
 
 // === Progres belajar ===
@@ -234,7 +249,7 @@ function initProgress() {
   const el = document.getElementById('home-progress');
   if (!el || !done) return;
   el.hidden = false;
-  el.innerHTML = `<span>Progres kamu: <strong>${done} dari ${topics.length}</strong> topik selesai</span><span class="home-progress-bar"><i style="width:${(done / topics.length) * 100}%"></i></span>`;
+  el.innerHTML = `<span>Progres kamu: <strong>${done} dari ${topics.length}</strong> topik selesai</span><progress value="${done}" max="${topics.length}" aria-label="Topik selesai"></progress>`;
 }
 
 // === Kuis ===
@@ -328,7 +343,7 @@ async function renderQuiz(body, slug) {
     sec.querySelector('.quiz-result').innerHTML = `
       <div class="quiz-score ${pass ? 'pass' : ''}"><strong>${score}/${qs.length}</strong>
       <span>${msg}</span>
-      <button type="button" class="quiz-retry">Ulangi kuis</button></div>`;
+      <button type="button" class="btn btn-ghost quiz-retry">Ulangi kuis</button></div>`;
   });
 }
 
@@ -373,8 +388,8 @@ function renderBreadcrumb(slug) {
   const page = PAGES.find(p => p.slug === slug);
   const home = `<a href="${pageHref(PAGES[0])}">Beranda</a>`;
   el.innerHTML = slug === 'index' || !page
-    ? `<span>Beranda</span>`
-    : `${home} <span class="breadcrumb-sep">/</span> <span>${escapeHtml(page.label)}</span>`;
+    ? `<span aria-current="page">Beranda</span>`
+    : `${home} <span class="breadcrumb-sep" aria-hidden="true">/</span> <span aria-current="page">${escapeHtml(page.label)}</span>`;
 }
 
 // === Navigasi Previous/Next ===
@@ -453,13 +468,18 @@ function initTheme() {
   if (!btn) return;
 
   btn.addEventListener('click', () => {
-    const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
-    if (isDark) {
-      document.documentElement.removeAttribute('data-theme');
-    } else {
-      document.documentElement.setAttribute('data-theme', 'dark');
-    }
-    try { localStorage.setItem('theme', isDark ? 'light' : 'dark'); } catch {}
+    const root = document.documentElement;
+    const apply = () => {
+      const dark = root.getAttribute('data-theme') !== 'dark';
+      root.classList.add('theme-switching');
+      if (dark) root.setAttribute('data-theme', 'dark'); else root.removeAttribute('data-theme');
+      root.offsetWidth; // paksa warna baru dihitung selagi transisi dimatikan
+      root.classList.remove('theme-switching');
+      store.set('theme', dark ? 'dark' : 'light');
+    };
+    // Browser tanpa View Transitions langsung berganti tanpa memudar; klik cepat membatalkan pudaran sebelumnya
+    if (document.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.startViewTransition(apply).ready.catch(() => {});
+    else apply();
   });
 }
 
@@ -470,15 +490,43 @@ function initNavToggle() {
   const sidebar = document.getElementById('sidebar');
   if (!btn || !sidebar) return;
 
-  btn.addEventListener('click', () => {
-    sidebar.classList.toggle('open');
+  const setOpen = (open) => {
+    sidebar.classList.toggle('open', open);
+    btn.setAttribute('aria-expanded', String(open));
+  };
+  btn.addEventListener('click', () => setOpen(!sidebar.classList.contains('open')));
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && sidebar.classList.contains('open')) { setOpen(false); btn.focus(); }
   });
 
   document.addEventListener('click', (e) => {
     if (!sidebar.contains(e.target) && !btn.contains(e.target)) {
-      sidebar.classList.remove('open');
+      setOpen(false);
     }
   });
+}
+
+// === Gerak ===
+// Kartu beranda muncul sekali saat terlihat. Tanpa JS atau dengan pengurangan gerak, semuanya langsung tampil.
+function initReveal() {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const waiting = new Map();
+  const seen = new IntersectionObserver((entries) => {
+    entries.filter(e => e.isIntersecting).forEach(({ target }, i) => {
+      seen.unobserve(target);
+      const anim = waiting.get(target);
+      anim.effect.updateTiming({ delay: Math.min(i, 5) * 60 });
+      anim.play();
+      waiting.delete(target);
+    });
+  });
+  document.querySelectorAll('.level-path li, .topic-card, .quick-link, .guide-steps li').forEach(el => {
+    const anim = el.animate({ opacity: [0, 1], transform: ['translateY(16px)', 'none'] }, { duration: 500, easing: 'cubic-bezier(0.2, 0, 0, 1)', fill: 'backwards' });
+    anim.pause();
+    waiting.set(el, anim);
+    seen.observe(el);
+  });
+  addEventListener('beforeprint', () => waiting.forEach(a => a.finish())); // isi yang belum digulir tetap tercetak
 }
 
 // === Inisialisasi ===
@@ -489,6 +537,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initFooterNav();
   initNavToggle();
   initProgress();
+  initReveal();
   renderPage();
   initSearch();
 });

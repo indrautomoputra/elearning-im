@@ -6,17 +6,18 @@ const path = require('path');
 const OUT = process.argv[2];
 fs.mkdirSync(OUT, { recursive: true });
 
+// Nilai mengikuti assets/css/tokens.css (redMid, redLine, invLine: turunan khusus grafik).
 const LIGHT = {
-  bg: '#FFFFFF', ink: '#0B1220', text: '#3F3B38', muted: '#78716C', faint: '#A8A29E',
-  line: '#E7E5E4', line2: '#D6D3D1', surface: '#F5F5F4', red: '#D52B1E', redSoft: '#FBEAE8', redMid: '#E8766D', redLine: '#F3C9C4',
-  green: '#16A34A', greenSoft: '#E8F5EC', orange: '#D97706', orangeSoft: '#FDF3E4',
-  inv: '#0B1220', onInv: '#FFFFFF', onInvMuted: '#C9C5C2', onInvAccent: '#FF8A80', invLine: '#2A3140', onRed: '#FFFFFF', onRedMuted: '#FFD9D5',
+  bg: '#FFFFFF', ink: '#011E41', text: '#3F3B38', muted: '#706964', faint: '#A8A29E',
+  line: '#E7E5E4', line2: '#D6D3D1', surface: '#F5F5F4', red: '#D22730', redSoft: '#FBEEEE', redMid: '#E3737A', redLine: '#F1C4C7',
+  green: '#166534', greenSoft: '#E8F0EB', orange: '#B45309', orangeSoft: '#FDF3E4',
+  inv: '#011E41', onInv: '#FFFFFF', onInvMuted: '#C9C5C2', onInvAccent: '#FF8A80', invLine: '#1F3A5C', onRed: '#FFFFFF', onRedMuted: '#FFE4E5',
 };
 const DARK = {
-  bg: '#141414', ink: '#F5F5F4', text: '#D6D3D1', muted: '#A8A29E', faint: '#78716C',
-  line: '#2A2A2A', line2: '#3A3A3A', surface: '#1E1E1E', red: '#F25C50', redSoft: '#3A1D1B', redMid: '#B9473E', redLine: '#5A2B27',
-  green: '#4ADE80', greenSoft: '#14301F', orange: '#FBBF24', orangeSoft: '#33280F',
-  inv: '#F5F5F4', onInv: '#0B1220', onInvMuted: '#57534E', onInvAccent: '#D52B1E', invLine: '#D6D3D1', onRed: '#FFFFFF', onRedMuted: '#FFE1DE',
+  bg: '#121212', ink: '#F5F5F4', text: '#D0D0D0', muted: '#9A9A9A', faint: '#6E6E6E',
+  line: '#2A2A2A', line2: '#3A3A3A', surface: '#181818', red: '#F45D6A', redSoft: '#2D1B1D', redMid: '#A8434D', redLine: '#55282D',
+  green: '#4ADE80', greenSoft: '#192B1F', orange: '#FBBF24', orangeSoft: '#33280F',
+  inv: '#F5F5F4', onInv: '#121212', onInvMuted: '#57534E', onInvAccent: '#D22730', invLine: '#D6D3D1', onRed: '#0C0C0C', onRedMuted: '#2D1B1D',
 };
 let C = LIGHT, SUFFIX = '';
 
@@ -25,7 +26,7 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const T = (x, y, s, o = {}) =>
   `<text x="${x}" y="${y}" font-size="${o.size || 13}" font-weight="${o.weight || 400}" fill="${o.fill || C.text}"` +
   `${o.anchor ? ` text-anchor="${o.anchor}"` : ''}${o.ls ? ` letter-spacing="${o.ls}"` : ''}>${esc(s)}</text>`;
-const EYEBROW = (x, y, s, fill, anchor) => T(x, y, s.toUpperCase(), { size: 10.5, weight: 600, fill: fill || C.red, ls: 1, anchor });
+const EYEBROW = (x, y, s, fill, anchor) => T(x, y, s.toUpperCase(), { size: 10.5, weight: 600, fill: fill || C.muted, ls: 1, anchor });
 const R = (x, y, w, h, o = {}) =>
   `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${o.r ?? 10}" fill="${o.fill || C.bg}"` +
   `${o.stroke ? ` stroke="${o.stroke}" stroke-width="${o.sw || 1}"` : ''}/>`;
@@ -54,8 +55,8 @@ ${T(40, 50, title, { size: 22, weight: 700, fill: C.ink })}
 ${subtitle ? T(40, 74, subtitle, { size: 13, fill: C.muted }) : ''}
 ${body}
 ${L(40, 466, 760, 466, { stroke: C.line, sw: 1 })}
-${T(40, 486, source || 'IM Cell PMI', { size: 10.5, fill: C.faint })}
-${T(760, 486, 'IM Cell PMI', { size: 10.5, weight: 600, fill: C.faint, anchor: 'end' })}
+${T(40, 486, source || 'IM Cell PMI', { size: 10.5, fill: C.muted })}
+${T(760, 486, 'IM Cell PMI', { size: 10.5, weight: 600, fill: C.muted, anchor: 'end' })}
 </svg>
 `;
   fs.writeFileSync(path.join(OUT, file.replace('.svg', SUFFIX + '.svg')), s);
@@ -78,7 +79,7 @@ function build() {
       const a = (-90 + 90 * k) * Math.PI / 180, x = cx + r * Math.cos(a), y = cy + r * Math.sin(a);
       const w = 168, h = 58;
       b += R(x - w / 2, y - h / 2, w, h, { r: 12, stroke: C.line });
-      b += EYEBROW(x, y - 6, `0${k + 1} · ${eb}`, C.red, 'middle') + T(x, y + 15, label, { size: 14, weight: 600, fill: C.ink, anchor: 'middle' });
+      b += EYEBROW(x, y - 6, `0${k + 1} · ${eb}`, C.muted, 'middle') + T(x, y + 15, label, { size: 14, weight: 600, fill: C.ink, anchor: 'middle' });
     });
     svg('grafik-01-siklus-im-harian.svg', 'Siklus IM harian', 'Empat tahap kerja IM Cell yang berulang setiap hari di posko.', b, 'Sumber: Topik 01 · Memahami IM');
   }
@@ -95,10 +96,10 @@ function build() {
     let b = '';
     cols.forEach(([stage, eb, title, items, foot], i) => {
       const x = 40 + i * (w + gap), last = i === cols.length - 1;
-      b += T(x, y - 14, stage.toUpperCase(), { size: 10.5, weight: 600, fill: C.faint, ls: 1 });
+      b += T(x, y - 14, stage.toUpperCase(), { size: 10.5, weight: 600, fill: C.muted, ls: 1 });
       b += R(x, y, w, h, { r: 14, fill: last ? C.inv : C.bg, stroke: last ? null : C.line });
       b += BADGE(x + 26, y + 30, i + 1, { fill: last ? C.red : C.redSoft, color: last ? C.onRed : C.red });
-      b += EYEBROW(x + 16, y + 74, eb, last ? C.onInvAccent : C.red);
+      b += EYEBROW(x + 16, y + 74, eb, last ? C.onInvAccent : C.muted);
       const tl = title.length > 18 ? [title.split(' ').slice(0, 2).join(' '), title.split(' ').slice(2).join(' ')] : [title];
       b += lines(x + 16, y + 98, tl, { size: 15, weight: 700, fill: last ? C.onInv : C.ink, step: 20 });
       b += bullets(x + 16, y + 98 + tl.length * 20 + 18, items, { step: 24, size: 12.5, fill: last ? C.onInvMuted : C.text, dot: last ? C.redMid : C.faint });
@@ -192,10 +193,10 @@ function build() {
       b += T(x + 20, y + 52, sub, { size: 11.5, fill: hi ? C.onRedMuted : C.muted });
       b += bullets(x + 20, y + 80, items, { step: 19, size: 12.5, fill: hi ? C.onRed : C.text, dot: hi ? C.onRedMuted : C.faint });
     });
-    b += `<text x="70" y="${gy + ch + g / 2}" font-size="10.5" font-weight="600" fill="${C.faint}" letter-spacing="1" text-anchor="middle" transform="rotate(-90 70 ${gy + ch + g / 2})">DAMPAK →</text>`;
+    b += `<text x="70" y="${gy + ch + g / 2}" font-size="10.5" font-weight="600" fill="${C.muted}" letter-spacing="1" text-anchor="middle" transform="rotate(-90 70 ${gy + ch + g / 2})">DAMPAK →</text>`;
     b += T(92, gy + ch / 2 + 4, 'Tinggi', { size: 11, fill: C.muted, anchor: 'end' }) + T(92, gy + ch * 1.5 + g + 4, 'Rendah', { size: 11, fill: C.muted, anchor: 'end' });
     b += T(gx + cw / 2, gy + 2 * ch + g + 22, 'Rendah', { size: 11, fill: C.muted, anchor: 'middle' }) + T(gx + cw * 1.5 + g, gy + 2 * ch + g + 22, 'Tinggi', { size: 11, fill: C.muted, anchor: 'middle' });
-    b += T(gx + cw + g / 2, gy + 2 * ch + g + 22, 'URGENSI →', { size: 10.5, weight: 600, fill: C.faint, anchor: 'middle', ls: 1 });
+    b += T(gx + cw + g / 2, gy + 2 * ch + g + 22, 'URGENSI →', { size: 10.5, weight: 600, fill: C.muted, anchor: 'middle', ls: 1 });
     svg('grafik-06-matriks-prioritas.svg', 'Matriks dampak × urgensi', 'Penempatan sektor hanya contoh; posisi sebenarnya mengikuti data operasi.', b, 'Sumber: Topik 07 · PIN & Prioritas');
   }
 
@@ -299,7 +300,7 @@ function build() {
       });
       if (!last) {
         b += L(x + w + 6, y + h / 2, x + w + gap - 6, y + h / 2, { arrow: true });
-        b += T(x + w + gap / 2, y + h / 2 - 12, i === 0 ? 'Salin' : 'Siap', { size: 10.5, weight: 600, fill: C.faint, anchor: 'middle' });
+        b += T(x + w + gap / 2, y + h / 2 - 12, i === 0 ? 'Salin' : 'Siap', { size: 10.5, weight: 600, fill: C.muted, anchor: 'middle' });
       }
     });
     svg('grafik-10-alur-upload.svg', 'Alur data: Incoming → Cleaned → Archive', 'File di Incoming tidak pernah diedit. Selalu salin dulu ke Cleaned.', b, 'Sumber: Topik 02 · Setup & Orientasi Sistem');
@@ -368,7 +369,7 @@ function build() {
     const px = 40, py = 92, pw = 720, ph = 362;
     let b = R(px, py, pw, ph, { r: 14, stroke: C.line });
     b += R(px, py, pw, 64, { r: 14, fill: C.surface }) + R(px, py + 50, pw, 14, { r: 0, fill: C.surface });
-    b += R(px + 20, py + 12, 40, 40, { r: 8, fill: C.bg, stroke: C.line }) + T(px + 40, py + 36, 'Logo', { size: 9.5, fill: C.faint, anchor: 'middle' });
+    b += R(px + 20, py + 12, 40, 40, { r: 8, fill: C.bg, stroke: C.line }) + T(px + 40, py + 36, 'Logo', { size: 9.5, fill: C.muted, anchor: 'middle' });
     b += EYEBROW(px + 74, py + 28, 'PMI · Situation report') + T(px + 74, py + 48, 'SitRep #01 · [Jenis bencana], [Lokasi]', { size: 15, weight: 700, fill: C.ink });
     b += T(px + pw - 20, py + 28, 'Tanggal · periode', { size: 11.5, fill: C.muted, anchor: 'end' }) + T(px + pw - 20, py + 46, 'Nomor urut laporan', { size: 11.5, fill: C.muted, anchor: 'end' });
     b += L(px, py + 64, px + pw, py + 64, { stroke: C.line, sw: 1 });

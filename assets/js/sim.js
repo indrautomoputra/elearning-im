@@ -496,8 +496,9 @@ window.renderSim = function (sec, slug, esc) {
         ${s.visual || ''}
         <div class="sim-work">${body()}</div>
         <div class="sim-feedback" aria-live="polite"></div>
-        <div class="sim-actions"><button type="button" class="sim-check">Cek jawaban</button></div>
+        <div class="sim-actions"><button type="button" class="btn btn-primary sim-check">Cek jawaban</button></div>
       </div>`;
+    wrapTables(sec);
   };
 
   const drawEnd = () => {
@@ -511,8 +512,9 @@ window.renderSim = function (sec, slug, esc) {
         <h3>Selesai. Ini hasil kerjamu.</h3>
         <p class="sim-brief">Benar: <strong>${score}/${steps.length}</strong> langkah${best > score ? ` (terbaik ${best}/${steps.length})` : ''}. ${good ? 'Kamu siap mengerjakan ini di posko.' : 'Ulangi simulasinya, lalu baca lagi pelajaran yang terasa sulit.'} ${done ? '<strong>Topik ini selesai.</strong>' : 'Lanjutkan ke kuis di bawah.'}</p>
         ${sim.product}
-        <div class="sim-actions"><button type="button" class="sim-restart">Ulangi simulasi</button></div>
+        <div class="sim-actions"><button type="button" class="btn btn-ghost sim-restart">Ulangi simulasi</button></div>
       </div>`;
+    wrapTables(sec);
   };
 
   const check = () => {
@@ -551,7 +553,7 @@ window.renderSim = function (sec, slug, esc) {
     w.querySelectorAll('select, input, button').forEach(x => { x.disabled = true; });
     w.classList.add('locked');
     sec.querySelector('.sim-feedback').innerHTML = `<p class="${ok ? 'ok' : 'no'}"><strong>${ok ? 'Tepat.' : 'Belum tepat.'}</strong> ${reveal}${esc(s.why)}</p>`;
-    sec.querySelector('.sim-actions').innerHTML = `<button type="button" class="sim-next">${i === steps.length - 1 ? 'Lihat hasil kerjamu' : 'Langkah berikutnya'}</button>`;
+    sec.querySelector('.sim-actions').innerHTML = `<button type="button" class="btn btn-primary sim-next">${i === steps.length - 1 ? 'Lihat hasil kerjamu' : 'Langkah berikutnya'}</button>`;
   };
   const hint = (t) => { sec.querySelector('.sim-feedback').innerHTML = `<p class="hint">${esc(t)}</p>`; };
 

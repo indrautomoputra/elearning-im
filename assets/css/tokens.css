@@ -2,12 +2,16 @@
 :root {
   color-scheme: light;
   /* Brand & netral */
-  --color-red: #D52B1E;
-  --color-red-soft: rgba(213, 43, 30, 0.08);
-  --color-navy: #0B1220;
+  --color-red: #D22730;
+  --color-red-soft: rgba(210, 39, 48, 0.08);
+  --color-navy: #011E41;
   --color-white: #FFFFFF;
   --color-bg: #FAFAF9;
-  --color-on-accent: #FFFFFF; /* teks di atas merah/hijau */
+  --color-on-accent: #FFFFFF; /* teks di atas aksen */
+  /* Status: tidak ikut berubah saat aksen diganti */
+  --color-danger: #D22730;
+  --color-danger-soft: rgba(210, 39, 48, 0.08);
+  --color-on-status: #FFFFFF; /* teks di atas danger/hijau */
   --color-gray-50: #F5F5F4;
   --color-gray-100: #EFEFED;
   --color-gray-200: #E7E5E4;
@@ -21,7 +25,16 @@
   --color-green-soft: rgba(22, 101, 52, 0.1);
   --color-orange: #B45309;
   /* Callout */
-  --color-callout-critical-bg: rgba(213, 43, 30, 0.07);
+  --color-callout-critical-bg: rgba(210, 39, 48, 0.07);
+  /* Grafik: seri setara (urutannya tetap), lalu nilai sedikit ke banyak */
+  --color-chart-1: #2A78D6; --color-chart-2: #E0602C; --color-chart-3: #12A071;
+  --color-seq-1: #B6D5F8; --color-seq-2: #84B9F3; --color-seq-3: #519CED; --color-seq-4: #2370CD; --color-seq-5: #0F4A96;
+  /* Palet merek IFRC: nilainya tetap di kedua tema, lihat bagian 10 */
+  --ifrc-red: #EE2435; --ifrc-red-dark: #D22730; --ifrc-navy: #011E41; --ifrc-black: #000000; --ifrc-white: #FFFFFF;
+  --ifrc-green-dark: #009775; --ifrc-green: #00AB84; --ifrc-green-light: #47D7AC;
+  --ifrc-blue-dark: #0F3A50; --ifrc-blue: #8DCDE2; --ifrc-blue-light: #CCF5FC;
+  --ifrc-orange: #FF8200; --ifrc-orange-light: #FFB25B;
+  --ifrc-purple-dark: #2E1A47; --ifrc-purple: #512D6D; --ifrc-purple-light: #958DBE;
   /* Tipografi */
   --font-heading: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -45,7 +58,7 @@
   --space-12: 48px;
   --space-16: 64px;
   /* Standar jarak section */
-  --section-gap: var(--space-12);   /* antar section: 48px (ponsel 32px) */
+  --section-gap: var(--space-8);    /* antar section: 32px (ponsel 24px) */
   --section-head-gap: var(--space-6); /* judul section -> isi: 24px */
   --gutter: var(--space-8);         /* tepi kiri-kanan: 32px (ponsel 16px) */
   /* Layout */
@@ -63,24 +76,28 @@
   --transition-fast: 150ms ease;
   --transition-normal: 220ms ease;
   --transition-slow: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-enter: 500ms cubic-bezier(0.2, 0, 0, 1);
 }
 
 @media (max-width: 768px) {
-  :root { --section-gap: var(--space-8); --gutter: var(--space-4); }
+  :root { --section-gap: var(--space-6); --gutter: var(--space-4); }
 }
 
-/* Smooth transition untuk theme switch */
-html { transition: background var(--transition-slow), color var(--transition-slow); }
-html *, html *::before, html *::after { transition: background-color var(--transition-slow), border-color var(--transition-slow); }
+/* Ganti tema: browser memudarkan satu potret halaman (lihat initTheme() di main.js).
+   Jangan memberi transisi warna pada semua elemen; ribuan transisi sekaligus membuat layar tersendat. */
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: 300ms; }
+.theme-switching, .theme-switching *, .theme-switching *::before, .theme-switching *::after { transition: none !important; }
 @media (prefers-reduced-motion: reduce) {
-  html *, html *::before, html *::after { transition: none !important; animation: none !important; }
+  html { scroll-behavior: auto !important; }
+  html, html *, html *::before, html *::after { transition: none !important; animation: none !important; }
+  details::details-content { transition: none !important; }
 }
 
 /* Dark mode - override token values */
 [data-theme="dark"] {
   color-scheme: dark;
-  --color-red: #F25C50;
-  --color-red-soft: rgba(242, 92, 80, 0.12);
+  --color-red: #F45D6A;
+  --color-red-soft: rgba(244, 93, 106, 0.12);
   --color-navy: #F5F5F4;
   --color-white: #121212;
   --color-bg: #0C0C0C;
@@ -94,10 +111,15 @@ html *, html *::before, html *::after { transition: background-color var(--trans
   --color-gray-700: #D0D0D0;
   --color-gray-800: #E8E8E8;
   --color-on-accent: #0C0C0C;
+  --color-danger: #F45D6A;
+  --color-danger-soft: rgba(244, 93, 106, 0.12);
+  --color-on-status: #0C0C0C;
   --color-green: #4ADE80;
   --color-green-soft: rgba(74, 222, 128, 0.12);
   --color-orange: #FBBF24;
-  --color-callout-critical-bg: rgba(242, 92, 80, 0.1);
+  --color-callout-critical-bg: rgba(244, 93, 106, 0.1);
+  --color-chart-1: #3987E5; --color-chart-2: #D95926; --color-chart-3: #199E70;
+  --color-seq-1: #0E3D7E; --color-seq-2: #1757AC; --color-seq-3: #1F66C0; --color-seq-4: #6AABF1; --color-seq-5: #B6D5F8;
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
   --shadow-md: 0 4px 16px -4px rgba(0, 0, 0, 0.5);
   --shadow-lg: 0 16px 40px -12px rgba(0, 0, 0, 0.7);
