@@ -1,0 +1,9 @@
+{
+  // Situs statis tanpa build. Dipasang Cloudflare setiap `main` berubah; yang tidak ikut terpasang ada di .assetsignore.
+  "name": "elearning",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": ".", "not_found_handling": "404-page" },
+  "routes": [{ "pattern": "elearning.im-pmisulsel.site", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false
+}

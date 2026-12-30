@@ -7,7 +7,7 @@
 
 Panduan belajar dan referensi operasional untuk Information Management Cell PMI, mencakup materi IM, tools, dan OJT.
 
-Dapat diakses disini https://indrautomoputra.github.io/elearning-im/
+Dapat diakses disini https://elearning.im-pmisulsel.site/
 
 ## Tentang Project
 
@@ -33,7 +33,7 @@ Relawan dapat mengakses 8 topik inti + 4 panduan tools, menyelesaikan tugas OJT 
 
 ## Tech Stack
 
-- **Hosting:** GitHub Pages (static site, via `.nojekyll`)
+- **Hosting:** Cloudflare Workers (situs statis, lihat `wrangler.jsonc`)
 - **CSS:** Vanilla CSS dengan design tokens (`tokens.css`)
 - **JavaScript:** Vanilla JS (SPA-like client-side rendering)
 - **Markdown Renderer:** [marked.js](https://marked.js.org/) (lokal di assets/js)
