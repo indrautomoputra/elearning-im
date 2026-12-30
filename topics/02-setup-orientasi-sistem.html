@@ -108,6 +108,7 @@ Siapkan akun dan alat kerja dulu, biar begitu sampai di posko kamu bisa langsung
 
 - [ ] Akses dan navigasi MS Teams dan SharePoint
 - [ ] Cari file di struktur folder IM Cell PMI
+- [ ] Tulis tugas dengan format 8-field
 - [ ] Buat dan pindahkan kartu di GitHub Kanban
 - [ ] Gunakan format penamaan file standar
 
@@ -154,11 +155,39 @@ Contoh: `2024-01-15_SitRep_Harian_v1.xlsx`
 
 <figure class="chart"><img class="chart-light" src="../assets/img/grafik-10-alur-upload.svg" alt="Alur data Incoming, Cleaned, Archive" loading="lazy"><img class="chart-dark" src="../assets/img/grafik-10-alur-upload-dark.svg" alt="" aria-hidden="true" loading="lazy"></figure>
 
+Nama folder di posko bisa sedikit beda, misalnya `D_Data/3_Analisis` untuk Cleaned. Cocokkan lewat [tabel padanan folder](https://github.com/indrautomoputra/kanban-template/blob/main/docs/STRUKTUR_FOLDER.md).
+
 ### Navigasi MS Teams
 
 - `Ctrl + E` - lompat ke kotak pencarian
 - `Ctrl + G` - buka chat atau channel tertentu
 - `Ctrl + .` - lihat semua shortcut
+
+---
+
+## Pelajaran 5: Menulis Tugas di GitHub
+
+Satu tugas = satu issue = satu kartu di papan Kanban. Tulis dengan format **8-field**, biar siapa pun bisa langsung mengerjakan tanpa tanya-tanya lagi.
+
+| Field | Isi | Contoh |
+|-------|-----|--------|
+| Apa | Tugas yang dikerjakan | Update 4W Matrix |
+| Tujuan | Kenapa tugas ini perlu | Bahan rapat koordinasi sore |
+| Hasil | Output yang diharapkan | 4W terbaru dan daftar gap per kecamatan |
+| Format | Bentuk output | Excel |
+| Prioritas | Tinggi, Sedang, atau Rendah | Tinggi |
+| Deadline | Tanggal dan jam | 2026-06-17 16:00 WITA |
+| Sumber Data / Referensi | Dataset, dokumen, atau tautan | Tautan folder Cleaned di SharePoint |
+| Requester | Siapa yang meminta | Koordinator Operasi |
+
+Cara membuatnya di repo tim yang memakai [template Kanban IM](https://github.com/indrautomoputra/kanban-template):
+
+1. Buka **Issues → New issue → Tasking 8-Field**
+2. Isi semua kolom, lalu simpan
+3. Cek kartunya sudah muncul di kolom To Do. Kalau belum, tambahkan issue itu ke papan
+4. Pindahkan kartu setiap kali statusnya berubah
+
+Jangan tulis nama, NIK, nomor HP, atau alamat pengungsi di issue. Simpan datanya di SharePoint, lalu tempel tautannya saja.
 
 ---
 
@@ -176,6 +205,8 @@ Di GitHub, kamu ambil kartu "Update 4W Matrix" dari kolom To Do, pindahkan ke In
 |-----------|--------|------------|
 | Upload file ke folder sembarangan | Dokumen sulit ditemukan | Cek struktur folder dulu sebelum upload |
 | Nama file tidak konsisten | Orang lain bingung, file duplikat | Gunakan format standar |
+| Tugas ditulis tanpa deadline atau hasil yang jelas | Kerjaan salah arah atau telat | Isi semua kolom 8-field |
+| Data pribadi ditulis di issue | Data pengungsi bisa bocor | Tempel tautan SharePoint, bukan datanya |
 | Tidak ada backup offline | File hilang jika server down | Simpan salinan lokal setiap hari |
 
 ---
@@ -196,13 +227,13 @@ Eskalasi ke pendamping jika:
 2. Login ke MS Teams dan eksplorasi setiap channel IM Cell PMI
 3. Buka folder SharePoint dan catat struktur foldernya
 4. Buat 3 file contoh dengan nama standar di folder latihan
-5. Buat 1 issue di GitHub dan pindahkan kartu dari To Do ke Done
+5. Buat 1 issue dengan format 8-field di repo latihan dari pendamping, lalu pindahkan kartunya dari To Do sampai Done
 
 **Yang diserahkan ke pendamping:**
 
 - Semua akses sistem sudah aktif dan bisa dipakai
 - 1 file contoh dengan format nama standar
-- 1 kartu GitHub yang pernah dipindahkan di board
+- 1 issue 8-field yang terisi lengkap, kartunya sudah dipindahkan sampai Done
 
 ---
 
@@ -212,6 +243,7 @@ Eskalasi ke pendamping jika:
 - Gunakan format nama file standar
 - Struktur folder: Incoming (mentah) → Cleaned (siap olah) → Archive (lama)
 - GitHub: To Do → In Progress → Review → Done
+- Satu tugas = satu issue, isi semua kolom 8-field
 - Jangan edit file di folder Incoming - salin dulu ke Cleaned
 
 **Cek sebelum lanjut ke topik berikutnya:**
@@ -221,6 +253,7 @@ Eskalasi ke pendamping jika:
 - [ ] Folder SharePoint bisa diakses
 - [ ] GitHub board bisa dibuka
 - [ ] Format penamaan file sudah dipahami
+- [ ] Sudah bisa menulis tugas dengan format 8-field
 
 ---
 
@@ -229,6 +262,8 @@ Eskalasi ke pendamping jika:
 Relawan baru gampang kewalahan dengan banyaknya aplikasi. Mulai dari email dan Teams dulu, SharePoint dan GitHub menyusul.
 
 Buat panduan cetak 1 halaman - langkah-langkah login dan navigasi dasar. Tempel di meja posko.
+
+Siapkan repo latihan sebelum Tugas OJT: buka [template Kanban IM](https://github.com/indrautomoputra/kanban-template), klik **Use this template**, buat papan Kanban-nya, lalu undang relawan. Langkah menyetel papan dan progress otomatis ada di [panduan ini](https://github.com/indrautomoputra/kanban-template/blob/main/docs/CARA_PAKAI_PROGRESS.md).
 
 ---
 
